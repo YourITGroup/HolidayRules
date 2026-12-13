@@ -8,6 +8,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <InternalsVisibleTo Include="HolidayRules.Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Include="../../NOTICE" Pack="true" PackagePath="/" />
   </ItemGroup>
 
