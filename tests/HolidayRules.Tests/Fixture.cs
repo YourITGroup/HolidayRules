@@ -21,4 +21,17 @@ internal static class Fixture
         }
         return data;
     }
+
+    /// <summary>The <c>rules-*.json</c> fixture as (rule, occurrences as "start/end" strings joined by ';').</summary>
+    public static IReadOnlyList<(string Rule, string[] Occurrences)> LoadRules(string name)
+    {
+        using var doc = JsonDocument.Parse(File.ReadAllText(Path(name)));
+        return doc.RootElement.EnumerateArray()
+            .Select(e => (
+                e.GetProperty("rule").GetString()!,
+                e.GetProperty("occurrences").EnumerateArray()
+                    .Select(o => o.GetProperty("start").GetString() + "/" + o.GetProperty("end").GetString())
+                    .ToArray()))
+            .ToList();
+    }
 }
