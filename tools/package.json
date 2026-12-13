@@ -1,0 +1,16 @@
+{
+  "name": "holidayrules-tools",
+  "private": true,
+  "type": "module",
+  "description": "Reference tooling for HolidayRules: imports data and produces reference output from the pinned JavaScript packages.",
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "astronomia": "4.3.1",
+    "caldate": "3.0.0",
+    "date-chinese": "2.2.2",
+    "date-easter": "1.1.0",
+    "date-holidays": "4.0.1",
+    "date-holidays-parser": "4.0.1",
+    "jalaali-js": "2.0.1"
+  }
+}

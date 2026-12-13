@@ -1,0 +1,17 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <LangVersion>latest</LangVersion>
+    <VersionPrefix>1.0.0</VersionPrefix>
+    <VersionSuffix>preview.1</VersionSuffix>
+    <Authors>YourITGroup</Authors>
+    <Company>YourITGroup</Company>
+    <Copyright>Copyright (c) YourITGroup</Copyright>
+    <PackageProjectUrl>https://github.com/YourITGroup/HolidayRules</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/YourITGroup/HolidayRules</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+</Project>
