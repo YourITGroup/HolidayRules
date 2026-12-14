@@ -84,10 +84,10 @@ public class GregorianTests
     [Fact]
     public void An_unregistered_calendar_is_unsupported_and_names_the_calendar()
     {
-        var result = RuleEvaluator.Evaluate("easter", new DateOnly(2026, 1, 1), new DateOnly(2026, 12, 31));
+        var result = RuleEvaluator.Evaluate("march equinox", new DateOnly(2026, 1, 1), new DateOnly(2026, 12, 31));
 
         Assert.Equal(RuleStatus.Unsupported, result.Status);
-        Assert.Contains("easter", result.Reason);
+        Assert.Contains("equinox", result.Reason);
         Assert.Empty(result.Occurrences);
     }
 

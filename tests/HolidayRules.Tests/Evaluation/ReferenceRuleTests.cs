@@ -3,23 +3,31 @@ using HolidayRules.Parsing;
 namespace HolidayRules.Tests.Evaluation;
 
 /// <summary>
-/// Every rule date-holidays evaluates for 2000-2050 (tools/reference/dh.mjs rules), compared with this engine. Only
-/// rules built from Gregorian dates run here; Tasks 4 and 5 widen <see cref="IsEvaluated"/> as calendars arrive.
+/// Every rule date-holidays evaluates for 2000-2050 (tools/reference/dh.mjs rules), compared with this engine: Gregorian
+/// and the Easter, Julian, Hijri, Hebrew and Jalaali calendars. Task 5 adds the lunisolar calendars to
+/// <see cref="Supported"/>.
 /// </summary>
 public class ReferenceRuleTests
 {
     private const string FixtureName = "rules-2000-2050.json";
 
     /// <summary>
-    /// True when every date in the rule is Gregorian and it needs no other holidays. (dh.mjs only drops rules that
+    /// True when every date in the rule is on a calendar the engine evaluates and it needs no other holidays. (dh.mjs only drops rules that
     /// say "if is holiday" or "bridge", so variants such as "if is observance holiday" arrive here; they are Task 7's.)
     /// </summary>
     private static bool IsEvaluated(string rule)
     {
         var parsed = RuleParser.Parse(rule);
         return parsed.Nodes is not null
-            && parsed.Nodes.All(n => n is not (CalendarNode or IfHolidayNode or BridgeNode));
+            && parsed.Nodes.All(n => n switch
+            {
+                CalendarNode c => Supported.Contains(c.Fn),
+                IfHolidayNode or BridgeNode => false,
+                _ => true
+            });
     }
+
+    private static readonly HashSet<string> Supported = ["easter", "julian", "islamic", "hebrew", "jalaali"];
 
     public static TheoryData<string, string> Cases()
     {
