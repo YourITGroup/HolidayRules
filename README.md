@@ -9,12 +9,65 @@ country rule files imported from it.
   JavaScript packages. They are not part of the engine.
 - `tests/HolidayRules.Tests` holds the xUnit tests.
 
+## Packages
+
+| Package | Contents | Licence |
+| --- | --- | --- |
+| `HolidayRules` | The engine: parses and evaluates date-holidays rule strings and resolves a region's holidays. | MIT |
+| `HolidayRules.Data` | The rule files in `rules/`, embedded, with `RuleFiles.Open()`. | CC BY-SA 4.0 (attribution in `LICENSE-DATA.md`) |
+
+The engine ships as `1.0.0-preview.1` until further notice. The data package is versioned
+`YYYY.M.D.RUN` (the UTC date of the publish run and its run number), with `-preview` appended while the
+repository variable `DATA_PRERELEASE` is `true`.
+
+## Published registry
+
+Every change to `rules/`, `schema/`, `src/` or the publisher on `main` publishes to GitHub Pages at
+<https://youritgroup.github.io/HolidayRules/>:
+
+- `index.json`, the registry index (version, regions, file locations);
+- `rules/<CC>.json`, the rule files, stamped with the registry version;
+- `dates/<path>.json`, one dates file per country and region path, covering 1 January last year to 31 December five years ahead, relative to the
+  publish date;
+- `schema/rule-file.schema.json`, the schema for rule files.
+
+## Supported calendars
+
+Gregorian (including nth weekdays, weekday shifts, substitutes, year conditions, `since` / `prior to`,
+durations and times), Easter (including Orthodox, and Julian), Julian, Hijri (table 1970-2076), Hebrew
+(table 1969-2099), Jalaali, Chinese, Korean and Vietnamese (dates and solar terms), plus
+`every N weeks since YYYY-MM-DD` and `<nth> <weekday> in every month`.
+
+Not supported in 1.0: the Bengali revised calendar and equinox/solstice rules (`march equinox` and so on).
+A holiday with such a rule is reported as `UnsupportedRule` in `HolidayCatalog.Problems` and skipped; the
+rest of the file loads. Tibetan is planned for 1.x. Outside the Hijri and Hebrew tables a year has no
+occurrence.
+
+## Maintainer setup (one-off)
+
+Nothing is published until these are done.
+
+1. **Pages:** Settings > Pages > Source: **GitHub Actions**.
+2. **Repository variables** (Settings > Secrets and variables > Actions > Variables):
+   - `DATA_PRERELEASE` = `true` while the registry is in preview (versions get `-preview`);
+   - `NUGET_USER` = the nuget.org account that owns the packages. While it is empty the NuGet steps are
+     skipped, so Pages can go live first.
+3. **nuget.org trusted publishing policy** for the repository `YourITGroup/HolidayRules`, one policy per
+   workflow: `publish.yml` (data package) and `release-engine.yml` (engine package).
+
+Releasing the data package is automatic (the publish workflow tags `data-v<version>`). Release the engine by
+pushing a tag such as `engine-v1.0.0-preview.1`; the package version is the tag without `engine-v`.
+
 ## Build and test
 
 ```
-dotnet test
 cd tools && npm ci
+node tools/validate.mjs
+node tools/conformance/generate.mjs --out artifacts/golden --from 2000 --to 2050
+HOLIDAYRULES_GOLDEN=artifacts/golden dotnet test -c Release
 ```
+
+Without `HOLIDAYRULES_GOLDEN` the conformance tests are skipped. CI runs all of the above.
 
 ## Data
 
