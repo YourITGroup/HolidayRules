@@ -4,10 +4,12 @@
     <PackageId>HolidayRules.Data</PackageId>
     <Description>The HolidayRules registry: public holiday rule files for 200+ countries, imported from date-holidays, embedded for HolidayCatalog.Load.</Description>
     <PackageLicenseExpression>CC-BY-SA-4.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 
   <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
     <None Include="../../LICENSE-DATA.md" Pack="true" PackagePath="/" />
   </ItemGroup>
 

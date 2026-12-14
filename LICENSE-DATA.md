@@ -8,6 +8,11 @@ The rule files in `rules/` are imported from [date-holidays](https://github.com/
 You may share and adapt the data, including commercially, if you give attribution, indicate changes
 and distribute your adaptations under the same licence.
 
+The same licence and attribution cover the other files in this repository that carry date-holidays rule
+strings or data: `tests/HolidayRules.Tests/Fixtures/parse.json`, `tests/HolidayRules.Tests/Fixtures/rules-2000-2050.json`
+and `conformance/exceptions.json`. Any golden output generated from date-holidays (`artifacts/golden/`, git-ignored)
+is covered too.
+
 Changes: the files restructure date-holidays' `holidays.json` into one self-contained file per country
 (shared `_name` references and `_days` references are inlined, every holiday has a stable `id`) and correct
 a few invalid holiday types; see `conformance/exceptions.json`.

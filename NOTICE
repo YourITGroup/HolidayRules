@@ -43,7 +43,9 @@ jalaali-js 2.0.1 (MIT)
   Source of the Jalaali (Persian) calendar conversion.
 
 The rule data in rules/ is imported from date-holidays and is licensed separately; see
-LICENSE-DATA.md.
+LICENSE-DATA.md. That licence also covers the other files carrying date-holidays rule strings or data:
+tests/HolidayRules.Tests/Fixtures/parse.json, tests/HolidayRules.Tests/Fixtures/rules-2000-2050.json
+and conformance/exceptions.json.
 
 --------------------------------------------------------------------------------
 ISC licence (date-holidays-parser, caldate)
