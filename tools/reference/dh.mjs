@@ -112,7 +112,8 @@ function main() {
     }
   }
   fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true })
-  fs.writeFileSync(out, JSON.stringify(result, null, 1) + '\n')
+  // One compact JSON value per array element, one per line: same data, a fraction of the size.
+  fs.writeFileSync(out, '[\n' + result.map((item) => JSON.stringify(item)).join(',\n') + '\n]\n')
   console.log(`${command}: ${result.length} rules -> ${out}`)
 }
 
