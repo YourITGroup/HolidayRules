@@ -13,10 +13,12 @@ internal sealed record PostRuleOptions(
 internal interface IHolidayContext
 {
     /// <summary>
-    /// The events of every other holiday (not <paramref name="ruleStr"/> itself, nor one being calculated for
-    /// <paramref name="year"/>) in <paramref name="year"/>, with their type (<c>public</c> by default).
+    /// Lazily, in the region's holiday order, the event in <paramref name="year"/> of every other holiday (not
+    /// <paramref name="ruleStr"/> itself) with its type (<c>public</c>, <c>bank</c>, ...). With
+    /// <paramref name="skipCalculating"/>, holidays being calculated for <paramref name="year"/> are left out, as
+    /// PostRule.js' <c>ruleIfHoliday</c> does; its <c>bridge</c> does not.
     /// </summary>
-    IEnumerable<(CalEvent Event, string Type)> OtherHolidays(string ruleStr, int year);
+    IEnumerable<(CalEvent Event, string Type)> OtherHolidays(string ruleStr, int year, bool skipCalculating);
 }
 
 /// <summary>Port of PostRule.js: rules that need all of a region's holidays, plus disable/enable and active filtering.</summary>
@@ -54,7 +56,7 @@ internal sealed class PostRule(string ruleStr, PostRuleOptions? options = null, 
         found[0] = true;
         var type = rule.Type ?? "public";
 
-        foreach (var (other, otherType) in holidays?.OtherHolidays(ruleStr, year) ?? [])
+        foreach (var (other, otherType) in holidays?.OtherHolidays(ruleStr, year, skipCalculating: false) ?? [])
         {
             for (var i = 1; i < _events.Count; i++)
             {
@@ -71,7 +73,7 @@ internal sealed class PostRule(string ruleStr, PostRuleOptions? options = null, 
     private void RuleIfHoliday(IfHolidayNode rule, int year)
     {
         var type = rule.Type ?? "public";
-        foreach (var (other, otherType) in holidays?.OtherHolidays(ruleStr, year) ?? [])
+        foreach (var (other, otherType) in holidays?.OtherHolidays(ruleStr, year, skipCalculating: true) ?? [])
         {
             foreach (var ev in _events)
             {

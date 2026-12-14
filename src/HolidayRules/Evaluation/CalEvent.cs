@@ -13,7 +13,14 @@ internal sealed class ActiveRange
 /// <param name="StartTime">Start time of day when the holiday starts part way through the day, else null.</param>
 /// <param name="EndTime">End time of day when it ends part way through a day, else null.</param>
 /// <param name="Substitute">True for a substitute day.</param>
-internal sealed record EventOccurrence(DateOnly Start, DateOnly End, TimeOnly? StartTime, TimeOnly? EndTime, bool Substitute);
+internal sealed record EventOccurrence(DateOnly Start, DateOnly End, TimeOnly? StartTime, TimeOnly? EndTime, bool Substitute)
+{
+    /// <summary>
+    /// The start instant date-holidays sorts and de-duplicates by, as <see cref="CalDate.ToSeconds"/>: for an eve
+    /// holiday, the evening before <see cref="Start"/>.
+    /// </summary>
+    public long StartSeconds { get; init; }
+}
 
 /// <summary>Port of CalEvent.js: the dates one rule yields around a year.</summary>
 internal sealed class CalEvent
@@ -155,7 +162,10 @@ internal sealed class CalEvent
                 : null;
             TimeOnly? endTime = startsOnDay && !endMidnight ? new TimeOnly(eh, emin, es) : null;
 
-            result.Add(new EventOccurrence(startDate, endDate, startTime, endTime, Substitute || date.Substitute));
+            result.Add(new EventOccurrence(startDate, endDate, startTime, endTime, Substitute || date.Substitute)
+            {
+                StartSeconds = start.ToSeconds(),
+            });
         }
 
         return result;

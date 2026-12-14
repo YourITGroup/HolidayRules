@@ -24,36 +24,18 @@ public static class RuleEvaluator
         string rule, DateOnly from, DateOnly to)
     {
         var parsed = RuleParser.Parse(rule);
-        if (parsed.Nodes is null || parsed.Error is not null)
-        {
-            return (RuleStatus.Invalid, parsed.Error ?? "The rule could not be parsed.", []);
-        }
+        var (status, reason) = RuleCheck.Check(parsed, inRegion: false);
+        if (status != RuleStatus.Ok) return (status, reason, []);
 
-        if (parsed.Nodes.Count == 0 || parsed.Nodes[0] is not DateFnNode)
-        {
-            return (RuleStatus.Invalid, "The rule does not start with a date.", []);
-        }
-
-        foreach (var node in parsed.Nodes)
-        {
-            switch (node)
-            {
-                case CalendarNode cn when !CalendarRegistry.TryGet(cn.Fn, out _):
-                    return (RuleStatus.Unsupported, $"The '{cn.Fn}' calendar is not supported.", []);
-                case BridgeNode:
-                    return (RuleStatus.Unsupported, "A 'bridge' rule needs the region's other holidays.", []);
-                case IfHolidayNode:
-                    return (RuleStatus.Unsupported, "An 'if is holiday' rule needs the region's other holidays.", []);
-            }
-        }
-
-        var dateFn = new DateFn(rule);
+        var dateFn = new DateFn(rule, parsed.Nodes!);
         var found = new SortedDictionary<(DateOnly, DateOnly), EventOccurrence>();
         for (var year = Math.Max(1, from.Year - 1); year <= to.Year; year++)
         {
             foreach (var o in dateFn.InYear(year).Get())
             {
-                if (o.End >= from && o.Start <= to) found.TryAdd((o.Start, o.End), o);
+                if (o.End < from || o.Start > to) continue;
+                // Keep the first, unless a later one with the same dates is the substitute: never lose the flag.
+                if (!found.TryAdd((o.Start, o.End), o) && o.Substitute) found[(o.Start, o.End)] = o;
             }
         }
 

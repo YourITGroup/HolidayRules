@@ -21,6 +21,16 @@ internal sealed class DateFn
         Ok = parsed.Error is null && parsed.Nodes is not null;
     }
 
+    /// <summary>A rule already parsed (and checked with <see cref="RuleCheck"/>); <paramref name="ruleStr"/> is its key.</summary>
+    public DateFn(string ruleStr, IReadOnlyList<RuleNode> rules, PostRuleOptions? options = null, IHolidayContext? holidays = null)
+    {
+        RuleStr = ruleStr;
+        _options = options;
+        _holidays = holidays;
+        Rules = rules;
+        Ok = true;
+    }
+
     public string RuleStr { get; }
 
     public IReadOnlyList<RuleNode> Rules { get; }
