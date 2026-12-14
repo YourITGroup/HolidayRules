@@ -36,6 +36,6 @@ public class EasterTests
         var names = CalendarRegistry.Calendars.SelectMany(c => c.FnNames).ToArray();
 
         Assert.Equal(names.Length, names.Distinct().Count());
-        Assert.Superset(new HashSet<string> { "easter", "julian", "islamic", "hebrew", "jalaali" }, names.ToHashSet());
+        Assert.Superset(new HashSet<string> { "easter", "julian", "islamic", "hebrew", "jalaali", "chinese", "korean", "vietnamese" }, names.ToHashSet());
     }
 }

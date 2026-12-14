@@ -4,8 +4,8 @@ namespace HolidayRules.Tests.Evaluation;
 
 /// <summary>
 /// Every rule date-holidays evaluates for 2000-2050 (tools/reference/dh.mjs rules), compared with this engine: Gregorian
-/// and the Easter, Julian, Hijri, Hebrew and Jalaali calendars. Task 5 adds the lunisolar calendars to
-/// <see cref="Supported"/>.
+/// and the Easter, Julian, Hijri, Hebrew, Jalaali, Chinese, Korean and Vietnamese calendars (bengali-revised, tibetan
+/// and equinox are unsupported in 1.0, so their rules are left out).
 /// </summary>
 public class ReferenceRuleTests
 {
@@ -27,7 +27,8 @@ public class ReferenceRuleTests
             });
     }
 
-    private static readonly HashSet<string> Supported = ["easter", "julian", "islamic", "hebrew", "jalaali"];
+    private static readonly HashSet<string> Supported =
+        ["easter", "julian", "islamic", "hebrew", "jalaali", "chinese", "korean", "vietnamese"];
 
     public static TheoryData<string, string> Cases()
     {

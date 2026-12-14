@@ -1,4 +1,5 @@
 using HolidayRules.Calendars;
+using HolidayRules.Calendars.Chinese;
 
 namespace HolidayRules.Evaluation;
 
@@ -13,6 +14,7 @@ internal static class CalendarRegistry
         new HijriCalendar(),
         new HebrewCalendar(),
         new JalaaliCalendar(),
+        new LunisolarCalendar(),
     ];
 
     private static readonly Dictionary<string, ICalendar> ByFn = Calendars
