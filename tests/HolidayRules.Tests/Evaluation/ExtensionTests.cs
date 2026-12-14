@@ -69,10 +69,37 @@ public class ExtensionTests
     [InlineData("every 0 weeks since 2027-01-07")]
     [InlineData("every 2 weeks since 2027-02-30")]
     [InlineData("0th monday in every month")]
+    [InlineData("every 999999999999 weeks since 1990-01-01")]
+    [InlineData("every 2000000000 weeks since 1990-01-01")]
+    [InlineData("every 520001 weeks since 1990-01-01")]
     public void Nonsense_is_invalid_without_throwing(string rule)
     {
         var r = Eval(rule, "2027-01-01", "2027-12-31");
         Assert.Equal(RuleStatus.Invalid, r.Status);
+        Assert.Empty(r.Occurrences);
+    }
+
+    [Fact]
+    public void Huge_week_counts_are_invalid_with_a_reason()
+    {
+        var r = Eval("every 999999999999 weeks since 1990-01-01", "2027-01-01", "2027-12-31");
+        Assert.Equal(RuleStatus.Invalid, r.Status);
+        Assert.False(string.IsNullOrEmpty(r.Reason));
+    }
+
+    [Fact]
+    public void The_largest_week_count_does_not_throw()
+    {
+        var r = Eval("every 520000 weeks since 1990-01-01", "2027-01-01", "2027-12-31");
+        Assert.Equal(RuleStatus.Ok, r.Status);
+        Assert.Empty(r.Occurrences);
+    }
+
+    [Fact]
+    public void A_huge_weekday_count_gives_nothing_without_throwing()
+    {
+        var r = Eval("999999999999th friday in every month", "2027-01-01", "2027-12-31");
+        Assert.Equal(RuleStatus.Ok, r.Status);
         Assert.Empty(r.Occurrences);
     }
 

@@ -135,8 +135,8 @@ internal sealed class DateFn
         }
 
         var firstDow = (int)new DateOnly(year, month, 1).DayOfWeek;
-        var day = 1 + ((int)weekday - firstDow + 7) % 7 + (count - 1) * 7;
-        return day <= length ? day : null;
+        var day = 1L + ((int)weekday - firstDow + 7) % 7 + (count - 1L) * 7; // long: count is user-supplied
+        return day <= length ? (int)day : null;
     }
 
     private static CalEvent CalendarEvent(DateFnNode node, int year)

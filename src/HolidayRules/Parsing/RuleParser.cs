@@ -237,9 +237,10 @@ internal static class RuleParser
             if (!m.Success) return false;
             Shorten(m.Value);
             var weeks = ToNumber(m.Groups[1]) ?? 0;
-            if (weeks < 1)
+            // 520,000 weeks (about 10,000 years) already exceeds the range of DateOnly; beyond it 7 * N could overflow.
+            if (weeks is < 1 or > 520_000)
             {
-                Fail("'every N weeks' needs N of at least 1");
+                Fail("'every N weeks' needs N between 1 and 520000");
                 return true;
             }
             var year = ToNumber(m.Groups[2]) ?? 0;
