@@ -1,0 +1,83 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "SA",
+  "names": {
+    "ar": "المملكة العربية السعودية",
+    "en": "Saudi Arabia"
+  },
+  "langs": [
+    "ar",
+    "en"
+  ],
+  "zones": [
+    "Asia/Riyadh"
+  ],
+  "dayoff": "Saturday",
+  "days": {
+    "02-22 since 2022": {
+      "id": "founding-day",
+      "name": {
+        "ar": "يوم التأسيس",
+        "en": "Founding Day"
+      }
+    },
+    "09-23 since 2005": {
+      "id": "national-day",
+      "name": {
+        "ar": "اليوم الوطني",
+        "en": "National Day"
+      }
+    },
+    "30 Ramadan P4D": {
+      "id": "end-of-ramadan-eid-al-fitr",
+      "name": {
+        "en": "End of Ramadan (Eid al-Fitr)",
+        "am": "ዒድ አል ፈጥር",
+        "ar": "عيد الفطر",
+        "az": "Ramazan Bayramı",
+        "bn": "ঈদুল ফিতর",
+        "bs": "Ramazanski bajram",
+        "de": "Zuckerfest",
+        "es": "Fiesta del Eid Fitr",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ",
+        "fil": "Pagwawakas ng Ramadan",
+        "fr": "Fête de fin du Ramadan",
+        "hr": "Ramazanski bajram",
+        "id": "Hari Raya Idul Fitri",
+        "nl": "Suikerfeest (Eid al-Fitr)",
+        "mk": "Рамазан Бајрам",
+        "ms": "Hari Raya Aidil Fitri",
+        "sq": "Fitër Bajrami",
+        "tr": "Ramazan Bayramı",
+        "sr": "Рамазански Бајрам",
+        "sw": "Idd-ul-Fitr"
+      }
+    },
+    "9 Dhu al-Hijjah P4D": {
+      "id": "feast-of-the-sacrifice-eid-al-adha",
+      "name": {
+        "en": "Feast of the Sacrifice (Eid al-Adha)",
+        "am": "ዒድ አል አድሐ",
+        "ar": "عيد الأضحى",
+        "az": "Qurban Bayramı",
+        "bn": "ঈদুল আযহা",
+        "bs": "Kurbanski bajram",
+        "de": "Opferfest",
+        "es": "Fiesta del Sacrificio-Aid Al Adha",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+        "fil": "Eidul Adha",
+        "fr": "Fête du mouton",
+        "hr": "Kurban-bajram",
+        "id": "Hari Raya Idul Adha",
+        "nl": "Offerfeest (Eid Al-Adha)",
+        "mk": "Курбан Бајрам",
+        "ms": "Hari Raya Haji",
+        "sq": "Kurban Bajrami",
+        "tr": "Kurban Bayramı",
+        "sr": "Курбански Бајрам",
+        "sw": "Idd-ul-Azha"
+      }
+    }
+  }
+}

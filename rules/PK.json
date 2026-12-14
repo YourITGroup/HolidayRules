@@ -1,0 +1,224 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "PK",
+  "names": {
+    "en": "Pakistan",
+    "ur": "پاکستان"
+  },
+  "langs": [
+    "ur"
+  ],
+  "zones": [
+    "Asia/Karachi"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "02-05": {
+      "id": "kashmir-day",
+      "name": {
+        "en": "Kashmir Day",
+        "ur": "یومِ یکجہتیِ کشمیر"
+      }
+    },
+    "03-23": {
+      "id": "pakistan-day",
+      "name": {
+        "en": "Pakistan Day",
+        "ur": "یومِ پاکستان"
+      }
+    },
+    "05-01": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "05-28": {
+      "id": "youm-e-takbeer",
+      "name": {
+        "en": "Youm-e-Takbeer",
+        "ur": "یومِ تکبیر"
+      }
+    },
+    "08-14": {
+      "id": "independence-day",
+      "name": {
+        "en": "Independence Day",
+        "ur": "یومِ آزادی"
+      }
+    },
+    "11-09": {
+      "id": "iqbal-day",
+      "name": {
+        "en": "Iqbal Day",
+        "ur": "یومِ اقبال"
+      }
+    },
+    "12-25": {
+      "id": "quaid-e-azam-day",
+      "name": {
+        "en": "Quaid-e-Azam Day",
+        "ur": "یومِ قائدِاعظم"
+      }
+    },
+    "9 Muharram P2D": {
+      "id": "ashura",
+      "name": {
+        "en": "Ashura",
+        "ur": "عاشورہ"
+      }
+    },
+    "12 Rabi al-awwal": {
+      "id": "birthday-of-muhammad-mawlid",
+      "name": {
+        "en": "Birthday of Muhammad (Mawlid)",
+        "am": "መውሊድ",
+        "ar": "المولد النبويّ",
+        "bn": "ঈদে মিলাদুন্নবী",
+        "bs": "Mevlud",
+        "fr": "Mawlid",
+        "id": "Maulid Nabi Muhammad",
+        "ms": "Hari Keputeraan Nabi Muhammad S.A.W.",
+        "nl": "Geboortedag Mohammed (Mawlid an-Nabi)",
+        "sq": "Mevludi"
+      }
+    },
+    "1 Shawwal P3D": {
+      "id": "end-of-ramadan-eid-al-fitr",
+      "name": {
+        "en": "End of Ramadan (Eid al-Fitr)",
+        "am": "ዒድ አል ፈጥር",
+        "ar": "عيد الفطر",
+        "az": "Ramazan Bayramı",
+        "bn": "ঈদুল ফিতর",
+        "bs": "Ramazanski bajram",
+        "de": "Zuckerfest",
+        "es": "Fiesta del Eid Fitr",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ",
+        "fil": "Pagwawakas ng Ramadan",
+        "fr": "Fête de fin du Ramadan",
+        "hr": "Ramazanski bajram",
+        "id": "Hari Raya Idul Fitri",
+        "nl": "Suikerfeest (Eid al-Fitr)",
+        "mk": "Рамазан Бајрам",
+        "ms": "Hari Raya Aidil Fitri",
+        "sq": "Fitër Bajrami",
+        "tr": "Ramazan Bayramı",
+        "sr": "Рамазански Бајрам",
+        "sw": "Idd-ul-Fitr"
+      }
+    },
+    "10 Dhu al-Hijjah P3D": {
+      "id": "feast-of-the-sacrifice-eid-al-adha",
+      "name": {
+        "en": "Feast of the Sacrifice (Eid al-Adha)",
+        "am": "ዒድ አል አድሐ",
+        "ar": "عيد الأضحى",
+        "az": "Qurban Bayramı",
+        "bn": "ঈদুল আযহা",
+        "bs": "Kurbanski bajram",
+        "de": "Opferfest",
+        "es": "Fiesta del Sacrificio-Aid Al Adha",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+        "fil": "Eidul Adha",
+        "fr": "Fête du mouton",
+        "hr": "Kurban-bajram",
+        "id": "Hari Raya Idul Adha",
+        "nl": "Offerfeest (Eid Al-Adha)",
+        "mk": "Курбан Бајрам",
+        "ms": "Hari Raya Haji",
+        "sq": "Kurban Bajrami",
+        "tr": "Kurban Bayramı",
+        "sr": "Курбански Бајрам",
+        "sw": "Idd-ul-Azha"
+      }
+    }
+  },
+  "states": {
+    "BA": {
+      "names": {
+        "ur": "Balochistan"
+      },
+      "days": {}
+    },
+    "GB": {
+      "names": {
+        "ur": "Gilgit-Baltistan"
+      },
+      "days": {}
+    },
+    "IS": {
+      "names": {
+        "ur": "Islamabad"
+      },
+      "days": {}
+    },
+    "JK": {
+      "names": {
+        "ur": "Azad Kashmir"
+      },
+      "days": {}
+    },
+    "KP": {
+      "names": {
+        "ur": "Khyber Pakhtunkhwa"
+      },
+      "days": {}
+    },
+    "PB": {
+      "names": {
+        "ur": "Punjab"
+      },
+      "days": {}
+    },
+    "SD": {
+      "names": {
+        "ur": "Sindh"
+      },
+      "days": {}
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "BD",
+  "names": {
+    "bn": "গণপ্রজাতন্ত্রী বাংলাদেশ",
+    "en": "People’s Republic of Bangladesh"
+  },
+  "langs": [
+    "bn"
+  ],
+  "zones": [
+    "Asia/Dhaka"
+  ],
+  "dayoff": "friday",
+  "weekend": [
+    "friday",
+    "saturday"
+  ],
+  "days": {
+    "02-21": {
+      "id": "language-martyrs-day",
+      "name": {
+        "bn": "শহীদ দিবস",
+        "en": "Language Martyrs’ Day"
+      }
+    },
+    "bengali-revised 12-3": {
+      "id": "mujib-s-birthday-children-s-day",
+      "name": {
+        "bn": "মুজিব জয়ন",
+        "en": "Mujib’s Birthday & Children’s Day"
+      }
+    },
+    "bengali-revised 12-12": {
+      "id": "independence-day",
+      "name": {
+        "bn": "স্বাধীনতা দিবস",
+        "en": "Independence Day"
+      }
+    },
+    "bengali-revised 1-1": {
+      "id": "bengali-new-year-s-day",
+      "name": {
+        "bn": "পহেলা বৈশাখ",
+        "en": "Bengali New Year’s Day"
+      }
+    },
+    "bengali-revised 1-18": {
+      "id": "may-day",
+      "name": {
+        "en": "May Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节",
+        "bn": "মে দিবস"
+      }
+    },
+    "bengali-revised 4-31": {
+      "id": "national-mourning-day",
+      "name": {
+        "bn": "জাতীয় শোক দিবস",
+        "en": "National Mourning Day"
+      }
+    },
+    "12-16": {
+      "id": "victory-day",
+      "name": {
+        "bn": "বিজয় দিবস",
+        "en": "Victory Day"
+      }
+    },
+    "10 Muharram": {
+      "id": "day-of-ashura",
+      "name": {
+        "en": "Day of Ashura",
+        "ar": "عاشوراء",
+        "bn": "আশুরা",
+        "nl": "De tiende dag (Asjoera)"
+      }
+    },
+    "12 Rabi al-awwal": {
+      "id": "birthday-of-muhammad-mawlid",
+      "name": {
+        "en": "Birthday of Muhammad (Mawlid)",
+        "am": "መውሊድ",
+        "ar": "المولد النبويّ",
+        "bn": "ঈদে মিলাদুন্নবী",
+        "bs": "Mevlud",
+        "fr": "Mawlid",
+        "id": "Maulid Nabi Muhammad",
+        "ms": "Hari Keputeraan Nabi Muhammad S.A.W.",
+        "nl": "Geboortedag Mohammed (Mawlid an-Nabi)",
+        "sq": "Mevludi"
+      }
+    },
+    "1 Shawwal P3D": {
+      "id": "end-of-ramadan-eid-al-fitr",
+      "name": {
+        "en": "End of Ramadan (Eid al-Fitr)",
+        "am": "ዒድ አል ፈጥር",
+        "ar": "عيد الفطر",
+        "az": "Ramazan Bayramı",
+        "bn": "ঈদুল ফিতর",
+        "bs": "Ramazanski bajram",
+        "de": "Zuckerfest",
+        "es": "Fiesta del Eid Fitr",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ",
+        "fil": "Pagwawakas ng Ramadan",
+        "fr": "Fête de fin du Ramadan",
+        "hr": "Ramazanski bajram",
+        "id": "Hari Raya Idul Fitri",
+        "nl": "Suikerfeest (Eid al-Fitr)",
+        "mk": "Рамазан Бајрам",
+        "ms": "Hari Raya Aidil Fitri",
+        "sq": "Fitër Bajrami",
+        "tr": "Ramazan Bayramı",
+        "sr": "Рамазански Бајрам",
+        "sw": "Idd-ul-Fitr"
+      }
+    },
+    "10 Dhu al-Hijjah P3D": {
+      "id": "feast-of-the-sacrifice-eid-al-adha",
+      "name": {
+        "en": "Feast of the Sacrifice (Eid al-Adha)",
+        "am": "ዒድ አል አድሐ",
+        "ar": "عيد الأضحى",
+        "az": "Qurban Bayramı",
+        "bn": "ঈদুল আযহা",
+        "bs": "Kurbanski bajram",
+        "de": "Opferfest",
+        "es": "Fiesta del Sacrificio-Aid Al Adha",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+        "fil": "Eidul Adha",
+        "fr": "Fête du mouton",
+        "hr": "Kurban-bajram",
+        "id": "Hari Raya Idul Adha",
+        "nl": "Offerfeest (Eid Al-Adha)",
+        "mk": "Курбан Бајрам",
+        "ms": "Hari Raya Haji",
+        "sq": "Kurban Bajrami",
+        "tr": "Kurban Bayramı",
+        "sr": "Курбански Бајрам",
+        "sw": "Idd-ul-Azha"
+      }
+    },
+    "05-19": {
+      "id": "buddha-s-birthday",
+      "name": {
+        "bn": "বুদ্ধ পূর্ণিমা",
+        "en": "Buddha’s Birthday"
+      },
+      "disable": [
+        "2016-05-19",
+        "2017-05-19",
+        "2018-05-19",
+        "2019-05-19",
+        "2020-05-19"
+      ],
+      "enable": [
+        "2016-05-21",
+        "2017-05-10",
+        "2018-04-29",
+        "2019-05-19",
+        "2020-05-07"
+      ]
+    },
+    "08-24": {
+      "id": "krishna-janmashtami",
+      "name": {
+        "bn": "জন্মাষ্টমী",
+        "en": "Krishna Janmashtami"
+      },
+      "disable": [
+        "2016-08-24",
+        "2017-08-24",
+        "2018-08-24",
+        "2019-08-24",
+        "2020-08-24"
+      ],
+      "enable": [
+        "2016-08-25",
+        "2017-08-14",
+        "2018-09-02",
+        "2019-08-24",
+        "2020-08-11"
+      ]
+    },
+    "10-08": {
+      "id": "durga-puja",
+      "name": {
+        "bn": "দুর্গা পূজা",
+        "en": "Durga Puja"
+      },
+      "disable": [
+        "2016-10-08",
+        "2017-10-08",
+        "2018-10-08",
+        "2019-10-08",
+        "2020-10-08"
+      ],
+      "enable": [
+        "2016-10-11",
+        "2017-09-30",
+        "2018-10-19",
+        "2019-10-08",
+        "2020-10-25"
+      ]
+    },
+    "12-25": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    },
+    "03-25": {
+      "id": "genocide-remembrance-day",
+      "name": {
+        "en": "Genocide Remembrance Day"
+      },
+      "type": "observance"
+    },
+    "11-21": {
+      "id": "armed-forces-day",
+      "name": {
+        "en": "Armed Forces Day"
+      },
+      "type": "observance"
+    },
+    "12-14": {
+      "id": "martyred-intellectuals-day",
+      "name": {
+        "en": "Martyred Intellectuals Day"
+      },
+      "type": "observance"
+    }
+  }
+}

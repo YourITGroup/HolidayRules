@@ -1,0 +1,1186 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "IN",
+  "names": {
+    "en": "India",
+    "hi": "भारत",
+    "ta": "இந்தியா"
+  },
+  "langs": [
+    "en",
+    "hi",
+    "ta"
+  ],
+  "zones": [
+    "Asia/Kolkata"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-26": {
+      "id": "republic-day",
+      "name": {
+        "en": "Republic Day",
+        "hi": "गणतंत्र दिवस",
+        "ta": "குடியரசு தினம்"
+      },
+      "note": "Celebrates adoption of Constitution"
+    },
+    "04-14": {
+      "id": "ambedkar-jayanti",
+      "name": {
+        "en": "Ambedkar Jayanti",
+        "hi": "अम्बेडकर जयंती",
+        "ta": "அம்பேத்கர் ஜெயந்தி"
+      },
+      "note": "Birth anniversary of Dr. B. R. Ambedkar"
+    },
+    "easter -2": {
+      "id": "good-friday",
+      "name": {
+        "en": "Good Friday",
+        "am": "ስቅለት",
+        "bg": "Разпети петък",
+        "bs": "Dobar petak",
+        "cz": "Velký pátek",
+        "da": "Langfredag",
+        "de": "Karfreitag",
+        "es": "Viernes Santo",
+        "fi": "pitkäperjantai",
+        "fil": "Biyernes Santo",
+        "fo": "Langafríggjadagur",
+        "fr": "Vendredi saint",
+        "el": "Μεγάλη Παρασκευή",
+        "et": "suur reede",
+        "ge": "წითელი პარასკევი",
+        "hi": "गुड फ्राइडे",
+        "hr": "Veliki petak",
+        "hu": "nagypéntek",
+        "id": "Wafat Yesus Kristus",
+        "it": "Venerdì santo",
+        "is": "Föstudagurinn langi",
+        "kl": "tallimanngornersuaq",
+        "lb": "Karfreideg",
+        "lv": "Lielā Piektdiena",
+        "ms": "Jumat Agung",
+        "mt": "Il-Ġimgħa l-Kbira",
+        "nl": "Goede Vrijdag",
+        "no": "Langfredag",
+        "pap": "Diabierna Santo",
+        "pl": "Wielki Piątek",
+        "pt": "Sexta-Feira Santa",
+        "ro": "Vinerea Mare",
+        "sk": "Veľký piatok",
+        "sq": "E Premtja e Madhe",
+        "sr": "Католички Велики петак",
+        "sv": "långfredagen",
+        "sw": "Ijumaa Kuu",
+        "ta": "புனித வெள்ளி",
+        "vi": "Thứ sáu Tuần Thánh",
+        "zh": "耶穌受難節"
+      }
+    },
+    "08-15": {
+      "id": "independence-day",
+      "name": {
+        "en": "Independence Day",
+        "ar": "عيد الاستقلال",
+        "be": "Дзень Незалежнасці",
+        "bg": "Ден на независимостта",
+        "bs": "Dan nezavisnosti",
+        "de": "Unabhängigkeitstag",
+        "es": "Día de la Independencia",
+        "et": "iseseisvuspäev",
+        "fi": "itsenäisyyspäivä",
+        "fil": "Araw ng Kalayaan",
+        "fr": "Jour de l’Indépendance",
+        "hr": "Dan neovisnosti",
+        "hy": "Անկախության օր",
+        "id": "Hari Ulang Tahun Kemerdekaan Republik Indonesia",
+        "mk": "Ден на независноста",
+        "ms": "Hari Kebangsaan",
+        "mt": "Jum l-Indipendenza",
+        "nl": "Onafhankelijkheidsdag",
+        "pl": "Narodowe Święto Niepodległości",
+        "pt": "Dia da Independência",
+        "ro": "Ziua Independentei",
+        "sq": "Dita e Pavarësisë",
+        "sr": "Дан независности",
+        "sv": "självständighetsdagen",
+        "sw": "Siku ya uhuru",
+        "ti": "መዓልቲ ናጽነት",
+        "uk": "День Незалежності",
+        "vi": "Ngày Độc lập"
+      },
+      "note": "Marks freedom from British rule"
+    },
+    "10-02": {
+      "id": "gandhi-jayanti",
+      "name": {
+        "en": "Gandhi Jayanti",
+        "hi": "गांधी जयंती",
+        "ta": "காந்தி ஜெயந்தி"
+      },
+      "note": "Birth anniversary of Mahatma Gandhi"
+    },
+    "12-25": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      },
+      "note": "Recognized as a public holiday"
+    }
+  },
+  "states": {
+    "AN": {
+      "names": {
+        "en": "Andaman and Nicobar Islands"
+      },
+      "days": {}
+    },
+    "AP": {
+      "names": {
+        "en": "Andhra Pradesh"
+      },
+      "days": {
+        "04-05": {
+          "id": "babu-jagjivan-ram-jayanti",
+          "name": {
+            "en": "Babu Jagjivan Ram Jayanti",
+            "hi": "बाबू जगजीवन राम जयंती",
+            "ta": "பாபு ஜக்ஜீவன் ராம் ஜெயந்தி"
+          },
+          "type": "observance",
+          "note": "Birth anniversary of Babu Jagjivan Ram"
+        },
+        "11-01": {
+          "id": "formation-day",
+          "name": {
+            "en": "Formation Day",
+            "hi": "स्थापना दिवस",
+            "ta": "உருவான நாள்"
+          },
+          "note": "Formation/Liberation day"
+        }
+      }
+    },
+    "AR": {
+      "names": {
+        "en": "Arunachal Pradesh"
+      },
+      "days": {
+        "01-01": {
+          "id": "new-year-s-day",
+          "name": {
+            "en": "New Year’s Day",
+            "am": "እንቁጣጣሽ",
+            "ar": "عيد رأس السنة",
+            "az": "Yeni il",
+            "be": "Новы год",
+            "bg": "Нова Година",
+            "bs": "Novogodisnji dan",
+            "ca": "Any nou",
+            "cz": "Nový rok",
+            "da": "Nytårsdag",
+            "de": "Neujahr",
+            "el": "Πρωτοχρονιά",
+            "es": "Año Nuevo",
+            "et": "uusaasta",
+            "fi": "uudenvuodenpäivä",
+            "fil": "Araw ng Bagong Taon",
+            "fo": "Nýggjársdagur",
+            "fr": "Nouvel An",
+            "ge": "ახალი წელი",
+            "hr": "Nova godina",
+            "hu": "újév",
+            "hy": "Ամանոր",
+            "id": "Hari tahun baru",
+            "it": "Capodanno",
+            "is": "Nýársdagur",
+            "jp": "元日",
+            "kk": "Жаңа жыл",
+            "kl": "ukiortaaq",
+            "ko": "신정",
+            "lb": "Neijoerschdag",
+            "lt": "Naujieji metai",
+            "lv": "Jaunais Gads",
+            "mg": "Taom-baovao",
+            "mk": "Нова Година",
+            "ms": "Hari Tahun Baru",
+            "mt": "L-Ewwel tas-Sena",
+            "nl": "Nieuwjaar",
+            "no": "Første nyttårsdag",
+            "pap": "Aña Nobo",
+            "pl": "Nowy Rok",
+            "pt": "Ano Novo",
+            "ro": "Anul nou",
+            "ru": "Новый год",
+            "sl": "novo leto",
+            "sq": "Viti i Ri",
+            "sr": "Нова година",
+            "sv": "nyårsdagen",
+            "sw": "Mwaka mpya",
+            "th": "วันขึ้นปีใหม่",
+            "ti": "ሓዲሽ ዓመት",
+            "tr": "Yılbaşı",
+            "uk": "Новий Рік",
+            "vi": "Tết Dương lịch",
+            "zh": "元旦"
+          }
+        },
+        "02-20": {
+          "id": "state-day",
+          "name": {
+            "en": "State Day",
+            "hi": "राज्य दिवस",
+            "ta": "மாநில தினம்"
+          },
+          "note": "Arunachal Pradesh State Day"
+        },
+        "12-01": {
+          "id": "indigenous-faith-day",
+          "name": {
+            "en": "Indigenous Faith Day",
+            "hi": "स्वदेशी आस्था दिवस",
+            "ta": "பழங்குடி நம்பிக்கை தினம்"
+          },
+          "type": "observance",
+          "note": "Celebrates indigenous beliefs"
+        }
+      }
+    },
+    "AS": {
+      "names": {
+        "en": "Assam"
+      },
+      "days": {
+        "01-23": {
+          "id": "netaji-subhas-chandra-bose-jayanti",
+          "name": {
+            "en": "Netaji Subhas Chandra Bose Jayanti",
+            "hi": "नेताजी सुभाष चंद्र बोस जयंती",
+            "ta": "நேதாஜி சுபாஷ் சந்திர போஸ் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Netaji Subhas Chandra Bose"
+        },
+        "01-31": {
+          "id": "me-dam-me-phi",
+          "name": {
+            "en": "Me-Dam-Me-Phi",
+            "hi": "मे-डाम-मे-फी",
+            "ta": "மே-டாம்-மே-பி"
+          },
+          "type": "observance",
+          "note": "Ancestor worship festival of Ahom community"
+        },
+        "05-01": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          }
+        }
+      }
+    },
+    "BR": {
+      "names": {
+        "en": "Bihar"
+      },
+      "days": {
+        "03-22": {
+          "id": "bihar-day",
+          "name": {
+            "en": "Bihar Day",
+            "hi": "बिहार दिवस",
+            "ta": "பீகார் தினம்"
+          },
+          "note": "Formation day of Bihar"
+        },
+        "05-01": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          }
+        }
+      }
+    },
+    "CH": {
+      "names": {
+        "en": "Chandigarh"
+      },
+      "days": {
+        "01-05": {
+          "id": "guru-gobind-singh-jayanti",
+          "name": {
+            "en": "Guru Gobind Singh Jayanti",
+            "hi": "गुरु गोबिंद सिंह जयंती",
+            "ta": "குரு கோபிந்த் சிங் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of the 10th Sikh Guru"
+        }
+      }
+    },
+    "CT": {
+      "names": {
+        "en": "Chhattisgarh"
+      },
+      "days": {
+        "11-01": {
+          "id": "formation-day",
+          "name": {
+            "en": "Formation Day",
+            "hi": "स्थापना दिवस",
+            "ta": "உருவான நாள்"
+          },
+          "note": "Formation day of Chhattisgarh"
+        },
+        "12-18": {
+          "id": "guru-ghasidas-jayanti",
+          "name": {
+            "en": "Guru Ghasidas Jayanti",
+            "hi": "गुरु घासीदास जयंती",
+            "ta": "குரு காசிதாஸ் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Guru Ghasidas"
+        }
+      }
+    },
+    "DD": {
+      "names": {
+        "en": "Daman and Diu"
+      },
+      "days": {
+        "12-19": {
+          "id": "goa-liberation-day",
+          "name": {
+            "en": "Goa Liberation Day",
+            "hi": "गोवा मुक्ति दिवस",
+            "ta": "கோவா விடுதலை தினம்"
+          },
+          "note": "Liberation from Portuguese rule"
+        }
+      }
+    },
+    "DL": {
+      "names": {
+        "en": "Delhi"
+      },
+      "days": {}
+    },
+    "DN": {
+      "names": {
+        "en": "Dadra and Nagar Haveli"
+      },
+      "days": {}
+    },
+    "GA": {
+      "names": {
+        "en": "Goa"
+      },
+      "days": {
+        "12-03": {
+          "id": "feast-of-st-francis-xavier",
+          "name": {
+            "en": "Feast of St. Francis Xavier",
+            "hi": "संत फ्रांसिस जेवियर का उत्सव",
+            "ta": "புனித பிரான்சிஸ் சேவியர் விழா"
+          },
+          "note": "Celebration of Goa's patron saint"
+        },
+        "12-19": {
+          "id": "goa-liberation-day",
+          "name": {
+            "en": "Goa Liberation Day",
+            "hi": "गोवा मुक्ति दिवस",
+            "ta": "கோவா விடுதலை தினம்"
+          },
+          "note": "Liberation from Portuguese rule"
+        }
+      }
+    },
+    "GJ": {
+      "names": {
+        "en": "Gujarat"
+      },
+      "days": {
+        "05-01": {
+          "id": "gujarat-day",
+          "name": {
+            "en": "Gujarat Day",
+            "hi": "குஜராத் दिवस",
+            "ta": "குஜராத் தினம்"
+          },
+          "note": "Formation day of Gujarat"
+        },
+        "10-31": {
+          "id": "sardar-vallabhbhai-patel-jayanti",
+          "name": {
+            "en": "Sardar Vallabhbhai Patel Jayanti",
+            "hi": "सरदार वल्लभभाई पटेल जयंती",
+            "ta": "சர்தார் வல்லபாய் படேல் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Sardar Vallabhbhai Patel"
+        }
+      }
+    },
+    "HP": {
+      "names": {
+        "en": "Himachal Pradesh"
+      },
+      "days": {
+        "01-25": {
+          "id": "state-day",
+          "name": {
+            "en": "State Day",
+            "hi": "राज्य दिवस",
+            "ta": "மாநில தினம்"
+          },
+          "note": "Himachal Pradesh State Day"
+        },
+        "04-15": {
+          "id": "himachal-day",
+          "name": {
+            "en": "Himachal Day",
+            "hi": "हिमाचल दिवस",
+            "ta": "இமாச்சல தினம்"
+          },
+          "note": "Formation day celebration"
+        },
+        "05-09": {
+          "id": "maharana-pratap-jayanti",
+          "name": {
+            "en": "Maharana Pratap Jayanti",
+            "hi": "महाराणा प्रताप जयंती",
+            "ta": "மகாராணா பிரதாப் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Maharana Pratap"
+        },
+        "10-07": {
+          "id": "maharishi-valmiki-jayanti",
+          "name": {
+            "en": "Maharishi Valmiki Jayanti",
+            "hi": "महर्षि वाल्मीकि जयंती",
+            "ta": "மகரிஷி வால்மீகி ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Maharishi Valmiki"
+        }
+      }
+    },
+    "HR": {
+      "names": {
+        "en": "Haryana"
+      },
+      "days": {
+        "01-05": {
+          "id": "guru-gobind-singh-jayanti",
+          "name": {
+            "en": "Guru Gobind Singh Jayanti",
+            "hi": "गुरु गोबिंद सिंह जयंती",
+            "ta": "குரு கோபிந்த் சிங் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of the 10th Sikh Guru"
+        },
+        "07-31": {
+          "id": "martyrdom-day-of-shaheed-udham-singh",
+          "name": {
+            "en": "Martyrdom Day of Shaheed Udham Singh",
+            "hi": "शहीद उधम सिंह का शहीदी दिवस",
+            "ta": "தியாகி உத்தம் சிங் தியாக தினம்"
+          },
+          "note": "Martyrdom day of Shaheed Udham Singh"
+        },
+        "09-22": {
+          "id": "maharaja-agrasen-jayanti",
+          "name": {
+            "en": "Maharaja Agrasen Jayanti",
+            "hi": "महाराजा अग्रसेन जयंती",
+            "ta": "மகாராஜா அக்ரசேன் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Maharaja Agrasen"
+        },
+        "11-01": {
+          "id": "formation-day",
+          "name": {
+            "en": "Formation Day",
+            "hi": "स्थापना दिवस",
+            "ta": "உருவான நாள்"
+          },
+          "note": "Formation day of Haryana"
+        },
+        "12-26": {
+          "id": "shaheed-udham-singh-jayanti",
+          "name": {
+            "en": "Shaheed Udham Singh Jayanti",
+            "hi": "शहीद उधम सिंह जयंती",
+            "ta": "தியாகி உத்தம் சிங் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Shaheed Udham Singh"
+        }
+      }
+    },
+    "JK": {
+      "names": {
+        "en": "Jammu and Kashmir"
+      },
+      "days": {
+        "07-13": {
+          "id": "bhanu-jayanti-martyrs-day",
+          "name": {
+            "en": "Bhanu Jayanti / Martyrs’ Day",
+            "hi": "भानु जयंती / शहीद दिवस",
+            "ta": "பானு ஜெயந்தி / தியாகிகள் தினம்"
+          },
+          "note": "Birth anniversary of Bhanubhakta Acharya in Sikkim; Commemorates people killed in 1931 protests in Jammu and Kashmir"
+        }
+      }
+    },
+    "KA": {
+      "names": {
+        "en": "Karnataka"
+      },
+      "days": {
+        "04-30": {
+          "id": "basava-jayanti",
+          "name": {
+            "en": "Basava Jayanti",
+            "hi": "बसव जयंती",
+            "ta": "பசவ ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Basavanna"
+        },
+        "09-17": {
+          "id": "hyderabad-karnataka-liberation-day",
+          "name": {
+            "en": "Hyderabad-Karnataka Liberation Day",
+            "hi": "हैदराबाद-कर्नाटक मुक्ति दिवस",
+            "ta": "ஐதராபாத்-கர்நாடகா விடுதலை தினம்"
+          },
+          "note": "Liberation from Nizam's rule"
+        },
+        "11-01": {
+          "id": "karnataka-formation-day",
+          "name": {
+            "en": "Karnataka Formation Day",
+            "hi": "कर्नाटक स्थापना दिवस",
+            "ta": "கர்நாடகா உருவான நாள்"
+          },
+          "note": "Formation day of Karnataka"
+        },
+        "11-08": {
+          "id": "kanakadasa-jayanti",
+          "name": {
+            "en": "Kanakadasa Jayanti",
+            "hi": "कनकदास जयंती",
+            "ta": "கனகதாச ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Kanakadasa"
+        }
+      }
+    },
+    "KL": {
+      "names": {
+        "en": "Kerala"
+      },
+      "days": {
+        "04-21": {
+          "id": "vaisakhi",
+          "name": {
+            "en": "Vaisakhi",
+            "hi": "वैसाखी",
+            "ta": "வைகாசி"
+          },
+          "note": "Harvest festival and Sikh New Year"
+        },
+        "05-01": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          }
+        },
+        "11-01": {
+          "id": "kerala-formation-day",
+          "name": {
+            "en": "Kerala Formation Day",
+            "hi": "केरल स्थापना दिवस",
+            "ta": "கேரளா உருவான நாள்"
+          },
+          "note": "Formation day of Kerala"
+        }
+      }
+    },
+    "LD": {
+      "names": {
+        "en": "Lakshadweep"
+      },
+      "days": {}
+    },
+    "MH": {
+      "names": {
+        "en": "Maharashtra"
+      },
+      "days": {
+        "05-01": {
+          "id": "maharashtra-day",
+          "name": {
+            "en": "Maharashtra Day",
+            "hi": "महाराष्ट्र दिवस",
+            "ta": "மகாராஷ்டிரா தினம்"
+          },
+          "note": "Formation day of Maharashtra"
+        }
+      }
+    },
+    "ML": {
+      "names": {
+        "en": "Meghalaya"
+      },
+      "days": {
+        "06-15": {
+          "id": "yma-day",
+          "name": {
+            "en": "YMA Day",
+            "hi": "वाईएमए दिवस",
+            "ta": "ஒய்எம்ஏ தினம்"
+          },
+          "note": "Young Mizo Association Day"
+        },
+        "07-13": {
+          "id": "bhanu-jayanti-martyrs-day",
+          "name": {
+            "en": "Bhanu Jayanti / Martyrs’ Day",
+            "hi": "भानु जयंती / शहीद दिवस",
+            "ta": "பானு ஜெயந்தி / தியாகிகள் தினம்"
+          },
+          "note": "Birth anniversary of Bhanubhakta Acharya in Sikkim; Commemorates people killed in 1931 protests in Jammu and Kashmir"
+        },
+        "11-23": {
+          "id": "seng-kut-snem",
+          "name": {
+            "en": "Seng Kut Snem",
+            "hi": "सेंग कुट स्नेम",
+            "ta": "செங் குட் ஸ்னெம்"
+          },
+          "note": "Celebrates Khasi heritage"
+        }
+      }
+    },
+    "MN": {
+      "names": {
+        "en": "Manipur"
+      },
+      "days": {
+        "08-13": {
+          "id": "patriots-day",
+          "name": {
+            "en": "Patriots’ Day",
+            "hi": "देशभक्त दिवस",
+            "ta": "தேசபக்தர்கள் தினம்"
+          },
+          "note": "Commemorates the 1891 Anglo-Manipur War"
+        }
+      }
+    },
+    "MP": {
+      "names": {
+        "en": "Madhya Pradesh"
+      },
+      "days": {}
+    },
+    "MZ": {
+      "names": {
+        "en": "Mizoram"
+      },
+      "days": {
+        "06-30": {
+          "id": "remna-ni",
+          "name": {
+            "en": "Remna Ni",
+            "hi": "रेमना नि",
+            "ta": "ரெம்னா நி"
+          },
+          "note": "Mizoram Peace Accord Day"
+        },
+        "07-06": {
+          "id": "mhip-day",
+          "name": {
+            "en": "MHIP Day",
+            "hi": "एमएचआईपी दिवस",
+            "ta": "எம்எச்ஐபி தினம்"
+          },
+          "note": "Mizo Women's Association Day"
+        }
+      }
+    },
+    "NL": {
+      "names": {
+        "en": "Nagaland"
+      },
+      "days": {
+        "12-01": {
+          "id": "indigenous-faith-day",
+          "name": {
+            "en": "Indigenous Faith Day",
+            "hi": "स्वदेशी आस्था दिवस",
+            "ta": "பழங்குடி நம்பிக்கை தினம்"
+          },
+          "note": "Celebrates indigenous beliefs"
+        }
+      }
+    },
+    "OR": {
+      "names": {
+        "en": "Odisha"
+      },
+      "days": {
+        "04-01": {
+          "id": "odisha-day",
+          "name": {
+            "en": "Odisha Day",
+            "hi": "ओडिशा दिवस",
+            "ta": "ஒடிசா தினம்"
+          },
+          "note": "Formation day of Odisha"
+        }
+      }
+    },
+    "PB": {
+      "names": {
+        "en": "Punjab"
+      },
+      "days": {
+        "03-23": {
+          "id": "shaheed-diwas",
+          "name": {
+            "en": "Shaheed Diwas",
+            "hi": "शहीद दिवस",
+            "ta": "தியாகி தினம்"
+          },
+          "note": "Martyrdom day of Bhagat Singh, Rajguru and Sukhdev"
+        }
+      }
+    },
+    "PY": {
+      "names": {
+        "en": "Puducherry"
+      },
+      "days": {
+        "08-16": {
+          "id": "de-jure-transfer-day",
+          "name": {
+            "en": "De Jure Transfer Day",
+            "hi": "डी ज्यूरे ट्रांसफर डे",
+            "ta": "சட்டப்படி மாற்ற தினம்"
+          },
+          "note": "Marks the transfer of Puducherry to India"
+        }
+      }
+    },
+    "RJ": {
+      "names": {
+        "en": "Rajasthan"
+      },
+      "days": {
+        "05-08": {
+          "id": "rabindra-jayanti",
+          "name": {
+            "en": "Rabindra Jayanti",
+            "hi": "रवींद्र जयंती",
+            "ta": "ரவீந்திர ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Rabindranath Tagore"
+        },
+        "05-09": {
+          "id": "maharana-pratap-jayanti",
+          "name": {
+            "en": "Maharana Pratap Jayanti",
+            "hi": "महाराणा प्रताप जयंती",
+            "ta": "மகாராணா பிரதாப் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Maharana Pratap"
+        }
+      }
+    },
+    "SK": {
+      "names": {
+        "en": "Sikkim"
+      },
+      "days": {
+        "05-16": {
+          "id": "state-day",
+          "name": {
+            "en": "State Day",
+            "hi": "राज्य दिवस",
+            "ta": "மாநில தினம்"
+          },
+          "note": "Sikkim State Day"
+        }
+      }
+    },
+    "TG": {
+      "names": {
+        "en": "Telangana"
+      },
+      "days": {
+        "06-02": {
+          "id": "telangana-formation-day",
+          "name": {
+            "en": "Telangana Formation Day",
+            "hi": "तेलंगाना स्थापना दिवस",
+            "ta": "தெலுங்கானா உருவான நாள்"
+          },
+          "note": "Formation day of Telangana"
+        }
+      }
+    },
+    "TN": {
+      "names": {
+        "en": "Tamil Nadu"
+      },
+      "days": {
+        "05-01": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          }
+        }
+      }
+    },
+    "TR": {
+      "names": {
+        "en": "Tripura"
+      },
+      "days": {
+        "04-15": {
+          "id": "himachal-day",
+          "name": {
+            "en": "Himachal Day",
+            "hi": "हिमाचल दिवस",
+            "ta": "இமாச்சல தினம்"
+          },
+          "note": "Formation day celebration"
+        }
+      }
+    },
+    "UP": {
+      "names": {
+        "en": "Uttar Pradesh"
+      },
+      "days": {}
+    },
+    "UT": {
+      "names": {
+        "en": "Uttarakhand"
+      },
+      "days": {}
+    },
+    "WB": {
+      "names": {
+        "en": "West Bengal"
+      },
+      "days": {
+        "01-12": {
+          "id": "swami-vivekananda-jayanti",
+          "name": {
+            "en": "Swami Vivekananda Jayanti",
+            "hi": "स्वामी विवेकानंद जयंती",
+            "ta": "சுவாமி விவேகானந்தர் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Swami Vivekananda"
+        },
+        "01-23": {
+          "id": "netaji-subhas-chandra-bose-jayanti",
+          "name": {
+            "en": "Netaji Subhas Chandra Bose Jayanti",
+            "hi": "नेताजी सुभाष चंद्र बोस जयंती",
+            "ta": "நேதாஜி சுபாஷ் சந்திர போஸ் ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Netaji Subhas Chandra Bose"
+        },
+        "04-15": {
+          "id": "bengali-new-year",
+          "name": {
+            "en": "Bengali New Year",
+            "hi": "बांग्ला नव वर्ष",
+            "ta": "வங்க புத்தாண்டு"
+          },
+          "note": "Bengali New Year celebration"
+        },
+        "05-01": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          }
+        },
+        "05-08": {
+          "id": "rabindra-jayanti",
+          "name": {
+            "en": "Rabindra Jayanti",
+            "hi": "रवींद्र जयंती",
+            "ta": "ரவீந்திர ஜெயந்தி"
+          },
+          "note": "Birth anniversary of Rabindranath Tagore"
+        }
+      }
+    }
+  }
+}

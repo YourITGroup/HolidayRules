@@ -1,0 +1,517 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "RO",
+  "names": {
+    "ro": "Romania",
+    "en": "Romania"
+  },
+  "langs": [
+    "ro"
+  ],
+  "zones": [
+    "Europe/Bucharest"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01 P2DT": {
+      "id": "new-year-s-day",
+      "name": {
+        "ro": "Anul nou",
+        "en": "New Year’s Day"
+      }
+    },
+    "01-06": {
+      "id": "epiphany",
+      "name": {
+        "ro": "Bobotează",
+        "en": "Epiphany"
+      },
+      "active": [
+        {
+          "from": "2024-01-01"
+        }
+      ]
+    },
+    "01-07": {
+      "id": "saint-john-the-baptist",
+      "name": {
+        "ro": "Sfântul Ioan Botezătorul",
+        "en": "Saint John the Baptist"
+      },
+      "active": [
+        {
+          "from": "2024-01-01"
+        }
+      ]
+    },
+    "01-24": {
+      "id": "day-of-the-unification-of-the-romanian-principalities",
+      "name": {
+        "ro": "Ziua Unirii Principatelor Române",
+        "en": "Day of the Unification of the Romanian Principalities"
+      },
+      "active": [
+        {
+          "from": "2017-01-01"
+        }
+      ]
+    },
+    "03-08": {
+      "id": "mother-s-day",
+      "name": {
+        "ro": "Ziua Mamei",
+        "en": "Mother’s Day"
+      },
+      "type": "observance"
+    },
+    "orthodox -2": {
+      "id": "good-friday",
+      "name": {
+        "en": "Good Friday",
+        "am": "ስቅለት",
+        "bg": "Разпети петък",
+        "bs": "Dobar petak",
+        "cz": "Velký pátek",
+        "da": "Langfredag",
+        "de": "Karfreitag",
+        "es": "Viernes Santo",
+        "fi": "pitkäperjantai",
+        "fil": "Biyernes Santo",
+        "fo": "Langafríggjadagur",
+        "fr": "Vendredi saint",
+        "el": "Μεγάλη Παρασκευή",
+        "et": "suur reede",
+        "ge": "წითელი პარასკევი",
+        "hi": "गुड फ्राइडे",
+        "hr": "Veliki petak",
+        "hu": "nagypéntek",
+        "id": "Wafat Yesus Kristus",
+        "it": "Venerdì santo",
+        "is": "Föstudagurinn langi",
+        "kl": "tallimanngornersuaq",
+        "lb": "Karfreideg",
+        "lv": "Lielā Piektdiena",
+        "ms": "Jumat Agung",
+        "mt": "Il-Ġimgħa l-Kbira",
+        "nl": "Goede Vrijdag",
+        "no": "Langfredag",
+        "pap": "Diabierna Santo",
+        "pl": "Wielki Piątek",
+        "pt": "Sexta-Feira Santa",
+        "ro": "Vinerea Mare",
+        "sk": "Veľký piatok",
+        "sq": "E Premtja e Madhe",
+        "sr": "Католички Велики петак",
+        "sv": "långfredagen",
+        "sw": "Ijumaa Kuu",
+        "ta": "புனித வெள்ளி",
+        "vi": "Thứ sáu Tuần Thánh",
+        "zh": "耶穌受難節"
+      },
+      "active": [
+        {
+          "from": "2018-01-01"
+        }
+      ]
+    },
+    "orthodox": {
+      "id": "easter-sunday",
+      "name": {
+        "en": "Easter Sunday",
+        "am": "ፋሲካ",
+        "bg": "Великден",
+        "bs": "Vaskrs",
+        "cz": "Velikonoční neděle",
+        "da": "Påskedag",
+        "de": "Ostersonntag",
+        "el": "Πάσχα",
+        "es": "Pascua",
+        "et": "lihavõtted",
+        "fi": "pääsiäispäivä",
+        "fil": "Pasko ng Pagkabuhay",
+        "fo": "Páskadagur",
+        "fr": "Pâques",
+        "ge": "აღდგომა",
+        "hr": "Uskrs",
+        "hu": "húsvétvasárnap",
+        "it": "Domenica di Pasqua",
+        "is": "Páskadagur",
+        "kl": "poorskip-ullua",
+        "lb": "Ouschtersonndeg",
+        "lt": "Velykos",
+        "lv": "Lieldienas",
+        "nl": "Pasen",
+        "no": "Første påskedag",
+        "pap": "Dia Pasco di Resureccion",
+        "pl": "pierwszy dzień Wielkiej Nocy",
+        "pt": "Páscoa",
+        "ro": "Paștele",
+        "sk": "Veľká noc",
+        "sl": "velikonočna nedelja",
+        "sq": "Pashkët Katolike",
+        "sr": "Католички Васкрс",
+        "sv": "påskdagen",
+        "sw": "Pasaka",
+        "vi": "Lễ Phục Sinh",
+        "zh": "复活节"
+      }
+    },
+    "orthodox 1": {
+      "id": "easter-monday",
+      "name": {
+        "en": "Easter Monday",
+        "bg": "Велики понеделник",
+        "bs": "Uskrsni ponedjeljak",
+        "cz": "Velikonoční pondělí",
+        "da": "Anden påskedag",
+        "de": "Ostermontag",
+        "el": "Δευτέρα του Πάσχα",
+        "es": "Lunes de Pascua",
+        "fi": "toinen pääsiäispäivä",
+        "fo": "Annar páskadagur",
+        "fr": "Lundi de Pâques",
+        "ge": "აღდგომის ორშაბათი",
+        "hr": "Uskršnji ponedjeljak",
+        "hu": "húsvéthétfő",
+        "it": "Lunedì dell’Angelo",
+        "is": "Annar í páskum",
+        "kl": "poorskip-aappaa",
+        "lb": "Ouschterméindeg",
+        "lt": "Velykų pirmadienis",
+        "lv": "Otrās Lieldienas",
+        "mg": "Alatsinain'ny Paska",
+        "mk": "вториот ден на Велигден",
+        "nl": "Tweede paasdag",
+        "no": "Andre påskedag",
+        "pap": "Di dos Dia Pasco di Resureccion",
+        "pl": "drugi dzień Wielkiej Nocy",
+        "ro": "A doua zi de Paști",
+        "sk": "Veľkonočný pondelok",
+        "sl": "velikonočni ponedeljek",
+        "sr": "Католички Васкрсни понедељак",
+        "sv": "annandag påsk",
+        "sw": "Jumatatu ya Pasaka",
+        "vi": "Thứ hai phục sinh",
+        "zh": "復活節星期一"
+      }
+    },
+    "05-01": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "orthodox 39": {
+      "id": "ascension-day",
+      "name": {
+        "en": "Ascension Day",
+        "da": "Kristi Himmelfartsdag",
+        "de": "Christi Himmelfahrt",
+        "es": "Ascensión del Señor",
+        "fi": "helatorstai",
+        "fo": "Kristi Himmalsferðardagur",
+        "fr": "Ascension",
+        "id": "Kenaikan Yesus Kristus",
+        "it": "Ascensione",
+        "is": "Uppstigningardagur",
+        "kl": "qilaliarfik",
+        "mg": "Andro niakarana",
+        "lb": "Christi Himmelfaart",
+        "nl": "O.L.H. Hemelvaart",
+        "no": "Kristi himmelfartsdag",
+        "pap": "Dia di Asuncion",
+        "ro": "Ziua Eroilor",
+        "sv": "Kristi himmelsfärdsdag",
+        "vi": "Lễ Thăng Thiên"
+      },
+      "type": "observance"
+    },
+    "orthodox 49": {
+      "id": "pentecost",
+      "name": {
+        "en": "Pentecost",
+        "da": "Pinsedag",
+        "de": "Pfingstsonntag",
+        "el": "Πεντηκοστή",
+        "es": "Pentecostés",
+        "et": "nelipühade 1. püha",
+        "fi": "helluntaipäivä",
+        "fo": "Hvítusunnudagur",
+        "fr": "Pentecôte",
+        "hu": "pünkösdvasárnap",
+        "it": "Pentecoste",
+        "is": "Hvítasunnudagur",
+        "kl": "piinsip ullua",
+        "lb": "Päischtsonndeg",
+        "nl": "Pinksteren",
+        "no": "Første pinsedag",
+        "mk": "Духовден",
+        "pl": "pierwszy dzień Zielonych Świątek",
+        "ro": "Rusaliile",
+        "sl": "binkošti",
+        "sv": "pingstdagen",
+        "uk": "Трійця",
+        "vi": "Lễ Chúa Thánh Thần Hiện Xuống"
+      }
+    },
+    "orthodox 50": {
+      "id": "whit-monday",
+      "name": {
+        "en": "Whit Monday",
+        "da": "Anden Pinsedag",
+        "de": "Pfingstmontag",
+        "el": "Αγίου Πνεύματος",
+        "es": "Lunes de Pentecostés",
+        "fo": "Annar hvítusunnudagur",
+        "fr": "Lundi de Pentecôte",
+        "hu": "pünkösdhétfő",
+        "is": "Annar í hvítasunnu",
+        "it": "Lunedì di Pentecoste",
+        "kl": "piinsip aappaa",
+        "mg": "Alatsinain'ny Pentekosta",
+        "lb": "Péngschtméindeg",
+        "nl": "Tweede pinksterdag",
+        "no": "Andre pinsedag",
+        "ro": "A doua zi de Rusalii",
+        "sv": "annandag pingst"
+      }
+    },
+    "Sunday before 06-01": {
+      "id": "day-of-the-romanians-everywhere-romanian-businessperson-day",
+      "name": {
+        "ro": "Ziua Românilor de Pretutindeni, Ziua Românului de Pretutindeni",
+        "en": "Day of the Romanians Everywhere, Romanian Businessperson Day"
+      },
+      "type": "observance"
+    },
+    "06-01": {
+      "id": "children-s-day",
+      "name": {
+        "ro": "Ziua Copilului",
+        "en": "Children’s Day"
+      },
+      "active": [
+        {
+          "from": "2017-01-01"
+        }
+      ]
+    },
+    "06-26": {
+      "id": "flag-day",
+      "name": {
+        "ro": "Ziua drapelului national",
+        "en": "Flag Day"
+      },
+      "type": "observance"
+    },
+    "07-29": {
+      "id": "national-anthem-day",
+      "name": {
+        "ro": "Ziua Imnului național",
+        "en": "National Anthem Day"
+      },
+      "type": "observance"
+    },
+    "08-15": {
+      "id": "assumption",
+      "name": {
+        "en": "Assumption",
+        "de": "Mariä Himmelfahrt",
+        "es": "Asunción",
+        "fr": "Assomption",
+        "el": "Κοίμηση της Θεοτόκου",
+        "hr": "Velika Gospa",
+        "it": "Assunzione di Maria",
+        "lb": "Léiffrawëschdag",
+        "lt": "Žolinė",
+        "mg": "Asompsiona",
+        "mk": "Успение на Пресвета Богородица",
+        "mt": "Santa Marija",
+        "nl": "O.L.V. Hemelvaart",
+        "pl": "Wniebowzięcie Najświętszej Maryi Panny",
+        "pt": "Assunção de Maria",
+        "ro": "Adormirea Maicii Domnului",
+        "sl": "Marijino vnebovzetje",
+        "sq": "Shën Mëria e Gushtit",
+        "vi": "Đức Mẹ Lên Trời"
+      }
+    },
+    "11-30": {
+      "id": "st-andrew-s-day",
+      "name": {
+        "ro": "Sfântul Andrei",
+        "en": "St Andrew’s Day"
+      },
+      "active": [
+        {
+          "from": "2012-01-01"
+        }
+      ]
+    },
+    "12-01": {
+      "id": "national-holiday",
+      "name": {
+        "ro": "Ziua națională, Ziua Marii Uniri",
+        "en": "National holiday"
+      }
+    },
+    "12-08": {
+      "id": "constitution-day",
+      "name": {
+        "en": "Constitution Day",
+        "da": "Grundlovsdag",
+        "de": "Tag der Verfassung",
+        "ca": "Dia de la Constitució",
+        "es": "Día de la Constitución",
+        "fil": "Araw ng Saligang Batas",
+        "fo": "Grundlógardagur",
+        "hy": "Սահմանադրության օր",
+        "jp": "憲法記念日",
+        "ko": "제헌절",
+        "nl": "Dag van de Grondwet",
+        "no": "Grunnlovsdagen",
+        "pt": "Dia da Constituição",
+        "ro": "Ziua Constituției",
+        "sk": "Deň Ústavy",
+        "sq": "Dita e Kushtetutës",
+        "uk": "День Конституції",
+        "vi": "Ngày pháp luật"
+      },
+      "type": "observance"
+    },
+    "12-25": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    },
+    "12-26": {
+      "id": "boxing-day",
+      "name": {
+        "en": "Boxing Day",
+        "bg": "2-ри ден на Коледа",
+        "cz": "2. svátek vánoční",
+        "da": "Anden Juledag",
+        "de": "2. Weihnachtstag",
+        "de-at": "Stefanitag",
+        "de-ch": "Stephanstag",
+        "el": "Δεύτερη μέρα των Χριστουγέννων",
+        "es": "San Esteban",
+        "et": "teine jõulupüha",
+        "fi": "tapaninpäivä",
+        "fo": "Fyrsti gerandisdagur eftir jóladag",
+        "fr": "Lendemain de Noël",
+        "hr": "Sveti Stjepan",
+        "hu": "karácsony másnapja",
+        "it": "Santo Stefano",
+        "is": "Annar í jólum",
+        "kl": "juullip aappaa",
+        "lb": "Stiefesdag",
+        "lt": "2. Kalėdų diena",
+        "lv": "Otrie Ziemassvētki",
+        "nl": "Tweede kerstdag",
+        "no": "Andre juledag",
+        "pap": "Di dos Dia Pasco di Nascimento",
+        "pl": "drugi dzień Bożego Narodzenia",
+        "ro": "A doua zi de Crăciun",
+        "sk": "Druhý sviatok vianočný",
+        "sv": "annandag jul",
+        "vi": "Ngày tặng quà"
+      }
+    }
+  }
+}

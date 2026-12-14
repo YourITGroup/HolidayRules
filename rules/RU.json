@@ -1,0 +1,1025 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "RU",
+  "names": {
+    "ru": "Россия",
+    "en": "Russia"
+  },
+  "langs": [
+    "ru"
+  ],
+  "zones": [
+    "Europe/Moscow",
+    "Europe/Kaliningrad",
+    "Europe/Simferopol",
+    "Europe/Volgograd",
+    "Europe/Samara",
+    "Asia/Yekaterinburg",
+    "Asia/Omsk",
+    "Asia/Novosibirsk",
+    "Asia/Novokuznetsk",
+    "Asia/Krasnoyarsk",
+    "Asia/Irkutsk",
+    "Asia/Chita",
+    "Asia/Yakutsk",
+    "Asia/Khandyga",
+    "Asia/Vladivostok",
+    "Asia/Sakhalin",
+    "Asia/Ust-Nera",
+    "Asia/Magadan",
+    "Asia/Srednekolymsk",
+    "Asia/Kamchatka",
+    "Asia/Anadyr"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "01-02 P5D": {
+      "id": "new-year-holiday",
+      "name": {
+        "ru": "Новогодние каникулы",
+        "en": "New Year Holiday"
+      }
+    },
+    "julian 12-25": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    },
+    "01-08": {
+      "id": "new-year-holiday",
+      "name": {
+        "ru": "Новогодние каникулы",
+        "en": "New Year Holiday"
+      }
+    },
+    "02-23": {
+      "id": "defender-of-the-fatherland-day",
+      "name": {
+        "ru": "День защитника Отечества",
+        "en": "Defender of the Fatherland Day"
+      }
+    },
+    "03-08 and if sunday then next monday": {
+      "id": "international-women-s-day",
+      "name": {
+        "en": "International Women’s Day",
+        "az": "Qadınlar günü",
+        "be": "Міжнародны жаночы дзень",
+        "bg": "Ден на жената",
+        "de": "Internationaler Frauentag",
+        "fr": "Journée internationale des femmes",
+        "ge": "ქალთა საერთაშორისო დღე",
+        "hu": "nemzetközi nőnap",
+        "hy": "Կանանց տոն",
+        "kk": "Халықаралық әйелдер күні",
+        "lb": "Internationale Fraendag",
+        "nl": "Internationale Vrouwendag",
+        "no": "Kvinnedagen",
+        "pl": "Dzień Kobiet",
+        "pt": "Dia Internacional da Mulher",
+        "ro": "Ziua Internationala a Femeii",
+        "ru": "Международный женский день",
+        "sl": "Mednarodni dan žena",
+        "uk": "Міжнародний жіночий день",
+        "vi": "Quốc tế Phụ nữ",
+        "zh": "国际妇女节",
+        "ti": "መዓልቲ ኣነስቲ",
+        "es": "Día de la Mujer"
+      }
+    },
+    "2022-03-07": {
+      "id": "day-off-transferred-from-march-5",
+      "name": {
+        "ru": "Выходной день (перенос с 5 марта)",
+        "en": "Day off (transferred from March 5)"
+      }
+    },
+    "05-01": {
+      "id": "spring-and-labour-day",
+      "name": {
+        "ru": "День весны и труда",
+        "en": "Spring and Labour Day"
+      }
+    },
+    "2022-05-02": {
+      "id": "day-off-transferred-from-may-1",
+      "name": {
+        "ru": "Выходной день (перенос с 1 мая)",
+        "en": "Day off (transferred from May 1)"
+      }
+    },
+    "2022-05-03": {
+      "id": "day-off-transferred-from-january-1",
+      "name": {
+        "ru": "Выходной день (перенос с 1 января)",
+        "en": "Day off (transferred from January 1)"
+      }
+    },
+    "05-09": {
+      "id": "victory-day",
+      "name": {
+        "ru": "День Победы",
+        "en": "Victory Day"
+      }
+    },
+    "2022-05-10": {
+      "id": "day-off-transferred-from-january-2",
+      "name": {
+        "ru": "Выходной день (перенос с 2 января)",
+        "en": "Day off (transferred from January 2)"
+      }
+    },
+    "06-12": {
+      "id": "russia-day",
+      "name": {
+        "ru": "День России",
+        "en": "Russia Day"
+      }
+    },
+    "2022-06-13": {
+      "id": "day-off-transferred-from-june-12",
+      "name": {
+        "ru": "Выходной день (перенос с 12 июня)",
+        "en": "Day off (transferred from June 12)"
+      }
+    },
+    "11-04": {
+      "id": "unity-day",
+      "name": {
+        "ru": "День народного единства",
+        "en": "Unity Day"
+      }
+    }
+  },
+  "states": {
+    "AD": {
+      "names": {
+        "ru": "Республика Адыгея",
+        "en": "Republic of Adygea"
+      },
+      "days": {
+        "1 Shawwal": {
+          "id": "uraza-bayram",
+          "name": {
+            "ru": "Ураза-байрам",
+            "en": "Uraza-Bayram"
+          }
+        },
+        "orthodox 9": {
+          "id": "day-of-remembrance-of-the-departed-radonitsa",
+          "name": {
+            "ru": "День поминовения усопших (Радоница)",
+            "en": "Day of Remembrance of the Departed (Radonitsa)"
+          }
+        },
+        "10 Dhu al-Hijjah": {
+          "id": "kurban-bayram",
+          "name": {
+            "ru": "Курбан-байрам",
+            "en": "Kurban-Bayram"
+          }
+        },
+        "10-05": {
+          "id": "republic-of-adygea-formation-day",
+          "name": {
+            "ru": "День образования Республики Адыгея",
+            "en": "Republic of Adygea Formation Day"
+          }
+        }
+      }
+    },
+    "AL": {
+      "names": {
+        "ru": "Республика Алтай",
+        "en": "Altai Republic"
+      },
+      "days": {
+        "07-03": {
+          "id": "day-of-the-formation-of-the-altai-republic",
+          "name": {
+            "ru": "День образования Республики Алтай",
+            "en": "Day of the Formation of the Altai Republic"
+          }
+        }
+      }
+    },
+    "BA": {
+      "names": {
+        "ru": "Республика Башкортостан",
+        "en": "Republic of Bashkortostan"
+      },
+      "days": {
+        "1 Shawwal": {
+          "id": "uraza-bayram",
+          "name": {
+            "ru": "Ураза-байрам",
+            "en": "Uraza-Bayram"
+          }
+        },
+        "10 Dhu al-Hijjah": {
+          "id": "kurban-bayram",
+          "name": {
+            "ru": "Курбан-байрам",
+            "en": "Kurban-Bayram"
+          }
+        },
+        "10-11": {
+          "id": "republic-of-bashkortostan-day",
+          "name": {
+            "ru": "День Республики Башкортостан",
+            "en": "Republic of Bashkortostan Day"
+          }
+        }
+      }
+    },
+    "BEL": {
+      "names": {
+        "ru": "Белгородская область",
+        "en": "Belgorod Oblast"
+      },
+      "days": {
+        "07-12": {
+          "id": "prokhorovka-field-day-russia-s-third-military-field",
+          "name": {
+            "ru": "День Прохоровского поля - Третьего ратного поля России",
+            "en": "Prokhorovka Field Day - Russia’s Third Military Field"
+          }
+        }
+      }
+    },
+    "BRY": {
+      "names": {
+        "ru": "Брянская область",
+        "en": "Bryansk Oblast"
+      },
+      "days": {
+        "2026-04-21": {
+          "id": "radonitsa-day-of-special-remembrance-of-the-departed",
+          "name": {
+            "ru": "Радоница - день особого поминовения усопших",
+            "en": "Radonitsa - Day of Special Remembrance of the Departed"
+          }
+        }
+      }
+    },
+    "BU": {
+      "names": {
+        "ru": "Республика Бурятия",
+        "en": "Republic of Buryatia"
+      },
+      "days": {
+        "2026-02-18": {
+          "id": "white-month-festival-sagaalgan",
+          "name": {
+            "ru": "Праздник Белого месяца «Сагаалган»",
+            "en": "White Month Festival (Sagaalgan)"
+          }
+        }
+      }
+    },
+    "CE": {
+      "names": {
+        "ru": "Чеченская Республика",
+        "en": "Chechen Republic"
+      },
+      "days": {
+        "1 Shawwal": {
+          "id": "uraza-bayram",
+          "name": {
+            "ru": "Ураза-байрам",
+            "en": "Uraza-Bayram"
+          }
+        },
+        "10 Dhu al-Hijjah": {
+          "id": "kurban-bayram",
+          "name": {
+            "ru": "Курбан-байрам",
+            "en": "Kurban-Bayram"
+          }
+        },
+        "03-23": {
+          "id": "constitution-day-of-the-chechen-republic",
+          "name": {
+            "ru": "День Конституции Чеченской Республики",
+            "en": "Constitution Day of the Chechen Republic"
+          }
+        },
+        "04-16": {
+          "id": "peace-day-in-the-chechen-republic",
+          "name": {
+            "ru": "День мира в Чеченской Республике",
+            "en": "Peace Day in the Chechen Republic"
+          }
+        }
+      }
+    },
+    "CR": {
+      "names": {
+        "ru": "Республика Крым",
+        "en": "Republic of Crimea"
+      },
+      "days": {
+        "03-18": {
+          "id": "day-of-the-reunification-of-crimea-with-russia",
+          "name": {
+            "ru": "День воссоединения Крыма с Россией",
+            "en": "Day of the Reunification of Crimea with Russia"
+          }
+        },
+        "orthodox 1": {
+          "id": "orthodox-easter",
+          "name": {
+            "ru": "Светлое Христово Воскресение (Пасха)",
+            "en": "Orthodox Easter"
+          }
+        },
+        "orthodox 50": {
+          "id": "trinity-sunday",
+          "name": {
+            "ru": "День Святой Троицы",
+            "en": "Trinity Sunday"
+          }
+        },
+        "1 Shawwal": {
+          "id": "uraza-bayram",
+          "name": {
+            "ru": "Ораза-байрам",
+            "en": "Uraza-Bayram"
+          }
+        },
+        "10 Dhu al-Hijjah": {
+          "id": "kurban-bayram",
+          "name": {
+            "ru": "Курбан-байрам",
+            "en": "Kurban-Bayram"
+          }
+        }
+      }
+    },
+    "CU": {
+      "names": {
+        "ru": "Чувашская Республика",
+        "en": "Chuvash Republic"
+      },
+      "days": {
+        "06-24": {
+          "id": "day-of-the-chuvash-republic",
+          "name": {
+            "ru": "День Чувашской Республики",
+            "en": "Day of the Chuvash Republic"
+          }
+        }
+      }
+    },
+    "DA": {
+      "names": {
+        "ru": "Республика Дагестан",
+        "en": "Republic of Dagestan"
+      },
+      "days": {
+        "1 Shawwal": {
+          "id": "uraza-bayram",
+          "name": {
+            "ru": "Ураза-байрам",
+            "en": "Uraza-Bayram"
+          }
+        },
+        "orthodox 1": {
+          "id": "orthodox-easter",
+          "name": {
+            "ru": "Светлое Христово Воскресение (Пасха)",
+            "en": "Orthodox Easter"
+          }
+        },
+        "orthodox 9": {
+          "id": "day-of-special-remembrance-of-the-departed-radonitsa",
+          "name": {
+            "ru": "День особого поминовения усопших - Радоница",
+            "en": "Day of Special Remembrance of the Departed (Radonitsa)"
+          }
+        },
+        "07-26": {
+          "id": "constitution-day-of-the-republic-of-dagestan",
+          "name": {
+            "ru": "День Конституции Республики Дагестан",
+            "en": "Constitution Day of the Republic of Dagestan"
+          }
+        },
+        "10 Dhu al-Hijjah": {
+          "id": "kurban-bayram",
+          "name": {
+            "ru": "Курбан-байрам",
+            "en": "Kurban-Bayram"
+          }
+        },
+        "09-15": {
+          "id": "day-of-unity-of-the-peoples-of-dagestan",
+          "name": {
+            "ru": "День единства народов Дагестана",
+            "en": "Day of Unity of the Peoples of Dagestan"
+          }
+        }
+      }
+    },
+    "IN": {
+      "names": {
+        "ru": "Республика Ингушетия",
+        "en": "Republic of Ingushetia"
+      },
+      "days": {
+        "1 Shawwal": {
+          "id": "eid-al-fitr-markhash",
+          "name": {
+            "ru": "Ид аль-Фитр (Мархаш)",
+            "en": "Eid al-Fitr (Markhash)"
+          }
+        },
+        "10 Dhu al-Hijjah": {
+          "id": "eid-al-adha-ghurba",
+          "name": {
+            "ru": "Ид аль-Адха (Г1урба)",
+            "en": "Eid al-Adha (Ghurba)"
+          }
+        }
+      }
+    },
+    "IRK": {
+      "names": {
+        "ru": "Иркутская область",
+        "en": "Irkutsk Oblast"
+      },
+      "days": {
+        "2026-04-21": {
+          "id": "unity-day-of-remembrance",
+          "name": {
+            "ru": "Единый День памяти",
+            "en": "Unity Day of Remembrance"
+          }
+        }
+      }
+    },
+    "KB": {
+      "names": {
+        "ru": "Кабардино-Балкарская Республика",
+        "en": "Kabardino-Balkar Republic"
+      },
+      "days": {
+        "1 Shawwal": {
+          "id": "uraza-bayram",
+          "name": {
+            "ru": "Ураза-байрам",
+            "en": "Uraza-Bayram"
+          }
+        },
+        "10 Dhu al-Hijjah": {
+          "id": "kurban-bayram",
+          "name": {
+            "ru": "Курбан-байрам",
+            "en": "Kurban-Bayram"
+          }
+        },
+        "orthodox 9": {
+          "id": "day-of-special-remembrance-of-the-departed-radonitsa",
+          "name": {
+            "ru": "Радоница - день особого поминовения усопших",
+            "en": "Day of Special Remembrance of the Departed (Radonitsa)"
+          }
+        },
+        "03-28": {
+          "id": "day-of-the-revival-of-the-balkar-people",
+          "name": {
+            "ru": "День возрождения балкарского народа",
+            "en": "Day of the Revival of the Balkar People"
+          }
+        },
+        "05-21": {
+          "id": "day-of-remembrance-of-the-adyghe-circassian-victims-of-the-russian-caucasian-war",
+          "name": {
+            "ru": "День памяти адыгов (черкесов) - жертв Русско-Кавказской войны",
+            "en": "Day of Remembrance of the Adyghe (Circassian) Victims of the Russian-Caucasian War"
+          }
+        },
+        "09-01": {
+          "id": "statehood-day-of-the-kabardino-balkar-republic",
+          "name": {
+            "ru": "День государственности Кабардино-Балкарской Республики",
+            "en": "Statehood Day of the Kabardino-Balkar Republic"
+          }
+        },
+        "09-20": {
+          "id": "adyghe-circassian-day",
+          "name": {
+            "ru": "День адыгов (черкесов)",
+            "en": "Adyghe (Circassian) Day"
+          }
+        }
+      }
+    },
+    "KC": {
+      "names": {
+        "ru": "Карачаево-Черкесская Республика",
+        "en": "Karachay-Cherkess Republic"
+      },
+      "days": {
+        "1 Shawwal": {
+          "id": "uraza-bayram",
+          "name": {
+            "ru": "Ураза-байрам",
+            "en": "Uraza-Bayram"
+          }
+        },
+        "10 Dhu al-Hijjah": {
+          "id": "kurban-bayram",
+          "name": {
+            "ru": "Курбан-байрам",
+            "en": "Kurban-Bayram"
+          }
+        },
+        "orthodox 9": {
+          "id": "day-of-remembrance-of-the-departed-radonitsa",
+          "name": {
+            "ru": "День памяти усопших - Радоница",
+            "en": "Day of Remembrance of the Departed (Radonitsa)"
+          }
+        },
+        "05-03": {
+          "id": "day-of-the-revival-of-the-karachay-people",
+          "name": {
+            "ru": "День возрождения карачаевского народа",
+            "en": "Day of the Revival of the Karachay People"
+          }
+        }
+      }
+    },
+    "KDA": {
+      "names": {
+        "ru": "Краснодарский край",
+        "en": "Krasnodar Krai"
+      },
+      "days": {
+        "2026-04-21": {
+          "id": "radonitsa-day-of-remembrance-of-the-departed",
+          "name": {
+            "ru": "День поминовения усопших (Радоница)",
+            "en": "Radonitsa - Day of Remembrance of the Departed"
+          }
+        }
+      }
+    },
+    "KL": {
+      "names": {
+        "ru": "Республика Калмыкия",
+        "en": "Republic of Kalmykia"
+      },
+      "days": {
+        "2026-02-18": {
+          "id": "tsagan-sar",
+          "name": {
+            "ru": "Цаган Сар",
+            "en": "Tsagan Sar"
+          }
+        },
+        "07-05": {
+          "id": "republic-of-kalmykia-day",
+          "name": {
+            "ru": "День Республики Калмыкия",
+            "en": "Republic of Kalmykia Day"
+          }
+        },
+        "2026-05-31": {
+          "id": "birthday-of-buddha-shakyamuni",
+          "name": {
+            "ru": "День рождения Будды Шакьямуни",
+            "en": "Birthday of Buddha Shakyamuni"
+          }
+        },
+        "2024-12-25": {
+          "id": "zul",
+          "name": {
+            "ru": "Зул",
+            "en": "Zul"
+          }
+        },
+        "2025-12-14": {
+          "id": "zul",
+          "name": {
+            "ru": "Зул",
+            "en": "Zul"
+          }
+        },
+        "12-28": {
+          "id": "day-of-remembrance-of-the-victims-of-the-deportation-of-the-kalmyk-people",
+          "name": {
+            "ru": "День памяти жертв депортации калмыцкого народа",
+            "en": "Day of Remembrance of the Victims of the Deportation of the Kalmyk People"
+          }
+        }
+      }
+    },
+    "KO": {
+      "names": {
+        "ru": "Республика Коми",
+        "en": "Republic of Komi"
+      },
+      "days": {
+        "08-22": {
+          "id": "republic-of-komi-day",
+          "name": {
+            "ru": "День Республики Коми",
+            "en": "Republic of Komi Day"
+          }
+        }
+      }
+    },
+    "KR": {
+      "names": {
+        "ru": "Республика Карелия",
+        "en": "Republic of Karelia"
+      },
+      "days": {
+        "06-08": {
+          "id": "republic-of-karelia-day",
+          "name": {
+            "ru": "День Республики Карелии",
+            "en": "Republic of Karelia Day"
+          }
+        }
+      }
+    },
+    "MR": {
+      "names": {
+        "ru": "Республика Мордовия",
+        "en": "Republic of Mordovia"
+      },
+      "days": {
+        "2026-08-05": {
+          "id": "25th-anniversary-of-the-canonization-of-righteous-warrior-fyodor-ushakov",
+          "name": {
+            "ru": "День 25-летия канонизации святого праведного воина Феодора Ушакова",
+            "en": "25th Anniversary of the Canonization of Righteous Warrior Fyodor Ushakov"
+          }
+        }
+      }
+    },
+    "NO": {
+      "names": {
+        "ru": "Республика Северная Осетия - Алания",
+        "en": "Republic of North Ossetia-Alania"
+      },
+      "days": {
+        "2026-11-23": {
+          "id": "first-monday-of-the-uastyrdzhi-djeorguiba-festival",
+          "name": {
+            "ru": "Первый понедельник праздника Уастырджи (Джеоргуыба)",
+            "en": "First Monday of the Uastyrdzhi (Djeorguiba) Festival"
+          }
+        }
+      }
+    },
+    "OMS": {
+      "names": {
+        "ru": "Омская область",
+        "en": "Omsk Oblast"
+      },
+      "days": {
+        "2026-04-21": {
+          "id": "radonitsa-day-of-special-remembrance-of-the-departed",
+          "name": {
+            "ru": "Радоница - день особого поминовения усопших",
+            "en": "Radonitsa - Day of Special Remembrance of the Departed"
+          }
+        }
+      }
+    },
+    "PNZ": {
+      "names": {
+        "ru": "Пензенская область",
+        "en": "Penza Oblast"
+      },
+      "days": {
+        "2026-04-21": {
+          "id": "unified-day-of-remembrance-of-the-departed",
+          "name": {
+            "ru": "Единый день поминовения усопших",
+            "en": "Unified Day of Remembrance of the Departed"
+          }
+        }
+      }
+    },
+    "SA": {
+      "names": {
+        "ru": "Республика Саха (Якутия)",
+        "en": "Sakha (Yakutia) Republic"
+      },
+      "days": {
+        "04-27": {
+          "id": "republic-of-sakha-yakutia-day",
+          "name": {
+            "ru": "День Республики Саха (Якутия)",
+            "en": "Republic of Sakha (Yakutia) Day"
+          }
+        },
+        "06-21": {
+          "id": "ysyakh-national-holiday",
+          "name": {
+            "ru": "День национального праздника Ысыах",
+            "en": "Ysyakh National Holiday"
+          }
+        }
+      }
+    },
+    "SAR": {
+      "names": {
+        "ru": "Саратовская область",
+        "en": "Saratov Oblast"
+      },
+      "days": {
+        "2026-04-21": {
+          "id": "radonitsa-day-of-special-remembrance-of-the-departed",
+          "name": {
+            "ru": "Радоница - день особого поминовения усопших",
+            "en": "Radonitsa - Day of Special Remembrance of the Departed"
+          }
+        }
+      }
+    },
+    "SEV": {
+      "names": {
+        "ru": "город Севастополь",
+        "en": "Sevastopol"
+      },
+      "days": {
+        "03-18": {
+          "id": "day-of-sevastopol-s-return-to-russia",
+          "name": {
+            "ru": "День возвращения города Севастополя в Россию",
+            "en": "Day of Sevastopol’s Return to Russia"
+          }
+        },
+        "06-14": {
+          "id": "sevastopol-city-foundation-day",
+          "name": {
+            "ru": "День основания города Севастополя",
+            "en": "Sevastopol City Foundation Day"
+          }
+        }
+      }
+    },
+    "STA": {
+      "names": {
+        "ru": "Ставропольский край",
+        "en": "Stavropol Krai"
+      },
+      "days": {
+        "2026-04-21": {
+          "id": "radonitsa-day-of-remembrance-of-the-departed",
+          "name": {
+            "ru": "День поминовения усопших (Радоница)",
+            "en": "Radonitsa - Day of Remembrance of the Departed"
+          }
+        }
+      }
+    },
+    "TA": {
+      "names": {
+        "ru": "Республика Татарстан",
+        "en": "Republic of Tatarstan"
+      },
+      "days": {
+        "1 Shawwal": {
+          "id": "uraza-bayram",
+          "name": {
+            "ru": "Ураза-байрам",
+            "en": "Uraza-Bayram"
+          }
+        },
+        "10 Dhu al-Hijjah": {
+          "id": "kurban-bayram",
+          "name": {
+            "ru": "Курбан-байрам",
+            "en": "Kurban-Bayram"
+          }
+        },
+        "08-30": {
+          "id": "republic-of-tatarstan-day",
+          "name": {
+            "ru": "День Республики Татарстан",
+            "en": "Republic of Tatarstan Day"
+          }
+        },
+        "11-06": {
+          "id": "constitution-day-of-the-republic-of-tatarstan",
+          "name": {
+            "ru": "День Конституции Республики Татарстан",
+            "en": "Constitution Day of the Republic of Tatarstan"
+          }
+        }
+      }
+    },
+    "TY": {
+      "names": {
+        "ru": "Республика Тыва",
+        "en": "Republic of Tuva"
+      },
+      "days": {
+        "2024-02-10": {
+          "id": "shagaa",
+          "name": {
+            "ru": "Шагаа",
+            "en": "Shagaa"
+          }
+        },
+        "2025-03-01": {
+          "id": "shagaa",
+          "name": {
+            "ru": "Шагаа",
+            "en": "Shagaa"
+          }
+        },
+        "2026-02-18": {
+          "id": "shagaa",
+          "name": {
+            "ru": "Шагаа",
+            "en": "Shagaa"
+          }
+        },
+        "2024-05-06": {
+          "id": "constitution-day-of-the-republic-of-tuva",
+          "name": {
+            "ru": "День Конституции Республики Тыва",
+            "en": "Constitution Day of the Republic of Tuva"
+          }
+        },
+        "2025-05-06": {
+          "id": "constitution-day-of-the-republic-of-tuva",
+          "name": {
+            "ru": "День Конституции Республики Тыва",
+            "en": "Constitution Day of the Republic of Tuva"
+          }
+        },
+        "2026-05-08": {
+          "id": "constitution-day-of-the-republic-of-tuva",
+          "name": {
+            "ru": "День Конституции Республики Тыва",
+            "en": "Constitution Day of the Republic of Tuva"
+          }
+        },
+        "2024-07-19": {
+          "id": "naadym",
+          "name": {
+            "ru": "Наадым",
+            "en": "Naadym"
+          }
+        },
+        "2025-07-18": {
+          "id": "naadym",
+          "name": {
+            "ru": "Наадым",
+            "en": "Naadym"
+          }
+        },
+        "2026-07-24": {
+          "id": "naadym",
+          "name": {
+            "ru": "Наадым",
+            "en": "Naadym"
+          }
+        },
+        "08-15": {
+          "id": "republic-of-tuva-day",
+          "name": {
+            "ru": "День Республики Тыва",
+            "en": "Republic of Tuva Day"
+          }
+        }
+      }
+    },
+    "ZAB": {
+      "names": {
+        "ru": "Забайкальский край",
+        "en": "Zabaykalsky Krai"
+      },
+      "days": {
+        "2026-02-18": {
+          "id": "white-month-festival-sagaalgan",
+          "name": {
+            "ru": "Праздник Белого месяца \"Сагаалган\"",
+            "en": "White Month Festival (Sagaalgan)"
+          }
+        }
+      }
+    }
+  }
+}

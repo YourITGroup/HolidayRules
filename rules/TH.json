@@ -1,0 +1,759 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "TH",
+  "names": {
+    "en": "Thailand"
+  },
+  "langs": [
+    "en",
+    "th"
+  ],
+  "zones": [
+    "Asia/Bangkok"
+  ],
+  "dayoff": "Saturday",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "04-06": {
+      "id": "chakri-memorial-day",
+      "name": {
+        "en": "Chakri Memorial Day",
+        "th": "วันจักรี"
+      }
+    },
+    "04-13": {
+      "id": "songkran-festival",
+      "name": {
+        "en": "Songkran Festival",
+        "th": "วันสงกรานต์"
+      }
+    },
+    "04-14": {
+      "id": "songkran-festival",
+      "name": {
+        "en": "Songkran Festival",
+        "th": "วันสงกรานต์"
+      }
+    },
+    "04-15": {
+      "id": "songkran-festival",
+      "name": {
+        "en": "Songkran Festival",
+        "th": "วันสงกรานต์"
+      }
+    },
+    "05-04": {
+      "id": "coronation-day",
+      "name": {
+        "en": "Coronation Day",
+        "th": "วันฉัตรมงคล"
+      }
+    },
+    "06-03": {
+      "id": "queen-suthida-s-birthday",
+      "name": {
+        "en": "Queen Suthida’s Birthday",
+        "th": "วันเฉลิมพระชนมพรรษาสมเด็จพระนางเจ้าสุทิดา พัชรสุธาพิมลลักษณ พระบรมราชินี"
+      }
+    },
+    "07-28": {
+      "id": "king-s-birthday",
+      "name": {
+        "en": "King’s Birthday",
+        "th": "วันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระวชิรเกล้าเจ้าอยู่หัว"
+      }
+    },
+    "08-12": {
+      "id": "the-queen-mother-s-birthday",
+      "name": {
+        "en": "The Queen Mother’s Birthday",
+        "th": "วันเฉลิมพระชนมพรรษาสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง"
+      }
+    },
+    "10-13": {
+      "id": "king-bhumibol-adulyadej-memorial-day",
+      "name": {
+        "en": "King Bhumibol Adulyadej Memorial Day",
+        "th": "วันคล้ายวันสวรรคตพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร"
+      }
+    },
+    "10-23": {
+      "id": "king-chulalongkorn-day",
+      "name": {
+        "en": "King Chulalongkorn Day",
+        "th": "วันปิยมหาราช"
+      }
+    },
+    "12-05": {
+      "id": "king-bhumibol-adulyadej-s-birthday",
+      "name": {
+        "en": "King Bhumibol Adulyadej’s Birthday",
+        "th": "วันคล้ายวันพระบรมราชสมภพ พระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร"
+      }
+    },
+    "12-10": {
+      "id": "constitution-day",
+      "name": {
+        "en": "Constitution Day",
+        "th": "วันรัฐธรรมนูญ"
+      }
+    },
+    "12-31": {
+      "id": "new-year-s-eve",
+      "name": {
+        "en": "New Year’s Eve",
+        "da": "Nytårsaften",
+        "de": "Silvester",
+        "es": "Fin del Año",
+        "fi": "Uudenvuodenaatto",
+        "fil": "Bisperas ng Bagong Taon",
+        "fo": "Nýggjársaftan",
+        "fr": "Saint-Sylvestre",
+        "hu": "Szilveszter",
+        "hy": "Նոր տարվա գիշեր",
+        "is": "Gamlársdagur",
+        "it": "Ultimo dell’anno",
+        "jp": "大晦日",
+        "lb": "Silvester",
+        "lv": "Vecgada vakars",
+        "nl": "Oudejaarsavond",
+        "no": "Nyttårsaften",
+        "pl": "Sylwester",
+        "pt": "Véspera de Ano Novo",
+        "sv": "nyårsafton",
+        "th": "วันสิ้นปี",
+        "vi": "Đêm giao thừa"
+      }
+    },
+    "2010-03-01": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2011-02-18": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2012-03-07": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2013-02-25": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2014-02-14": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2015-03-04": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2016-02-22": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2017-02-11": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2018-03-01": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2019-02-19": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2020-02-08": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2021-02-26": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2022-02-16": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2023-03-06": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2024-02-24": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2025-02-13": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2026-03-03": {
+      "id": "makha-bucha",
+      "name": {
+        "en": "Makha Bucha",
+        "nl": "Magha Puja",
+        "th": "วันมาฆบูชา"
+      }
+    },
+    "2010-05-28": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2011-05-17": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2012-05-06": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2013-05-25": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2014-05-15": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2015-06-02": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2016-05-22": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2017-05-10": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2018-05-29": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2019-05-19": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2020-05-07": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2021-05-26": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2022-05-15": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2022-05-16": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      },
+      "substitute": true
+    },
+    "2023-05-04": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2024-05-22": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2025-05-12": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2026-05-31": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2010-07-25": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2011-07-15": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2012-08-02": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2013-07-22": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2014-07-11": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2015-07-30": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2016-07-19": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2017-07-08": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2018-07-27": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2019-07-16": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2020-07-04": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2021-07-24": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2022-07-13": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2023-07-31": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2024-07-19": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2025-07-10": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2026-07-29": {
+      "id": "asalha-puja",
+      "name": {
+        "en": "Asalha Puja",
+        "nl": "Asalha Puja",
+        "th": "วันอาสาฬหบูชา"
+      }
+    },
+    "2010-07-26": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2011-07-16": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2012-08-03": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2013-07-23": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2014-07-12": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2015-07-31": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2016-07-20": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2017-07-09": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2018-07-28": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2019-07-17": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2020-07-05": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2021-07-25": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2022-07-14": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2023-08-01": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2024-07-20": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2025-07-11": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    },
+    "2026-07-30": {
+      "id": "buddhist-lent",
+      "name": {
+        "en": "Buddhist Lent",
+        "nl": "Vassa",
+        "th": "วันเข้าพรรษา"
+      }
+    }
+  }
+}

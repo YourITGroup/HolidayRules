@@ -1,0 +1,694 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "TW",
+  "names": {
+    "zh": "中華民國",
+    "en": "Taiwan"
+  },
+  "langs": [
+    "zh"
+  ],
+  "zones": [
+    "Asia/Taipei"
+  ],
+  "dayoff": "",
+  "days": {
+    "01-01 and if Saturday then previous Friday if Sunday then next Monday": {
+      "id": "founding-of-the-republic-of-china",
+      "name": {
+        "en": "Founding of the Republic of China",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "中華民國開國紀念日 / 元旦"
+      },
+      "substitute": true
+    },
+    "1 day before chinese 01-0-00": {
+      "id": "day-before-chinese-new-year-s-eve",
+      "name": {
+        "en": "Day before Chinese New Year’s Eve",
+        "zh": "小年夜"
+      },
+      "active": [
+        {
+          "from": "2025-05-28"
+        }
+      ]
+    },
+    "chinese 01-0-00": {
+      "id": "chinese-new-year-s-eve",
+      "name": {
+        "en": "Chinese New Year’s Eve",
+        "zh": "農曆除夕"
+      }
+    },
+    "chinese 01-0-01": {
+      "id": "chinese-new-year",
+      "name": {
+        "en": "Chinese New Year",
+        "zh": "農曆年初一"
+      }
+    },
+    "chinese 01-0-02": {
+      "id": "the-second-day-of-the-chinese-new-year",
+      "name": {
+        "en": "The second day of the Chinese New Year",
+        "zh": "農曆年初二"
+      }
+    },
+    "chinese 01-0-03": {
+      "id": "the-third-day-of-the-chinese-new-year",
+      "name": {
+        "en": "The third day of the Chinese New Year",
+        "zh": "農曆年初三"
+      }
+    },
+    "substitutes chinese 01-0-03 if Monday then next Tuesday if Tuesday then next Wednesday if Wednesday then next Thursday if Saturday then next Monday if Sunday then next Monday": {
+      "id": "chinese-new-year",
+      "name": {
+        "en": "Chinese New Year",
+        "zh": "春節"
+      },
+      "substitute": true,
+      "active": [
+        {
+          "to": "2025-05-28"
+        }
+      ]
+    },
+    "substitutes chinese 01-0-03 if Monday then next Wednesday if Tuesday then next Thursday if Sunday then next Tuesday": {
+      "id": "chinese-new-year",
+      "name": {
+        "en": "Chinese New Year",
+        "zh": "春節"
+      },
+      "substitute": true,
+      "active": [
+        {
+          "to": "2025-05-28"
+        }
+      ]
+    },
+    "substitutes chinese 01-0-03 if Monday then next Tuesday if Tuesday then next Wednesday if Wednesday then next Thursday if Thursday then next Friday if Saturday then next Monday if Sunday then next Monday": {
+      "id": "chinese-new-year",
+      "name": {
+        "en": "Chinese New Year",
+        "zh": "春節"
+      },
+      "substitute": true,
+      "active": [
+        {
+          "from": "2025-05-28"
+        }
+      ]
+    },
+    "substitutes chinese 01-0-03 if Monday then next Wednesday if Tuesday then next Thursday if Wednesday then next Friday if Sunday then next Tuesday": {
+      "id": "chinese-new-year",
+      "name": {
+        "en": "Chinese New Year",
+        "zh": "春節"
+      },
+      "substitute": true,
+      "active": [
+        {
+          "from": "2025-05-28"
+        }
+      ]
+    },
+    "02-28 and if Saturday then previous Friday if Sunday then next Monday": {
+      "id": "peace-memorial-day",
+      "name": {
+        "en": "Peace Memorial Day",
+        "zh": "228和平紀念日"
+      },
+      "substitute": true
+    },
+    "1 day before chinese 5-01 solarterm and if Saturday then previous Friday if Sunday then next Tuesday": {
+      "id": "children-s-day",
+      "name": {
+        "en": "Children’s Day",
+        "zh": "兒童節"
+      },
+      "substitute": true,
+      "disable": [
+        "2013-04-03",
+        "2024-04-03",
+        "2041-04-03",
+        "2052-04-03",
+        "2058-04-03",
+        "2069-04-03",
+        "2075-04-03",
+        "2080-04-03",
+        "2086-04-03",
+        "2097-04-03"
+      ],
+      "enable": [
+        "2013-04-05",
+        "2024-04-05",
+        "2041-04-05",
+        "2052-04-05",
+        "2058-04-05",
+        "2069-04-05",
+        "2075-04-05",
+        "2080-04-05",
+        "2086-04-05",
+        "2097-04-05"
+      ]
+    },
+    "chinese 5-01 solarterm and if Saturday then previous Thursday if Sunday then next Monday": {
+      "id": "tomb-sweeping-day",
+      "name": {
+        "en": "Tomb Sweeping Day",
+        "zh": "民族掃墓節 / 清明節"
+      },
+      "substitute": true
+    },
+    "05-01 and if Saturday then previous Friday if Sunday then next Monday #1": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "勞動節"
+      },
+      "substitute": true,
+      "active": [
+        {
+          "from": "2025-05-28"
+        }
+      ]
+    },
+    "chinese 05-0-05 and if Saturday then previous Friday if Sunday then next Monday": {
+      "id": "dragon-boat-festival",
+      "name": {
+        "en": "Dragon Boat Festival",
+        "zh": "端午節"
+      },
+      "substitute": true
+    },
+    "chinese 08-0-15 and if Saturday then previous Friday if Sunday then next Monday": {
+      "id": "mid-autumn-festival",
+      "name": {
+        "en": "Mid-Autumn Festival",
+        "zh": "中秋節"
+      },
+      "substitute": true
+    },
+    "09-28 and if Saturday then previous Friday if Sunday then next Monday": {
+      "id": "confucius-birthday-teachers-day",
+      "name": {
+        "en": "Confucius’ Birthday / Teachers’ Day",
+        "zh": "孔子誕辰紀念日 / 教師節"
+      },
+      "substitute": true,
+      "active": [
+        {
+          "from": "2025-05-28"
+        }
+      ]
+    },
+    "10-10 and if Saturday then previous Friday if Sunday then next Monday": {
+      "id": "national-day-double-tenth-day",
+      "name": {
+        "en": "National Day / Double Tenth Day",
+        "zh": "國慶日 / 雙十節"
+      },
+      "substitute": true
+    },
+    "10-25 and if Saturday then previous Friday if Sunday then next Monday": {
+      "id": "taiwan-retrocession-and-guningtou-victory-day",
+      "name": {
+        "en": "Taiwan Retrocession and Guningtou Victory Day",
+        "zh": "臺灣光復暨金門古寧頭大捷紀念日"
+      },
+      "substitute": true,
+      "active": [
+        {
+          "from": "2025-05-28"
+        }
+      ]
+    },
+    "12-25 and if Saturday then previous Friday if Sunday then next Monday": {
+      "id": "constitution-day",
+      "name": {
+        "en": "Constitution Day",
+        "zh": "行憲紀念日"
+      },
+      "substitute": true,
+      "active": [
+        {
+          "from": "2025-05-28"
+        }
+      ]
+    },
+    "02-04": {
+      "id": "farmer-s-day",
+      "name": {
+        "en": "Farmer’s Day",
+        "zh": "農民節"
+      },
+      "type": "observance"
+    },
+    "03-08": {
+      "id": "international-women-s-day",
+      "name": {
+        "en": "International Women’s Day",
+        "az": "Qadınlar günü",
+        "be": "Міжнародны жаночы дзень",
+        "bg": "Ден на жената",
+        "de": "Internationaler Frauentag",
+        "fr": "Journée internationale des femmes",
+        "ge": "ქალთა საერთაშორისო დღე",
+        "hu": "nemzetközi nőnap",
+        "hy": "Կանանց տոն",
+        "kk": "Халықаралық әйелдер күні",
+        "lb": "Internationale Fraendag",
+        "nl": "Internationale Vrouwendag",
+        "no": "Kvinnedagen",
+        "pl": "Dzień Kobiet",
+        "pt": "Dia Internacional da Mulher",
+        "ro": "Ziua Internationala a Femeii",
+        "ru": "Международный женский день",
+        "sl": "Mednarodni dan žena",
+        "uk": "Міжнародний жіночий день",
+        "vi": "Quốc tế Phụ nữ",
+        "zh": "国际妇女节",
+        "ti": "መዓልቲ ኣነስቲ",
+        "es": "Día de la Mujer"
+      },
+      "type": "observance"
+    },
+    "03-12": {
+      "id": "arbor-day",
+      "name": {
+        "en": "Arbor Day",
+        "zh": "國父逝世紀念日"
+      },
+      "type": "observance"
+    },
+    "03-29": {
+      "id": "youth-day",
+      "name": {
+        "en": "Youth Day",
+        "zh": "靑年節"
+      },
+      "type": "observance"
+    },
+    "05-01 and if Saturday then previous Friday if Sunday then next Monday": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "勞動節"
+      },
+      "type": "observance",
+      "substitute": true,
+      "active": [
+        {
+          "to": "2025-05-28"
+        }
+      ],
+      "note": "private sector"
+    },
+    "05-04": {
+      "id": "literary-day",
+      "name": {
+        "en": "Literary Day",
+        "zh": "文藝節"
+      },
+      "type": "observance"
+    },
+    "2nd Sunday in May": {
+      "id": "mother-s-day",
+      "name": {
+        "en": "Mother’s Day",
+        "cz": "Den matek",
+        "da": "Mors Dag",
+        "de": "Muttertag",
+        "el": "Γιορτή της μητέρας",
+        "es": "Día de la Madre",
+        "et": "emadepäev",
+        "fi": "Äitienpäivä",
+        "fr": "Fête des Mères",
+        "hr": "Majčin dan",
+        "hu": "anyák napja",
+        "hy": "Ցեղասպանության զոհերի հիշատակի օր",
+        "is": "Mæðradagurinn",
+        "it": "Festa della mamma",
+        "lt": "Motinos diena",
+        "lv": "Mātes diena",
+        "nl": "Moederdag",
+        "no": "Morsdag",
+        "pt": "Dia das Mães",
+        "pl": "Dzień Matki",
+        "ro": "Ziua Mamei",
+        "sq": "Dita e Nënës",
+        "sv": "Mors dag",
+        "vi": "Ngày của mẹ",
+        "zh": "母親節"
+      },
+      "type": "observance"
+    },
+    "06-03": {
+      "id": "opium-suppression-movement-day",
+      "name": {
+        "en": "Opium Suppression Movement Day",
+        "zh": "禁菸節"
+      },
+      "type": "observance"
+    },
+    "08-08": {
+      "id": "father-s-day",
+      "name": {
+        "en": "Father’s Day",
+        "et": "isadepäev",
+        "fi": "Isänpäivä",
+        "fr": "Fête des Pères",
+        "lt": "Tėvo diena",
+        "nl": "Vaderdag",
+        "pl": "Dzień Ojca",
+        "pt": "Dia dos Pais",
+        "no": "Farsdag",
+        "sv": "Fars dag",
+        "vi": "Ngày của cha",
+        "es": "Día del Padre",
+        "zh": "父親節"
+      },
+      "type": "observance"
+    },
+    "09-01": {
+      "id": "journalist-day",
+      "name": {
+        "en": "Journalist’ Day",
+        "zh": "記者節"
+      },
+      "type": "observance"
+    },
+    "09-03": {
+      "id": "armed-forces-day",
+      "name": {
+        "en": "Armed Forces Day",
+        "zh": "軍人節"
+      },
+      "type": "observance"
+    },
+    "09-28": {
+      "id": "teachers-day",
+      "name": {
+        "en": "Teachers’ Day",
+        "zh": "孔子誕辰紀念日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "to": "2025-05-28"
+        }
+      ]
+    },
+    "10-21": {
+      "id": "overseas-chinese-day",
+      "name": {
+        "en": "Overseas Chinese Day",
+        "zh": "華僑節"
+      },
+      "type": "observance"
+    },
+    "10-25": {
+      "id": "taiwan-retrocession-day",
+      "name": {
+        "en": "Taiwan Retrocession Day",
+        "zh": "臺灣光復節"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "to": "2025-05-28"
+        }
+      ]
+    },
+    "11-12": {
+      "id": "sun-yat-sen-s-birthday",
+      "name": {
+        "en": "Sun Yat-sen’s Birthday",
+        "zh": "國父誕辰紀念日"
+      },
+      "type": "observance",
+      "note": "Also Doctors' Day and Cultural Renaissance Day"
+    },
+    "december solstice": {
+      "id": "dongzhi-festival",
+      "name": {
+        "en": "Dongzhi Festival",
+        "zh": "冬至"
+      },
+      "type": "observance"
+    },
+    "12-25": {
+      "id": "constitution-day",
+      "name": {
+        "en": "Constitution Day",
+        "zh": "行憲紀念日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "to": "2025-05-28"
+        }
+      ]
+    },
+    "chinese 01-0-15": {
+      "id": "lantern-festival",
+      "name": {
+        "en": "Lantern Festival",
+        "zh": "元宵節"
+      },
+      "type": "observance"
+    },
+    "chinese 01-0-15 #1": {
+      "id": "tourism-day",
+      "name": {
+        "en": "Tourism Day",
+        "zh": "觀光節"
+      },
+      "type": "observance"
+    },
+    "chinese 02-0-02": {
+      "id": "earth-god-s-birthday",
+      "name": {
+        "en": "Earth God’s Birthday",
+        "zh": "土地公誕辰"
+      },
+      "type": "observance"
+    },
+    "chinese 02-0-19": {
+      "id": "kuan-yin-s-birthday",
+      "name": {
+        "en": "Kuan Yin’s Birthday",
+        "zh": "觀音誕辰"
+      },
+      "type": "observance"
+    },
+    "chinese 03-0-15": {
+      "id": "god-of-medicine-s-birthday",
+      "name": {
+        "en": "God of Medicine’s Birthday",
+        "zh": "保生大帝誕辰"
+      },
+      "type": "observance"
+    },
+    "chinese 03-0-23": {
+      "id": "matsu-s-birthday",
+      "name": {
+        "en": "Matsu’s Birthday",
+        "zh": "媽祖誕辰"
+      },
+      "type": "observance"
+    },
+    "chinese 04-0-08": {
+      "id": "buddha-s-birthday",
+      "name": {
+        "en": "Buddha’s Birthday",
+        "zh": "佛誕日"
+      },
+      "type": "observance"
+    },
+    "chinese 05-0-13": {
+      "id": "kuan-kung-s-birthday",
+      "name": {
+        "en": "Kuan Kung’s Birthday",
+        "zh": "關公誕辰"
+      },
+      "type": "observance"
+    },
+    "chinese 05-0-13 #1": {
+      "id": "cheng-huang-s-birthday",
+      "name": {
+        "en": "Cheng Huang’s Birthday",
+        "zh": "城隍爺誕辰"
+      },
+      "type": "observance"
+    },
+    "chinese 07-0-07": {
+      "id": "qixi-festival",
+      "name": {
+        "en": "Qixi Festival",
+        "zh": "七夕"
+      },
+      "type": "observance"
+    },
+    "chinese 07-0-15": {
+      "id": "ghost-festival",
+      "name": {
+        "en": "Ghost Festival",
+        "zh": "中元節"
+      },
+      "type": "observance"
+    },
+    "chinese 09-0-09": {
+      "id": "double-ninth-festival",
+      "name": {
+        "en": "Double Ninth Festival",
+        "zh": "重陽節"
+      },
+      "type": "observance"
+    },
+    "chinese 10-0-15": {
+      "id": "saisiat-festival",
+      "name": {
+        "en": "Saisiat Festival",
+        "zh": "賽夏節"
+      },
+      "type": "observance"
+    }
+  }
+}

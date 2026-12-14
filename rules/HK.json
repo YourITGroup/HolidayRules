@@ -1,0 +1,254 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "HK",
+  "names": {
+    "zh": "香港",
+    "en": "Hong Kong"
+  },
+  "langs": [
+    "zh",
+    "en"
+  ],
+  "zones": [
+    "Asia/Hong_Kong"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01 not on Sunday": {
+      "id": "the-first-day-of-january",
+      "name": {
+        "en": "The first day of January",
+        "zh": "一月一日"
+      }
+    },
+    "substitutes 01-01 if Sunday then next Monday": {
+      "id": "the-day-following-the-first-day-of-january",
+      "name": {
+        "en": "The day following the first day of January",
+        "zh": "一月一日翌日"
+      }
+    },
+    "chinese 01-0-01 not on Sunday": {
+      "id": "lunar-new-year-s-day",
+      "name": {
+        "en": "Lunar New Year’s Day",
+        "zh": "農曆年初一"
+      }
+    },
+    "chinese 01-0-02 not on Sunday": {
+      "id": "the-second-day-of-lunar-new-year",
+      "name": {
+        "en": "The second day of Lunar New Year",
+        "zh": "農曆年初二"
+      }
+    },
+    "chinese 01-0-03 not on Sunday": {
+      "id": "the-third-day-of-lunar-new-year",
+      "name": {
+        "en": "The third day of Lunar New Year",
+        "zh": "農曆年初三"
+      }
+    },
+    "substitutes chinese 01-0-01 if Sunday then next Wednesday": {
+      "id": "the-fourth-day-of-lunar-new-year",
+      "name": {
+        "en": "The fourth day of Lunar New Year",
+        "zh": "農曆年初四"
+      }
+    },
+    "substitutes chinese 01-0-02 if Sunday then next Tuesday": {
+      "id": "the-fourth-day-of-lunar-new-year",
+      "name": {
+        "en": "The fourth day of Lunar New Year",
+        "zh": "農曆年初四"
+      }
+    },
+    "substitutes chinese 01-0-03 if Sunday then next Monday": {
+      "id": "the-fourth-day-of-lunar-new-year",
+      "name": {
+        "en": "The fourth day of Lunar New Year",
+        "zh": "農曆年初四"
+      }
+    },
+    "chinese 5-01 solarterm not on Sunday": {
+      "id": "ching-ming-festival",
+      "name": {
+        "en": "Ching Ming Festival",
+        "zh": "清明節"
+      }
+    },
+    "substitutes chinese 5-01 solarterm if Sunday then next Monday": {
+      "id": "the-day-following-ching-ming-festival",
+      "name": {
+        "en": "The day following Ching Ming Festival",
+        "zh": "清明節翌日"
+      }
+    },
+    "easter -2": {
+      "id": "good-friday",
+      "name": {
+        "en": "Good Friday",
+        "zh": "耶穌受難節"
+      }
+    },
+    "easter -1": {
+      "id": "the-day-following-good-friday",
+      "name": {
+        "en": "The day following Good Friday",
+        "zh": "耶穌受難節翌日"
+      }
+    },
+    "easter 1": {
+      "id": "easter-monday",
+      "name": {
+        "en": "Easter Monday",
+        "zh": "復活節星期一"
+      },
+      "disable": [
+        "2021-04-05",
+        "2026-04-06"
+      ]
+    },
+    "2021-04-06": {
+      "id": "the-day-following-easter-monday",
+      "name": {
+        "en": "The day following Easter Monday",
+        "zh": "復活節星期一翌日"
+      }
+    },
+    "2026-04-07": {
+      "id": "the-day-following-easter-monday",
+      "name": {
+        "en": "The day following Easter Monday",
+        "zh": "復活節星期一翌日"
+      }
+    },
+    "05-01 not on Sunday": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "zh": "勞動節"
+      }
+    },
+    "substitutes 05-01 if Sunday then next Monday": {
+      "id": "the-day-following-labour-day",
+      "name": {
+        "en": "The day following Labour Day",
+        "zh": "勞動節翌日"
+      }
+    },
+    "chinese 04-0-08 not on Sunday": {
+      "id": "birthday-of-the-buddha",
+      "name": {
+        "en": "Birthday of the Buddha",
+        "zh": "佛誕"
+      }
+    },
+    "substitutes chinese 04-0-08 if Sunday then next Monday": {
+      "id": "the-day-following-birthday-of-the-buddha",
+      "name": {
+        "en": "The day following Birthday of the Buddha",
+        "zh": "佛誕翌日"
+      }
+    },
+    "chinese 05-0-05 not on Sunday": {
+      "id": "tuen-ng-festival",
+      "name": {
+        "en": "Tuen Ng Festival",
+        "zh": "端午節"
+      }
+    },
+    "substitutes chinese 05-0-05 if Sunday then next Monday": {
+      "id": "the-day-following-tuen-ng-festival",
+      "name": {
+        "en": "The day following Tuen Ng Festival",
+        "zh": "端午節翌日"
+      }
+    },
+    "07-01 not on Sunday": {
+      "id": "hong-kong-special-administrative-region-establishment-day",
+      "name": {
+        "en": "Hong Kong Special Administrative Region Establishment Day",
+        "zh": "香港特別行政區成立紀念日"
+      }
+    },
+    "substitutes 07-01 if Sunday then next Monday": {
+      "id": "the-day-following-hong-kong-special-administrative-region-establishment-day",
+      "name": {
+        "en": "The day following Hong Kong Special Administrative Region Establishment Day",
+        "zh": "香港特別行政區成立紀念日翌日"
+      }
+    },
+    "chinese 08-0-16 not on Sunday": {
+      "id": "the-day-following-the-chinese-mid-autumn-festival",
+      "name": {
+        "en": "The day following the Chinese Mid-Autumn Festival",
+        "zh": "中秋節翌日"
+      }
+    },
+    "substitutes chinese 08-0-16 if Sunday then next Monday": {
+      "id": "the-second-day-following-the-chinese-mid-autumn-festival",
+      "name": {
+        "en": "The second day following the Chinese Mid-Autumn Festival",
+        "zh": "中秋節後第二日"
+      }
+    },
+    "10-01 not on Sunday": {
+      "id": "national-day",
+      "name": {
+        "en": "National Day",
+        "zh": "國慶日"
+      }
+    },
+    "substitutes 10-01 if Sunday then next Monday": {
+      "id": "the-day-following-national-day",
+      "name": {
+        "en": "The day following National Day",
+        "zh": "國慶日翌日"
+      }
+    },
+    "chinese 09-0-09 not on Sunday": {
+      "id": "chung-yeung-festival",
+      "name": {
+        "en": "Chung Yeung Festival",
+        "zh": "重陽節"
+      }
+    },
+    "substitutes chinese 09-0-09 if Sunday then next Monday": {
+      "id": "the-day-following-chung-yeung-festival",
+      "name": {
+        "en": "The day following Chung Yeung Festival",
+        "zh": "重陽節翌日"
+      }
+    },
+    "12-25 not on Sunday": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "zh": "聖誕節"
+      }
+    },
+    "12-26 not on Sunday": {
+      "id": "the-first-weekday-after-christmas-day",
+      "name": {
+        "en": "The first weekday after Christmas Day",
+        "zh": "聖誕節後第一個周日"
+      }
+    },
+    "substitutes 12-25 if Sunday then next Tuesday": {
+      "id": "the-second-weekday-after-christmas-day",
+      "name": {
+        "en": "The second weekday after Christmas Day",
+        "zh": "聖誕節後第二個周日"
+      }
+    },
+    "substitutes 12-26 if Sunday then next Monday": {
+      "id": "the-first-weekday-after-christmas-day",
+      "name": {
+        "en": "The first weekday after Christmas Day",
+        "zh": "聖誕節後第一個周日"
+      }
+    }
+  }
+}

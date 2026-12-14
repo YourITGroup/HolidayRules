@@ -1,0 +1,17 @@
+[
+  {
+    "region": "BL",
+    "rule": "easter -47",
+    "reason": "type corrected at import; date-holidays drops the holiday"
+  },
+  {
+    "region": "FR/BL",
+    "rule": "easter -47",
+    "reason": "type corrected at import; date-holidays drops the holiday"
+  },
+  {
+    "region": "HR",
+    "rule": "10-08",
+    "reason": "type corrected at import; date-holidays drops the holiday"
+  }
+]

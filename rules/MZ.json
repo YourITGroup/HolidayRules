@@ -1,0 +1,370 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "MZ",
+  "names": {
+    "pt": "Moçambique",
+    "en": "Mozambique"
+  },
+  "langs": [
+    "pt"
+  ],
+  "zones": [
+    "Africa/Maputo"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Dia da Fraternidade universal",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "substitutes 01-01 if sunday then next monday": {
+      "id": "public-holiday",
+      "name": {
+        "en": "Public Holiday",
+        "fr": "Jour férié légaux",
+        "nl": "Wettelijke feestdag",
+        "pt": "Feriado Obrigatório",
+        "vi": "Nghỉ lễ Toàn Quốc"
+      }
+    },
+    "02-03": {
+      "id": "heroes-day",
+      "name": {
+        "pt": "Dia dos heróis moçambicanos",
+        "en": "Heroes’ Day"
+      }
+    },
+    "substitutes 02-03 if sunday then next monday": {
+      "id": "public-holiday",
+      "name": {
+        "en": "Public Holiday",
+        "fr": "Jour férié légaux",
+        "nl": "Wettelijke feestdag",
+        "pt": "Feriado Obrigatório",
+        "vi": "Nghỉ lễ Toàn Quốc"
+      }
+    },
+    "04-07": {
+      "id": "women-s-day",
+      "name": {
+        "pt": "Dia da Mulher Moçambicana",
+        "en": "Women’s Day"
+      }
+    },
+    "substitutes 04-07 if sunday then next monday": {
+      "id": "public-holiday",
+      "name": {
+        "en": "Public Holiday",
+        "fr": "Jour férié légaux",
+        "nl": "Wettelijke feestdag",
+        "pt": "Feriado Obrigatório",
+        "vi": "Nghỉ lễ Toàn Quốc"
+      }
+    },
+    "05-01": {
+      "id": "workers-day",
+      "name": {
+        "en": "Workers’ Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia Internacional dos Trabalhadores",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "substitutes 05-01 if sunday then next monday": {
+      "id": "public-holiday",
+      "name": {
+        "en": "Public Holiday",
+        "fr": "Jour férié légaux",
+        "nl": "Wettelijke feestdag",
+        "pt": "Feriado Obrigatório",
+        "vi": "Nghỉ lễ Toàn Quốc"
+      }
+    },
+    "1st sunday in May": {
+      "id": "mother-s-day",
+      "name": {
+        "en": "Mother’s Day",
+        "cz": "Den matek",
+        "da": "Mors Dag",
+        "de": "Muttertag",
+        "el": "Γιορτή της μητέρας",
+        "es": "Día de la Madre",
+        "et": "emadepäev",
+        "fi": "Äitienpäivä",
+        "fr": "Fête des Mères",
+        "hr": "Majčin dan",
+        "hu": "anyák napja",
+        "hy": "Ցեղասպանության զոհերի հիշատակի օր",
+        "is": "Mæðradagurinn",
+        "it": "Festa della mamma",
+        "lt": "Motinos diena",
+        "lv": "Mātes diena",
+        "nl": "Moederdag",
+        "no": "Morsdag",
+        "pt": "Dia das Mães",
+        "pl": "Dzień Matki",
+        "ro": "Ziua Mamei",
+        "sq": "Dita e Nënës",
+        "sv": "Mors dag",
+        "vi": "Ngày của mẹ"
+      },
+      "type": "observance"
+    },
+    "06-25": {
+      "id": "independence-day",
+      "name": {
+        "en": "Independence Day",
+        "ar": "عيد الاستقلال",
+        "be": "Дзень Незалежнасці",
+        "bg": "Ден на независимостта",
+        "bs": "Dan nezavisnosti",
+        "de": "Unabhängigkeitstag",
+        "es": "Día de la Independencia",
+        "et": "iseseisvuspäev",
+        "fi": "itsenäisyyspäivä",
+        "fil": "Araw ng Kalayaan",
+        "fr": "Jour de l’Indépendance",
+        "hr": "Dan neovisnosti",
+        "hy": "Անկախության օր",
+        "id": "Hari Ulang Tahun Kemerdekaan Republik Indonesia",
+        "mk": "Ден на независноста",
+        "ms": "Hari Kebangsaan",
+        "mt": "Jum l-Indipendenza",
+        "nl": "Onafhankelijkheidsdag",
+        "pl": "Narodowe Święto Niepodległości",
+        "pt": "Dia da Independência Nacional",
+        "ro": "Ziua Independentei",
+        "sq": "Dita e Pavarësisë",
+        "sr": "Дан независности",
+        "sv": "självständighetsdagen",
+        "sw": "Siku ya uhuru",
+        "ti": "መዓልቲ ናጽነት",
+        "uk": "День Незалежності",
+        "vi": "Ngày Độc lập"
+      }
+    },
+    "substitutes 06-25 if sunday then next monday": {
+      "id": "public-holiday",
+      "name": {
+        "en": "Public Holiday",
+        "fr": "Jour férié légaux",
+        "nl": "Wettelijke feestdag",
+        "pt": "Feriado Obrigatório",
+        "vi": "Nghỉ lễ Toàn Quốc"
+      }
+    },
+    "09-07": {
+      "id": "lusaka-peace-agreement",
+      "name": {
+        "pt": "Dia da Vitória",
+        "en": "Lusaka Peace Agreement"
+      }
+    },
+    "substitutes 09-07 if sunday then next monday": {
+      "id": "public-holiday",
+      "name": {
+        "en": "Public Holiday",
+        "fr": "Jour férié légaux",
+        "nl": "Wettelijke feestdag",
+        "pt": "Feriado Obrigatório",
+        "vi": "Nghỉ lễ Toàn Quốc"
+      }
+    },
+    "09-25": {
+      "id": "defense-force-s-day",
+      "name": {
+        "pt": "Dia das Forças Armadas de Libertação Nacional",
+        "en": "Defense Force’s Day"
+      }
+    },
+    "substitutes 09-25 if sunday then next monday": {
+      "id": "public-holiday",
+      "name": {
+        "en": "Public Holiday",
+        "fr": "Jour férié légaux",
+        "nl": "Wettelijke feestdag",
+        "pt": "Feriado Obrigatório",
+        "vi": "Nghỉ lễ Toàn Quốc"
+      }
+    },
+    "10-04": {
+      "id": "peace-and-reconciliation-day",
+      "name": {
+        "pt": "Dia da Paz e Reconciliação",
+        "en": "Peace and Reconciliation Day"
+      }
+    },
+    "substitutes 10-04 if sunday then next monday": {
+      "id": "public-holiday",
+      "name": {
+        "en": "Public Holiday",
+        "fr": "Jour férié légaux",
+        "nl": "Wettelijke feestdag",
+        "pt": "Feriado Obrigatório",
+        "vi": "Nghỉ lễ Toàn Quốc"
+      }
+    },
+    "12-25": {
+      "id": "family-day",
+      "name": {
+        "en": "Family Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Dia da Família",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    },
+    "substitutes 12-25 if sunday then next monday": {
+      "id": "public-holiday",
+      "name": {
+        "en": "Public Holiday",
+        "fr": "Jour férié légaux",
+        "nl": "Wettelijke feestdag",
+        "pt": "Feriado Obrigatório",
+        "vi": "Nghỉ lễ Toàn Quốc"
+      }
+    }
+  }
+}
