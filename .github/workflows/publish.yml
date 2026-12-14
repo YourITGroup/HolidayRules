@@ -83,7 +83,6 @@ jobs:
     if: vars.NUGET_USER != ''
     runs-on: ubuntu-latest
     permissions:
-      contents: write
       id-token: write
     steps:
       - uses: actions/checkout@v7
@@ -103,7 +102,21 @@ jobs:
         run: dotnet nuget push "artifacts/nupkg/*.nupkg" --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json --skip-duplicate
         env:
           NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
+
+  tag:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
       - name: Tag the release
+        env:
+          TAG: data-v${{ needs.build.outputs.version }}
         run: |
-          git tag "data-v${{ needs.build.outputs.version }}"
-          git push origin "data-v${{ needs.build.outputs.version }}"
+          if git ls-remote --exit-code --tags origin "refs/tags/$TAG" >/dev/null; then
+            echo "$TAG already exists; nothing to do"
+          else
+            git tag "$TAG"
+            git push origin "refs/tags/$TAG"
+          fi
