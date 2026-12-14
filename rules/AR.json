@@ -1,0 +1,1082 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "AR",
+  "names": {
+    "es": "Argentina",
+    "en": "Argentina"
+  },
+  "langs": [
+    "es"
+  ],
+  "zones": [
+    "America/Argentina/Buenos_Aires",
+    "America/Argentina/Cordoba",
+    "America/Argentina/Salta",
+    "America/Argentina/Jujuy",
+    "America/Argentina/Tucuman",
+    "America/Argentina/Catamarca",
+    "America/Argentina/La_Rioja",
+    "America/Argentina/San_Juan",
+    "America/Argentina/Mendoza",
+    "America/Argentina/San_Luis",
+    "America/Argentina/Rio_Gallegos",
+    "America/Argentina/Ushuaia"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "easter -48": {
+      "id": "shrove-monday",
+      "name": {
+        "en": "Shrove Monday",
+        "de": "Rosenmontag",
+        "es": "Carnaval",
+        "fr": "Lundi de Carnaval",
+        "lb": "Fuesméindeg",
+        "nl": "Carnavalsmaandag",
+        "pap": "Dialuna di Carnaval",
+        "vi": "Ngày thứ hai hoa hồng"
+      },
+      "active": [
+        {
+          "to": "1976-06-14"
+        },
+        {
+          "from": "2010-11-03"
+        }
+      ]
+    },
+    "easter -47": {
+      "id": "shrove-tuesday",
+      "name": {
+        "en": "Shrove Tuesday",
+        "es": "Carnaval",
+        "de": "Faschingsdienstag",
+        "hr": "Pokladni utorak",
+        "hu": "húshagyó kedd",
+        "nl": "Vastenavond",
+        "pl": "Ostatki",
+        "pt": "Carnaval",
+        "vi": "Thứ ba mập béo"
+      },
+      "active": [
+        {
+          "to": "1976-06-14"
+        },
+        {
+          "from": "2010-11-03"
+        }
+      ]
+    },
+    "03-24": {
+      "id": "day-of-remembrance-for-truth-and-justice",
+      "name": {
+        "en": "Day of Remembrance for Truth and Justice",
+        "es": "Día Nacional de la Memoria por la Verdad y la Justicia"
+      },
+      "active": [
+        {
+          "from": "2006-03-21"
+        }
+      ]
+    },
+    "easter -3": {
+      "id": "maundy-thursday",
+      "name": {
+        "en": "Maundy Thursday",
+        "cz": "Zelený čtvrtek",
+        "da": "Skærtorsdag",
+        "de": "Gründonnerstag",
+        "es": "Jueves Santo",
+        "fil": "Huwebes Santo",
+        "fo": "Skírhósdagur",
+        "fr": "Jeudi saint",
+        "is": "Skírdagur",
+        "it": "Giovedì santo",
+        "kl": "sisamanngortoq illernartoq",
+        "lb": "Gréngen Donneschdeg",
+        "nl": "Witte Donderdag",
+        "no": "Skjærtorsdag",
+        "pl": "Wielki Czwartek",
+        "sv": "skärtorsdagen",
+        "vi": "Thứ năm Tuần Thánh"
+      },
+      "type": "bank"
+    },
+    "easter -2": {
+      "id": "good-friday",
+      "name": {
+        "en": "Good Friday",
+        "am": "ስቅለት",
+        "bg": "Разпети петък",
+        "bs": "Dobar petak",
+        "cz": "Velký pátek",
+        "da": "Langfredag",
+        "de": "Karfreitag",
+        "es": "Viernes Santo",
+        "fi": "pitkäperjantai",
+        "fil": "Biyernes Santo",
+        "fo": "Langafríggjadagur",
+        "fr": "Vendredi saint",
+        "el": "Μεγάλη Παρασκευή",
+        "et": "suur reede",
+        "ge": "წითელი პარასკევი",
+        "hi": "गुड फ्राइडे",
+        "hr": "Veliki petak",
+        "hu": "nagypéntek",
+        "id": "Wafat Yesus Kristus",
+        "it": "Venerdì santo",
+        "is": "Föstudagurinn langi",
+        "kl": "tallimanngornersuaq",
+        "lb": "Karfreideg",
+        "lv": "Lielā Piektdiena",
+        "ms": "Jumat Agung",
+        "mt": "Il-Ġimgħa l-Kbira",
+        "nl": "Goede Vrijdag",
+        "no": "Langfredag",
+        "pap": "Diabierna Santo",
+        "pl": "Wielki Piątek",
+        "pt": "Sexta-Feira Santa",
+        "ro": "Vinerea Mare",
+        "sk": "Veľký piatok",
+        "sq": "E Premtja e Madhe",
+        "sr": "Католички Велики петак",
+        "sv": "långfredagen",
+        "sw": "Ijumaa Kuu",
+        "ta": "புனித வெள்ளி",
+        "vi": "Thứ sáu Tuần Thánh",
+        "zh": "耶穌受難節"
+      }
+    },
+    "1983-04-02": {
+      "id": "day-of-the-malvinas-south-georgia-and-south-sandwich-islands",
+      "name": {
+        "en": "Day of the Malvinas, South Georgia and South Sandwich Islands",
+        "es": "Día de las Islas Malvinas, Georgias del Sur y Sandwich del Sur"
+      }
+    },
+    "04-02 if tuesday,wednesday then previous monday if thursday,friday then next monday": {
+      "id": "day-of-the-veterans-and-the-fallen-in-the-malvinas-war",
+      "name": {
+        "en": "Day of the Veterans and the Fallen in the Malvinas War",
+        "es": "Día del Veterano y de los Caídos en la guerra en Malvinas"
+      },
+      "active": [
+        {
+          "from": "2000-12-22",
+          "to": "2006-06-30"
+        }
+      ]
+    },
+    "04-02": {
+      "id": "day-of-the-veterans-and-the-fallen-in-the-malvinas-war",
+      "name": {
+        "en": "Day of the Veterans and the Fallen in the Malvinas War",
+        "es": "Día del Veterano y de los Caídos en la Guerra de Malvinas"
+      },
+      "active": [
+        {
+          "from": "2006-07-01"
+        }
+      ],
+      "disable": [
+        "2020-04-02"
+      ],
+      "enable": [
+        "2020-03-31"
+      ]
+    },
+    "05-01": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "05-25": {
+      "id": "day-of-the-may-revolution",
+      "name": {
+        "en": "Day of the May Revolution",
+        "es": "Día de la Revolución de Mayo"
+      }
+    },
+    "06-10": {
+      "id": "day-of-affirmation-of-argentine-rights-over-the-malvinas-islands-and-antarctic-sector",
+      "name": {
+        "en": "Day of Affirmation of Argentine Rights over the Malvinas, Islands and Antarctic Sector",
+        "es": "Día de la Afirmación de los Derechos Argentinos sobre las Malvinas, Islas y Sector Antártico"
+      },
+      "active": [
+        {
+          "from": "1984-03-23",
+          "to": "1988-05-17"
+        }
+      ]
+    },
+    "06-10 if tuesday,wednesday then previous monday if thursday,friday then next monday": {
+      "id": "day-of-affirmation-of-argentine-rights-over-the-malvinas-islands-and-antarctic-sector",
+      "name": {
+        "en": "Day of Affirmation of Argentine Rights over the Malvinas, Islands and Antarctic Sector",
+        "es": "Día de la Afirmación de los Derechos Argentinos sobre las Malvinas, Islas y Sector Antártico"
+      },
+      "active": [
+        {
+          "from": "1988-05-18",
+          "to": "2000-12-15"
+        }
+      ]
+    },
+    "06-17 if tuesday,wednesday then previous monday if thursday,friday then next monday": {
+      "id": "anniversary-of-the-passing-to-immortality-of-general-martin-miguel-de-guemes",
+      "name": {
+        "en": "Anniversary of the Passing to Immortality of General Martín Miguel de Güemes",
+        "es": "Paso a la Inmortalidad del General Don Martín Miguel de Güemes"
+      },
+      "active": [
+        {
+          "from": "2016-06-11"
+        }
+      ]
+    },
+    "06-20 #1": {
+      "id": "national-flag-day",
+      "name": {
+        "en": "National Flag Day",
+        "es": "Día de la Bandera"
+      },
+      "active": [
+        {
+          "from": "1938-06-08",
+          "to": "1988-05-23"
+        },
+        {
+          "from": "1991-12-18",
+          "to": "1995-01-10"
+        }
+      ]
+    },
+    "06-20 #2": {
+      "id": "anniversary-of-the-passing-to-immortality-of-general-manuel-belgrano",
+      "name": {
+        "en": "Anniversary of the Passing to Immortality of General Manuel Belgrano",
+        "es": "Paso a la Inmortalidad del General D. Manuel Belgrano"
+      },
+      "active": [
+        {
+          "from": "2010-11-03"
+        }
+      ]
+    },
+    "06-20 if tuesday,wednesday then previous monday if thursday,friday then next monday": {
+      "id": "national-flag-day",
+      "name": {
+        "en": "National Flag Day",
+        "es": "Día de la Bandera"
+      },
+      "active": [
+        {
+          "from": "1988-05-24",
+          "to": "1991-12-17"
+        }
+      ]
+    },
+    "3rd monday in June": {
+      "id": "anniversary-of-the-passing-to-immortality-of-general-manuel-belgrano",
+      "name": {
+        "en": "Anniversary of the Passing to Immortality of General Manuel Belgrano",
+        "es": "Paso a la Inmortalidad del General D. Manuel Belgrano"
+      },
+      "active": [
+        {
+          "from": "1995-01-11",
+          "to": "2010-11-02"
+        }
+      ]
+    },
+    "07-09": {
+      "id": "independence-day",
+      "name": {
+        "en": "Independence Day",
+        "ar": "عيد الاستقلال",
+        "be": "Дзень Незалежнасці",
+        "bg": "Ден на независимостта",
+        "bs": "Dan nezavisnosti",
+        "de": "Unabhängigkeitstag",
+        "es": "Día de la Independencia",
+        "et": "iseseisvuspäev",
+        "fi": "itsenäisyyspäivä",
+        "fil": "Araw ng Kalayaan",
+        "fr": "Jour de l’Indépendance",
+        "hr": "Dan neovisnosti",
+        "hy": "Անկախության օր",
+        "id": "Hari Ulang Tahun Kemerdekaan Republik Indonesia",
+        "mk": "Ден на независноста",
+        "ms": "Hari Kebangsaan",
+        "mt": "Jum l-Indipendenza",
+        "nl": "Onafhankelijkheidsdag",
+        "pl": "Narodowe Święto Niepodległości",
+        "pt": "Dia da Independência",
+        "ro": "Ziua Independentei",
+        "sq": "Dita e Pavarësisë",
+        "sr": "Дан независности",
+        "sv": "självständighetsdagen",
+        "sw": "Siku ya uhuru",
+        "ti": "መዓልቲ ናጽነት",
+        "uk": "День Незалежності",
+        "vi": "Ngày Độc lập"
+      }
+    },
+    "08-17": {
+      "id": "anniversary-of-the-passing-to-immortality-of-general-jose-de-san-martin",
+      "name": {
+        "en": "Anniversary of the Passing to Immortality of General José de San Martín",
+        "es": "Paso a la Inmortalidad del General José de San Martín"
+      },
+      "active": [
+        {
+          "from": "1938-09-01",
+          "to": "1988-05-23"
+        },
+        {
+          "from": "1994-09-30",
+          "to": "1995-01-10"
+        }
+      ]
+    },
+    "08-17 if tuesday,wednesday then previous monday if thursday,friday then next monday": {
+      "id": "anniversary-of-the-passing-to-immortality-of-general-jose-de-san-martin",
+      "name": {
+        "en": "Anniversary of the Passing to Immortality of General José de San Martín",
+        "es": "Paso a la Inmortalidad del General José de San Martín"
+      },
+      "active": [
+        {
+          "from": "1988-05-24",
+          "to": "1994-09-29"
+        },
+        {
+          "from": "2017-01-24"
+        }
+      ]
+    },
+    "3rd monday in August": {
+      "id": "anniversary-of-the-passing-to-immortality-of-general-jose-de-san-martin",
+      "name": {
+        "en": "Anniversary of the Passing to Immortality of General José de San Martín",
+        "es": "Paso a la Inmortalidad del General José de San Martín"
+      },
+      "active": [
+        {
+          "from": "1995-01-11",
+          "to": "2017-01-23"
+        }
+      ],
+      "disable": [
+        "2011-08-15"
+      ],
+      "enable": [
+        "2011-08-22"
+      ]
+    },
+    "10-12": {
+      "id": "the-day-of-the-race",
+      "name": {
+        "en": "The Day of the Race",
+        "es": "Día de la Raza"
+      },
+      "active": [
+        {
+          "to": "1976-06-14"
+        },
+        {
+          "from": "1982-10-12",
+          "to": "1988-05-23"
+        }
+      ]
+    },
+    "10-12 if tuesday,wednesday then previous monday if thursday,friday then next monday #1": {
+      "id": "the-day-of-the-race",
+      "name": {
+        "en": "The Day of the Race",
+        "es": "Día de la Raza"
+      },
+      "active": [
+        {
+          "from": "1988-05-24",
+          "to": "2008-10-02"
+        }
+      ],
+      "disable": [
+        "2001-10-15",
+        "2002-10-12"
+      ],
+      "enable": [
+        "2001-10-08",
+        "2002-10-14"
+      ]
+    },
+    "10-12 if tuesday,wednesday then previous monday if thursday,friday,saturday,sunday then next monday": {
+      "id": "the-day-of-the-race",
+      "name": {
+        "en": "The Day of the Race",
+        "es": "Día de la Raza"
+      },
+      "active": [
+        {
+          "from": "2008-10-03",
+          "to": "2010-11-02"
+        }
+      ]
+    },
+    "2nd monday in October": {
+      "id": "day-of-respect-for-cultural-diversity",
+      "name": {
+        "en": "Day of Respect for Cultural Diversity",
+        "es": "Día del Respeto a la Diversidad Cultural"
+      },
+      "active": [
+        {
+          "from": "2010-11-03",
+          "to": "2017-01-23"
+        }
+      ]
+    },
+    "10-12 if tuesday,wednesday then previous monday if thursday,friday then next monday #2": {
+      "id": "day-of-respect-for-cultural-diversity",
+      "name": {
+        "en": "Day of Respect for Cultural Diversity",
+        "es": "Día del Respeto a la Diversidad Cultural"
+      },
+      "active": [
+        {
+          "from": "2017-01-24"
+        }
+      ]
+    },
+    "4th monday in November": {
+      "id": "day-of-national-sovereignty",
+      "name": {
+        "en": "Day of National Sovereignty",
+        "es": "Día de la Soberanía Nacional"
+      },
+      "active": [
+        {
+          "from": "2010-11-03",
+          "to": "2017-01-23"
+        }
+      ],
+      "disable": [
+        "2015-11-23"
+      ],
+      "enable": [
+        "2015-11-27"
+      ]
+    },
+    "11-20 if tuesday,wednesday then previous monday if thursday,friday then next monday": {
+      "id": "day-of-national-sovereignty",
+      "name": {
+        "en": "Day of National Sovereignty",
+        "es": "Día de la Soberanía Nacional"
+      },
+      "active": [
+        {
+          "from": "2017-01-24"
+        }
+      ]
+    },
+    "12-08": {
+      "id": "immaculate-conception-of-mary",
+      "name": {
+        "en": "Immaculate Conception of Mary",
+        "es": "Inmaculada Concepción de María"
+      },
+      "active": [
+        {
+          "from": "1995-01-11"
+        }
+      ]
+    },
+    "12-24 12:00": {
+      "id": "christmas-eve",
+      "name": {
+        "en": "Christmas Eve",
+        "bg": "Бъдни вечер",
+        "bs": "Badnji dan",
+        "cz": "Štědrý den",
+        "da": "Juleaftensdag",
+        "de": "Heiliger Abend",
+        "es": "Nochebuena",
+        "et": "jõululaupäev",
+        "fo": "Jólaaftan",
+        "fi": "jouluaatto",
+        "fil": "Bisperas ng Pasko",
+        "fr": "Veille de Noël",
+        "hr": "Badnji dan",
+        "hu": "szenteste",
+        "is": "Aðfangadagur",
+        "kl": "juulliaraq",
+        "lb": "Hellegowend",
+        "lt": "Šv. Kūčios",
+        "lv": "Ziemassvētku vakars",
+        "ms": "Hari Sebelum Krismas",
+        "nl": "Kerstavond",
+        "no": "Julaften",
+        "pl": "Wigilia Bożego Narodzenia",
+        "pt": "Noite de Natal",
+        "sk": "Štedrý deň",
+        "sq": "Nata e Krishtlindjes",
+        "sr": "Бадњи дан",
+        "sv": "julafton",
+        "vi": "Đêm Giáng Sinh"
+      },
+      "type": "optional"
+    },
+    "12-25": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    },
+    "12-31 12:00": {
+      "id": "new-year-s-eve",
+      "name": {
+        "en": "New Year’s Eve",
+        "da": "Nytårsaften",
+        "de": "Silvester",
+        "es": "Fin del Año",
+        "fi": "Uudenvuodenaatto",
+        "fil": "Bisperas ng Bagong Taon",
+        "fo": "Nýggjársaftan",
+        "fr": "Saint-Sylvestre",
+        "hu": "Szilveszter",
+        "hy": "Նոր տարվա գիշեր",
+        "is": "Gamlársdagur",
+        "it": "Ultimo dell’anno",
+        "jp": "大晦日",
+        "lb": "Silvester",
+        "lv": "Vecgada vakars",
+        "nl": "Oudejaarsavond",
+        "no": "Nyttårsaften",
+        "pl": "Sylwester",
+        "pt": "Véspera de Ano Novo",
+        "sv": "nyårsafton",
+        "th": "วันสิ้นปี",
+        "vi": "Đêm giao thừa"
+      },
+      "type": "optional"
+    },
+    "2010-05-24": {
+      "id": "national-holiday-for-the-bicentennial-of-the-may-revolution",
+      "name": {
+        "en": "National Holiday for the Bicentennial of the May Revolution",
+        "es": "Feriado Nacional por el Bicentenario de la Revolución de Mayo"
+      }
+    },
+    "2012-02-27": {
+      "id": "bicentennial-of-the-creation-and-first-oath-of-allegiance-to-the-argentine-flag",
+      "name": {
+        "en": "Bicentennial of the Creation and First Oath of Allegiance to the Argentine Flag",
+        "es": "Bicentenario de la creación y primera jura de la bandera argentina"
+      }
+    },
+    "2012-09-24": {
+      "id": "bicentennial-of-the-battle-of-tucuman",
+      "name": {
+        "en": "Bicentennial of the Battle of Tucumán",
+        "es": "Bicentenario de la Batalla de Tucumán"
+      }
+    },
+    "2013-01-31": {
+      "id": "bicentennial-of-the-assembly-of-the-year-xiii",
+      "name": {
+        "en": "Bicentennial of the Assembly of the Year XIII",
+        "es": "Bicentenario de la Asamblea General Constituyente de 1813"
+      }
+    },
+    "2013-02-20": {
+      "id": "bicentennial-of-the-battle-of-salta",
+      "name": {
+        "en": "Bicentennial of the Battle of Salta",
+        "es": "Bicentenario de la Batalla de Salta"
+      }
+    },
+    "2022-12-20": {
+      "id": "national-holiday-for-the-world-football-champions-in-the-fifa-world-cup-qatar-2022",
+      "name": {
+        "en": "National Holiday for the World Football Champions in the FIFA World Cup QATAR 2022",
+        "es": "Feriado Nacional de los Campeones Mundiales de Fútbol en la Copa Mundial de la FIFA CATAR 2022"
+      }
+    },
+    "2026-03-23": {
+      "id": "tourism-purposes-non-working-day",
+      "name": {
+        "en": "Tourism Purposes Non-Working Day",
+        "es": "Día no laborable con fines turísticos"
+      },
+      "type": "optional"
+    },
+    "2026-07-10": {
+      "id": "tourism-purposes-non-working-day",
+      "name": {
+        "en": "Tourism Purposes Non-Working Day",
+        "es": "Día no laborable con fines turísticos"
+      },
+      "type": "optional"
+    },
+    "2026-12-07": {
+      "id": "tourism-purposes-non-working-day",
+      "name": {
+        "en": "Tourism Purposes Non-Working Day",
+        "es": "Día no laborable con fines turísticos"
+      },
+      "type": "optional"
+    },
+    "1980-10-22": {
+      "id": "national-census-1980",
+      "name": {
+        "en": "National Census 1980",
+        "es": "Censo Nacional 1980"
+      }
+    },
+    "1991-05-15": {
+      "id": "national-census-1991",
+      "name": {
+        "en": "National Census 1991",
+        "es": "Censo Nacional 1991"
+      }
+    },
+    "2001-11-17": {
+      "id": "national-census-2001",
+      "name": {
+        "en": "National Census 2001",
+        "es": "Censo Nacional 2001"
+      }
+    },
+    "2010-10-27": {
+      "id": "national-census-2010",
+      "name": {
+        "en": "National Census 2010",
+        "es": "Censo Nacional 2010"
+      }
+    },
+    "2022-05-18": {
+      "id": "national-census-2022",
+      "name": {
+        "en": "National Census 2022",
+        "es": "Censo Nacional 2022"
+      }
+    },
+    "2011-03-25": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2011-12-09": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2012-04-30": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2012-12-24": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2013-04-01": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2013-06-21": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2014-05-02": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2014-12-26": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2015-03-23": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2015-12-07": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2016-07-08": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2016-12-09": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2018-04-30": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      },
+      "type": "bank"
+    },
+    "2018-12-24": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      },
+      "type": "bank"
+    },
+    "2018-12-31": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      },
+      "type": "bank"
+    },
+    "2019-07-08": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      },
+      "type": "bank"
+    },
+    "2019-08-19": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      },
+      "type": "bank"
+    },
+    "2019-10-14": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      },
+      "type": "bank"
+    },
+    "2020-03-23": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2020-07-10": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2020-12-07": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2021-05-24": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2021-10-08": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2021-11-22": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2022-10-07": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2022-11-21": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2022-12-09": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2023-05-26": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2023-06-19": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2023-10-13": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2024-04-01": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2024-06-21": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2024-10-11": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      }
+    },
+    "2025-05-02": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      },
+      "type": "bank"
+    },
+    "2025-08-15": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      },
+      "type": "bank"
+    },
+    "2025-11-21": {
+      "id": "bridge-day",
+      "name": {
+        "en": "Bridge Day",
+        "es": "Feriado Puente Turístico"
+      },
+      "type": "bank"
+    }
+  }
+}

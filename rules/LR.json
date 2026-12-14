@@ -1,0 +1,214 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "LR",
+  "names": {
+    "en": "Liberia"
+  },
+  "langs": [
+    "en"
+  ],
+  "zones": [
+    "Africa/Monrovia"
+  ],
+  "dayoff": "Sunday",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "02-11": {
+      "id": "armed-forces-day",
+      "name": {
+        "en": "Armed Forces Day"
+      }
+    },
+    "2nd Wednesday in March": {
+      "id": "decoration-day",
+      "name": {
+        "en": "Decoration Day"
+      }
+    },
+    "03-15": {
+      "id": "j-j-robert-s-day",
+      "name": {
+        "en": "J. J. Robert’s Day"
+      }
+    },
+    "2nd Friday in April": {
+      "id": "fast-and-prayer-day",
+      "name": {
+        "en": "Fast and Prayer Day"
+      }
+    },
+    "05-14": {
+      "id": "national-unification-day",
+      "name": {
+        "en": "National Unification Day"
+      }
+    },
+    "07-26": {
+      "id": "independence-day",
+      "name": {
+        "en": "Independence Day",
+        "ar": "عيد الاستقلال",
+        "be": "Дзень Незалежнасці",
+        "bg": "Ден на независимостта",
+        "bs": "Dan nezavisnosti",
+        "de": "Unabhängigkeitstag",
+        "es": "Día de la Independencia",
+        "et": "iseseisvuspäev",
+        "fi": "itsenäisyyspäivä",
+        "fil": "Araw ng Kalayaan",
+        "fr": "Jour de l’Indépendance",
+        "hr": "Dan neovisnosti",
+        "hy": "Անկախության օր",
+        "id": "Hari Ulang Tahun Kemerdekaan Republik Indonesia",
+        "mk": "Ден на независноста",
+        "ms": "Hari Kebangsaan",
+        "mt": "Jum l-Indipendenza",
+        "nl": "Onafhankelijkheidsdag",
+        "pl": "Narodowe Święto Niepodległości",
+        "pt": "Dia da Independência",
+        "ro": "Ziua Independentei",
+        "sq": "Dita e Pavarësisë",
+        "sr": "Дан независности",
+        "sv": "självständighetsdagen",
+        "sw": "Siku ya uhuru",
+        "ti": "መዓልቲ ናጽነት",
+        "uk": "День Незалежності",
+        "vi": "Ngày Độc lập"
+      }
+    },
+    "08-24": {
+      "id": "flag-day",
+      "name": {
+        "en": "Flag Day"
+      }
+    },
+    "1st Thursday in November": {
+      "id": "thanksgiving",
+      "name": {
+        "en": "Thanksgiving"
+      }
+    },
+    "11-29": {
+      "id": "william-tubman-s-birthday",
+      "name": {
+        "en": "William Tubman’s Birthday"
+      }
+    },
+    "12-25": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    }
+  }
+}

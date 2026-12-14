@@ -1,0 +1,1306 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "CA",
+  "names": {
+    "en": "Canada",
+    "fr": "Canada"
+  },
+  "langs": [
+    "en",
+    "fr"
+  ],
+  "zones": [
+    "America/Toronto",
+    "America/St_Johns",
+    "America/Halifax",
+    "America/Glace_Bay",
+    "America/Moncton",
+    "America/Goose_Bay",
+    "America/Blanc-Sablon",
+    "America/Nipigon",
+    "America/Thunder_Bay",
+    "America/Iqaluit",
+    "America/Pangnirtung",
+    "America/Resolute",
+    "America/Atikokan",
+    "America/Rankin_Inlet",
+    "America/Winnipeg",
+    "America/Rainy_River",
+    "America/Regina",
+    "America/Swift_Current",
+    "America/Edmonton",
+    "America/Cambridge_Bay",
+    "America/Yellowknife",
+    "America/Inuvik",
+    "America/Creston",
+    "America/Dawson_Creek",
+    "America/Fort_Nelson",
+    "America/Vancouver",
+    "America/Whitehorse",
+    "America/Dawson"
+  ],
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "02-02": {
+      "id": "groundhog-day",
+      "name": {
+        "en": "Groundhog Day",
+        "fr": "Jour de la marmotte"
+      },
+      "type": "observance"
+    },
+    "02-14": {
+      "id": "valentine-s-day",
+      "name": {
+        "en": "Valentine’s Day",
+        "de": "Valentinstag",
+        "fr": "Saint-Valentin",
+        "hu": "Valentin-nap",
+        "lb": "Vältesdag",
+        "nl": "Valentijnsdag",
+        "no": "Valentinsdag",
+        "pl": "Walentynki",
+        "pt": "Dia dos Namorados",
+        "vi": "Lễ tình nhân"
+      },
+      "type": "observance"
+    },
+    "03-17": {
+      "id": "st-patrick-s-day",
+      "name": {
+        "en": "St. Patrick’s Day",
+        "fr": "Fête de la Saint-Patrick"
+      },
+      "type": "observance"
+    },
+    "easter -2": {
+      "id": "good-friday",
+      "name": {
+        "en": "Good Friday",
+        "am": "ስቅለት",
+        "bg": "Разпети петък",
+        "bs": "Dobar petak",
+        "cz": "Velký pátek",
+        "da": "Langfredag",
+        "de": "Karfreitag",
+        "es": "Viernes Santo",
+        "fi": "pitkäperjantai",
+        "fil": "Biyernes Santo",
+        "fo": "Langafríggjadagur",
+        "fr": "Vendredi saint",
+        "el": "Μεγάλη Παρασκευή",
+        "et": "suur reede",
+        "ge": "წითელი პარასკევი",
+        "hi": "गुड फ्राइडे",
+        "hr": "Veliki petak",
+        "hu": "nagypéntek",
+        "id": "Wafat Yesus Kristus",
+        "it": "Venerdì santo",
+        "is": "Föstudagurinn langi",
+        "kl": "tallimanngornersuaq",
+        "lb": "Karfreideg",
+        "lv": "Lielā Piektdiena",
+        "ms": "Jumat Agung",
+        "mt": "Il-Ġimgħa l-Kbira",
+        "nl": "Goede Vrijdag",
+        "no": "Langfredag",
+        "pap": "Diabierna Santo",
+        "pl": "Wielki Piątek",
+        "pt": "Sexta-Feira Santa",
+        "ro": "Vinerea Mare",
+        "sk": "Veľký piatok",
+        "sq": "E Premtja e Madhe",
+        "sr": "Католички Велики петак",
+        "sv": "långfredagen",
+        "sw": "Ijumaa Kuu",
+        "ta": "புனித வெள்ளி",
+        "vi": "Thứ sáu Tuần Thánh",
+        "zh": "耶穌受難節"
+      }
+    },
+    "2nd sunday after 05-01": {
+      "id": "mother-s-day",
+      "name": {
+        "en": "Mother’s Day",
+        "cz": "Den matek",
+        "da": "Mors Dag",
+        "de": "Muttertag",
+        "el": "Γιορτή της μητέρας",
+        "es": "Día de la Madre",
+        "et": "emadepäev",
+        "fi": "Äitienpäivä",
+        "fr": "Fête des Mères",
+        "hr": "Majčin dan",
+        "hu": "anyák napja",
+        "hy": "Ցեղասպանության զոհերի հիշատակի օր",
+        "is": "Mæðradagurinn",
+        "it": "Festa della mamma",
+        "lt": "Motinos diena",
+        "lv": "Mātes diena",
+        "nl": "Moederdag",
+        "no": "Morsdag",
+        "pt": "Dia das Mães",
+        "pl": "Dzień Matki",
+        "ro": "Ziua Mamei",
+        "sq": "Dita e Nënës",
+        "sv": "Mors dag",
+        "vi": "Ngày của mẹ"
+      },
+      "type": "observance"
+    },
+    "3rd sunday after 06-01": {
+      "id": "father-s-day",
+      "name": {
+        "en": "Father’s Day",
+        "et": "isadepäev",
+        "fi": "Isänpäivä",
+        "fr": "Fête des Pères",
+        "lt": "Tėvo diena",
+        "nl": "Vaderdag",
+        "pl": "Dzień Ojca",
+        "pt": "Dia dos Pais",
+        "no": "Farsdag",
+        "sv": "Fars dag",
+        "vi": "Ngày của cha",
+        "es": "Día del Padre"
+      },
+      "type": "observance"
+    },
+    "07-01": {
+      "id": "canada-day",
+      "name": {
+        "en": "Canada Day",
+        "fr": "Fête du Canada"
+      }
+    },
+    "1st monday in September": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "09-30 since 2021": {
+      "id": "national-day-for-truth-and-reconciliation",
+      "name": {
+        "en": "National Day for Truth and Reconciliation",
+        "fr": "Journée nationale de la vérité et de la réconciliation"
+      },
+      "type": "observance",
+      "note": "Not a paid statutory holiday in all provinces and territories; Only federally-regulated employers governed by the Canada Labour Code are required to give their employees a paid day off work"
+    },
+    "10-31 18:00": {
+      "id": "halloween",
+      "name": {
+        "en": "Halloween",
+        "fr": "l'Halloween"
+      },
+      "type": "observance"
+    },
+    "12-25": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    }
+  },
+  "states": {
+    "AB": {
+      "names": {
+        "en": "Alberta"
+      },
+      "zones": [
+        "America/Edmonton"
+      ],
+      "days": {
+        "3rd monday after 02-01": {
+          "id": "family-day",
+          "name": {
+            "en": "Family Day",
+            "fr": "Fête de la famille"
+          }
+        },
+        "monday before 05-25": {
+          "id": "victoria-day",
+          "name": {
+            "en": "Victoria Day",
+            "fr": "Fête de la Reine"
+          }
+        },
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          },
+          "type": "optional"
+        },
+        "1st monday in August": {
+          "id": "heritage-day",
+          "name": {
+            "en": "Heritage Day",
+            "fr": "Fête du patrimoine"
+          },
+          "type": "optional"
+        },
+        "2nd monday after 10-01": {
+          "id": "thanksgiving",
+          "name": {
+            "en": "Thanksgiving",
+            "fr": "Action de grâce"
+          }
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          }
+        },
+        "09-30 since 2021": false
+      }
+    },
+    "BC": {
+      "names": {
+        "en": "British Columbia"
+      },
+      "zones": [
+        "America/Vancouver",
+        "America/Edmonton",
+        "America/Creston",
+        "America/Dawson_Creek"
+      ],
+      "days": {
+        "monday before 05-25": {
+          "id": "victoria-day",
+          "name": {
+            "en": "Victoria Day",
+            "fr": "Fête de la Reine"
+          }
+        },
+        "1st monday in August": {
+          "id": "british-columbia-day",
+          "name": {
+            "en": "British Columbia Day"
+          }
+        },
+        "2nd monday after 10-01": {
+          "id": "thanksgiving",
+          "name": {
+            "en": "Thanksgiving",
+            "fr": "Action de grâce"
+          }
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          }
+        },
+        "2nd monday after 02-01": {
+          "id": "family-day",
+          "name": {
+            "en": "Family Day",
+            "fr": "Fête de la famille"
+          },
+          "active": [
+            {
+              "to": "2019"
+            }
+          ]
+        },
+        "3rd monday after 02-01": {
+          "id": "family-day",
+          "name": {
+            "en": "Family Day",
+            "fr": "Fête de la famille"
+          },
+          "active": [
+            {
+              "from": "2019"
+            }
+          ]
+        }
+      }
+    },
+    "MB": {
+      "names": {
+        "en": "Manitoba"
+      },
+      "zones": [
+        "America/Winnipeg"
+      ],
+      "days": {
+        "3rd monday after 02-01": {
+          "id": "louis-riel-day",
+          "name": {
+            "en": "Louis Riel Day",
+            "fr": "Journée Louis Riel"
+          }
+        },
+        "monday before 05-25": {
+          "id": "victoria-day",
+          "name": {
+            "en": "Victoria Day",
+            "fr": "Fête de la Reine"
+          }
+        },
+        "1st monday in August": {
+          "id": "terry-fox-day",
+          "name": {
+            "en": "Terry Fox Day",
+            "fr": "Journée Terry Fox"
+          },
+          "type": "optional"
+        },
+        "2nd monday after 10-01": {
+          "id": "thanksgiving",
+          "name": {
+            "en": "Thanksgiving",
+            "fr": "Action de grâce"
+          }
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          },
+          "type": "optional"
+        }
+      }
+    },
+    "NB": {
+      "names": {
+        "en": "New Brunswick"
+      },
+      "zones": [
+        "America/Moncton"
+      ],
+      "days": {
+        "1st monday in August": {
+          "id": "new-brunswick-day",
+          "name": {
+            "en": "New Brunswick Day",
+            "fr": "Jour de Nouveau Brunswick"
+          }
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          }
+        },
+        "3rd monday after 02-01": {
+          "id": "family-day",
+          "name": {
+            "en": "Family Day",
+            "fr": "Fête de la famille"
+          },
+          "active": [
+            {
+              "from": "2018"
+            }
+          ]
+        },
+        "09-30 since 2021": false
+      }
+    },
+    "NL": {
+      "names": {
+        "en": "Newfoundland and Labrador"
+      },
+      "zones": [
+        "America/St_Johns",
+        "America/Goose_Bay"
+      ],
+      "days": {
+        "07-01": {
+          "id": "memorial-day",
+          "name": {
+            "en": "Memorial Day"
+          }
+        },
+        "03-17": {
+          "id": "saint-patrick-s-day",
+          "name": {
+            "en": "Saint Patrick’s Day",
+            "fr": "Jour de la Saint-Patrick"
+          },
+          "type": "optional"
+        },
+        "04-23": {
+          "id": "saint-george-s-day",
+          "name": {
+            "en": "Saint George’s Day",
+            "fr": "Jour de St. George"
+          },
+          "type": "optional"
+        },
+        "06-24": {
+          "id": "discovery-day",
+          "name": {
+            "en": "Discovery Day",
+            "fr": "Journée découverte"
+          },
+          "type": "optional"
+        },
+        "07-12": {
+          "id": "orangemen-s-day",
+          "name": {
+            "en": "Orangemen’s Day",
+            "fr": "Fête des orangistes"
+          },
+          "type": "optional"
+        },
+        "1st monday in August": false,
+        "11-11": {
+          "id": "armistice-day",
+          "name": {
+            "en": "Armistice Day",
+            "fr": "Jour de l'Armistice"
+          }
+        }
+      }
+    },
+    "NS": {
+      "names": {
+        "en": "Nova Scotia"
+      },
+      "zones": [
+        "America/Halifax",
+        "America/Moncton"
+      ],
+      "days": {
+        "3rd monday after 02-01": {
+          "id": "heritage-day",
+          "name": {
+            "en": "Heritage Day",
+            "fr": "Fête du Patrimoine"
+          }
+        },
+        "1st monday in August": {
+          "id": "natal-day",
+          "name": {
+            "en": "Natal Day",
+            "fr": "Jour de la Fondation"
+          },
+          "type": "optional"
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          }
+        }
+      }
+    },
+    "NT": {
+      "names": {
+        "en": "Northwest Territories"
+      },
+      "zones": [
+        "America/Yellowknife",
+        "America/Inuvik"
+      ],
+      "days": {
+        "1st monday in August": {
+          "id": "civic-holiday",
+          "name": {
+            "en": "Civic Holiday",
+            "fr": "Premier lundi d’août"
+          }
+        },
+        "monday before 05-25": {
+          "id": "victoria-day",
+          "name": {
+            "en": "Victoria Day",
+            "fr": "Fête de la Reine"
+          }
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          }
+        },
+        "easter": false,
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "06-21 since 2001": {
+          "id": "national-indigenous-peoples-day",
+          "name": {
+            "en": "National Indigenous Peoples Day",
+            "fr": "Journée nationale des Autochthones"
+          }
+        },
+        "2nd monday after 10-01": {
+          "id": "thanksgiving",
+          "name": {
+            "en": "Thanksgiving",
+            "fr": "Action de grâce"
+          }
+        },
+        "12-26": {
+          "id": "boxing-day",
+          "name": {
+            "en": "Boxing Day",
+            "bg": "2-ри ден на Коледа",
+            "cz": "2. svátek vánoční",
+            "da": "Anden Juledag",
+            "de": "2. Weihnachtstag",
+            "de-at": "Stefanitag",
+            "de-ch": "Stephanstag",
+            "el": "Δεύτερη μέρα των Χριστουγέννων",
+            "es": "San Esteban",
+            "et": "teine jõulupüha",
+            "fi": "tapaninpäivä",
+            "fo": "Fyrsti gerandisdagur eftir jóladag",
+            "fr": "Lendemain de Noël",
+            "hr": "Sveti Stjepan",
+            "hu": "karácsony másnapja",
+            "it": "Santo Stefano",
+            "is": "Annar í jólum",
+            "kl": "juullip aappaa",
+            "lb": "Stiefesdag",
+            "lt": "2. Kalėdų diena",
+            "lv": "Otrie Ziemassvētki",
+            "nl": "Tweede kerstdag",
+            "no": "Andre juledag",
+            "pap": "Di dos Dia Pasco di Nascimento",
+            "pl": "drugi dzień Bożego Narodzenia",
+            "ro": "A doua zi de Crăciun",
+            "sk": "Druhý sviatok vianočný",
+            "sv": "annandag jul",
+            "vi": "Ngày tặng quà"
+          }
+        }
+      }
+    },
+    "NU": {
+      "names": {
+        "en": "Nunavut"
+      },
+      "zones": [
+        "America/Iqaluit",
+        "America/Pangnirtung",
+        "America/Resolute",
+        "America/Rankin_Inlet",
+        "America/Atikokan",
+        "America/Cambridge_Bay"
+      ],
+      "days": {
+        "monday before 05-25": {
+          "id": "victoria-day",
+          "name": {
+            "en": "Victoria Day",
+            "fr": "Fête de la Reine"
+          }
+        },
+        "1st monday in August": {
+          "id": "civic-holiday",
+          "name": {
+            "en": "Civic Holiday",
+            "fr": "Premier lundi d’août"
+          }
+        },
+        "07-09": {
+          "id": "nunavut-day",
+          "name": {
+            "en": "Nunavut Day"
+          },
+          "type": "bank"
+        },
+        "2nd monday after 10-01": {
+          "id": "thanksgiving",
+          "name": {
+            "en": "Thanksgiving",
+            "fr": "Action de grâce"
+          }
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          }
+        },
+        "09-30 since 2021": false
+      }
+    },
+    "ON": {
+      "names": {
+        "en": "Ontario"
+      },
+      "zones": [
+        "America/Toronto",
+        "America/Nipigon",
+        "America/Thunder_Bay",
+        "America/Atikokan",
+        "America/Rainy_River",
+        "America/Winnipeg"
+      ],
+      "days": {
+        "3rd monday after 02-01": {
+          "id": "family-day",
+          "name": {
+            "en": "Family Day",
+            "fr": "Fête de la famille"
+          }
+        },
+        "monday before 05-25": {
+          "id": "victoria-day",
+          "name": {
+            "en": "Victoria Day",
+            "fr": "Fête de la Reine"
+          }
+        },
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "1st monday in August": {
+          "id": "civic-holiday",
+          "name": {
+            "en": "Civic Holiday",
+            "fr": "Premier lundi d’août"
+          },
+          "type": "optional"
+        },
+        "2nd monday after 10-01": {
+          "id": "thanksgiving",
+          "name": {
+            "en": "Thanksgiving",
+            "fr": "Action de grâce"
+          }
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          },
+          "type": "optional"
+        },
+        "12-26": {
+          "id": "boxing-day",
+          "name": {
+            "en": "Boxing Day",
+            "bg": "2-ри ден на Коледа",
+            "cz": "2. svátek vánoční",
+            "da": "Anden Juledag",
+            "de": "2. Weihnachtstag",
+            "de-at": "Stefanitag",
+            "de-ch": "Stephanstag",
+            "el": "Δεύτερη μέρα των Χριστουγέννων",
+            "es": "San Esteban",
+            "et": "teine jõulupüha",
+            "fi": "tapaninpäivä",
+            "fo": "Fyrsti gerandisdagur eftir jóladag",
+            "fr": "Lendemain de Noël",
+            "hr": "Sveti Stjepan",
+            "hu": "karácsony másnapja",
+            "it": "Santo Stefano",
+            "is": "Annar í jólum",
+            "kl": "juullip aappaa",
+            "lb": "Stiefesdag",
+            "lt": "2. Kalėdų diena",
+            "lv": "Otrie Ziemassvētki",
+            "nl": "Tweede kerstdag",
+            "no": "Andre juledag",
+            "pap": "Di dos Dia Pasco di Nascimento",
+            "pl": "drugi dzień Bożego Narodzenia",
+            "ro": "A doua zi de Crăciun",
+            "sk": "Druhý sviatok vianočný",
+            "sv": "annandag jul",
+            "vi": "Ngày tặng quà"
+          }
+        },
+        "09-30 since 2021": false
+      }
+    },
+    "PE": {
+      "names": {
+        "en": "Prince Edward Island"
+      },
+      "days": {
+        "3rd monday after 02-01": {
+          "id": "islander-day",
+          "name": {
+            "en": "Islander Day",
+            "fr": "Fête des Insulaires"
+          }
+        },
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          },
+          "type": "optional"
+        },
+        "3rd friday after 08-01": {
+          "id": "gold-cup-parade-day",
+          "name": {
+            "en": "Gold Cup Parade Day",
+            "fr": "Défilé de la Coupe d'or"
+          }
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          }
+        },
+        "09-30 since 2021": false
+      }
+    },
+    "QC": {
+      "names": {
+        "en": "Quebec"
+      },
+      "zones": [
+        "America/Blanc-Sablon",
+        "America/Toronto",
+        "America/Nipigon"
+      ],
+      "days": {
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          },
+          "note": "Either Good Friday or Easter Monday, at the employer’s option"
+        },
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          },
+          "type": "optional",
+          "note": "Either Good Friday or Easter Monday, at the employer’s option"
+        },
+        "monday before 05-25": {
+          "id": "national-patriots-day",
+          "name": {
+            "en": "National Patriots’ Day",
+            "fr": "Journée nationale des patriotes"
+          }
+        },
+        "06-24": {
+          "id": "national-holiday",
+          "name": {
+            "en": "National Holiday",
+            "fr": "Fête nationale du Québec"
+          }
+        },
+        "2nd monday after 10-01": {
+          "id": "thanksgiving",
+          "name": {
+            "en": "Thanksgiving",
+            "fr": "Action de grâce"
+          }
+        },
+        "11-11": false,
+        "12-26": false,
+        "09-30 since 2021": false
+      }
+    },
+    "SK": {
+      "names": {
+        "en": "Saskatchewan"
+      },
+      "zones": [
+        "America/Regina",
+        "America/Swift_Current",
+        "America/Edmonton"
+      ],
+      "days": {
+        "3rd monday after 02-01": {
+          "id": "family-day",
+          "name": {
+            "en": "Family Day",
+            "fr": "Fête de la famille"
+          }
+        },
+        "monday before 05-25": {
+          "id": "victoria-day",
+          "name": {
+            "en": "Victoria Day",
+            "fr": "Fête de la Reine"
+          }
+        },
+        "1st monday in August": {
+          "id": "saskatchewan-day",
+          "name": {
+            "en": "Saskatchewan Day"
+          }
+        },
+        "2nd monday after 10-01": {
+          "id": "thanksgiving",
+          "name": {
+            "en": "Thanksgiving",
+            "fr": "Action de grâce"
+          }
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          }
+        },
+        "09-30 since 2021": false
+      }
+    },
+    "YT": {
+      "names": {
+        "en": "Yukon"
+      },
+      "zones": [
+        "America/Whitehorse",
+        "America/Dawson"
+      ],
+      "days": {
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "monday before 05-25": {
+          "id": "victoria-day",
+          "name": {
+            "en": "Victoria Day",
+            "fr": "Fête de la Reine"
+          }
+        },
+        "11-11": {
+          "id": "remembrance-day",
+          "name": {
+            "en": "Remembrance Day",
+            "fr": "Jour du Souvenir"
+          }
+        },
+        "3rd monday in August": {
+          "id": "discovery-day",
+          "name": {
+            "en": "Discovery Day",
+            "fr": "Jour de la Découverte"
+          }
+        },
+        "2nd monday after 10-01": {
+          "id": "thanksgiving",
+          "name": {
+            "en": "Thanksgiving",
+            "fr": "Action de grâce"
+          }
+        },
+        "06-21 since 2017": {
+          "id": "national-indigenous-peoples-day",
+          "name": {
+            "en": "National Indigenous Peoples Day",
+            "fr": "Journée nationale des Autochthones"
+          }
+        }
+      }
+    }
+  }
+}

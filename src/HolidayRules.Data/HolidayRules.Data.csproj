@@ -1,0 +1,71 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>HolidayRules.Data</PackageId>
+    <Description>The HolidayRules registry: public holiday rule files for 200+ countries, imported from date-holidays, embedded for HolidayCatalog.Load.</Description>
+    <PackageLicenseExpression>CC-BY-SA-4.0</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="/" />
+    <None Include="../../LICENSE-DATA.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+      <_Parameter1>RuleFilesVersion</_Parameter1>
+      <_Parameter2>$(PackageVersion)</_Parameter2>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+  <!-- Copies ../../rules/*.json under obj/ with "version" stamped in (as the site publisher does), then embeds the copies. -->
+  <UsingTask TaskName="StampRuleFiles" TaskFactory="RoslynCodeTaskFactory"
+             AssemblyFile="$(MSBuildToolsPath)/Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <Files ParameterType="Microsoft.Build.Framework.ITaskItem[]" Required="true" />
+      <OutputDirectory Required="true" />
+      <Version Required="true" />
+      <Stamped ParameterType="Microsoft.Build.Framework.ITaskItem[]" Output="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System.IO" />
+      <Code Type="Fragment" Language="cs"><![CDATA[
+        Directory.CreateDirectory(OutputDirectory);
+        var result = new System.Collections.Generic.List<Microsoft.Build.Framework.ITaskItem>();
+        foreach (var file in Files)
+        {
+            // Rule files are written by the importer with "schemaVersion" on its own line, followed by "code".
+            var text = File.ReadAllText(file.ItemSpec);
+            var at = text.IndexOf("\n  \"schemaVersion\"", System.StringComparison.Ordinal);
+            var eol = at < 0 ? -1 : text.IndexOf('\n', at + 1);
+            if (eol < 0)
+            {
+                Log.LogError("No top-level schemaVersion line in " + file.ItemSpec);
+                continue;
+            }
+
+            var stamped = text.Substring(0, eol) + "\n  \"version\": \"" + Version + "\"," + text.Substring(eol);
+            var target = Path.Combine(OutputDirectory, Path.GetFileName(file.ItemSpec));
+            if (!File.Exists(target) || File.ReadAllText(target) != stamped) File.WriteAllText(target, stamped);
+            result.Add(new Microsoft.Build.Utilities.TaskItem(target));
+        }
+        Stamped = result.ToArray();
+      ]]></Code>
+    </Task>
+  </UsingTask>
+
+  <Target Name="StampAndEmbedRuleFiles" BeforeTargets="AssignTargetPaths">
+    <ItemGroup>
+      <_RuleSource Include="../../rules/*.json" />
+    </ItemGroup>
+    <StampRuleFiles Files="@(_RuleSource)" OutputDirectory="$(IntermediateOutputPath)rules" Version="$(PackageVersion)">
+      <Output TaskParameter="Stamped" ItemName="_StampedRule" />
+    </StampRuleFiles>
+    <ItemGroup>
+      <EmbeddedResource Include="@(_StampedRule)" LogicalName="HolidayRules.Data.rules.%(Filename)%(Extension)" />
+    </ItemGroup>
+  </Target>
+
+</Project>

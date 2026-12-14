@@ -1,0 +1,254 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "LK",
+  "names": {
+    "en": "Sri Lanka",
+    "si": "ශ්‍රී ලංකාව",
+    "ta": "இலங்கை"
+  },
+  "langs": [
+    "si",
+    "ta",
+    "en"
+  ],
+  "zones": [
+    "Asia/Colombo"
+  ],
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "si": "නව වසර",
+        "ta": "புத்தாண்டு தினம்"
+      },
+      "type": "public"
+    },
+    "01-03": {
+      "id": "duruthu-full-moon-poya-day",
+      "name": {
+        "en": "Duruthu Full Moon Poya Day",
+        "si": "දුරුතු පුර පසළොස්වක පෝය දිනය",
+        "ta": "துருத்து முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "01-15": {
+      "id": "tamil-thai-pongal-day",
+      "name": {
+        "en": "Tamil Thai Pongal Day",
+        "si": "දෙමළ තෛ පොංගල් දිනය",
+        "ta": "தைப்பொங்கல் தினம்"
+      },
+      "type": "public"
+    },
+    "02-01": {
+      "id": "navam-full-moon-poya-day",
+      "name": {
+        "en": "Navam Full Moon Poya Day",
+        "si": "නවම් පුර පසළොස්වක පෝය දිනය",
+        "ta": "நவம் முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "02-04": {
+      "id": "national-day",
+      "name": {
+        "en": "National Day",
+        "si": "ජාතික දිනය",
+        "ta": "தேசிய தினம்"
+      },
+      "type": "public"
+    },
+    "02-15": {
+      "id": "mahasivarathri-day",
+      "name": {
+        "en": "Mahasivarathri Day",
+        "si": "මහා ශිවරාත්‍රී දිනය",
+        "ta": "மகா சிவராத்திரி தினம்"
+      },
+      "type": "public"
+    },
+    "03-02": {
+      "id": "madin-full-moon-poya-day",
+      "name": {
+        "en": "Madin Full Moon Poya Day",
+        "si": "මැදින් පුර පසළොස්වක පෝය දිනය",
+        "ta": "மெதின் முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "03-21": {
+      "id": "id-ul-fitr-ramazan-festival-day",
+      "name": {
+        "en": "Id-Ul-Fitr (Ramazan Festival Day)",
+        "si": "ඊදුල් ෆිතර් (රාමසාන් උත්සව දිනය)",
+        "ta": "ஈதுல் பித்ர் (ரமலான் பண்டிகை தினம்)"
+      },
+      "type": "public"
+    },
+    "04-01": {
+      "id": "bak-full-moon-poya-day",
+      "name": {
+        "en": "Bak Full Moon Poya Day",
+        "si": "බක් පුර පසළොස්වක පෝය දිනය",
+        "ta": "பக் முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "04-13": {
+      "id": "day-before-sinhala-and-tamil-new-year",
+      "name": {
+        "en": "Day before Sinhala and Tamil New Year",
+        "si": "සිංහල හා දෙමළ අලුත් අවුරුදු පූර්ව දිනය",
+        "ta": "சிங்கள மற்றும் தமிழ் புத்தாண்டு முதல் நாள்"
+      },
+      "type": "public"
+    },
+    "04-14": {
+      "id": "sinhala-and-tamil-new-year",
+      "name": {
+        "en": "Sinhala and Tamil New Year",
+        "si": "සිංහල හා දෙමළ අලුත් අවුරුද්ද",
+        "ta": "சிங்கள மற்றும் தமிழ் புத்தாண்டு"
+      },
+      "type": "public"
+    },
+    "05-01": {
+      "id": "labour-day-and-vesak-full-moon-poya-day",
+      "name": {
+        "en": "Labour Day and Vesak Full Moon Poya Day",
+        "si": "කම්කරු දිනය සහ වෙසක් පුර පසළොස්වක පෝය දිනය",
+        "ta": "தொழிலாளர் தினம் மற்றும் வெசாக் முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "05-02": {
+      "id": "day-following-vesak-full-moon-poya-day",
+      "name": {
+        "en": "Day following Vesak Full Moon Poya Day",
+        "si": "වෙසක් පෝය දිනට පසු දිනය",
+        "ta": "வெசாக் போயா தினத்திற்கு அடுத்த நாள்"
+      },
+      "type": "public"
+    },
+    "05-28": {
+      "id": "id-ul-alha-hadji-festival-day",
+      "name": {
+        "en": "Id-Ul-Alha (Hadji Festival Day)",
+        "si": "ඊදුල් අල්හා (හජ්ජි උත්සව දිනය)",
+        "ta": "ஈதுல் அழ்ஹா (ஹஜ் பண்டிகை தினம்)"
+      },
+      "type": "public"
+    },
+    "05-30": {
+      "id": "adhi-poson-full-moon-poya-day",
+      "name": {
+        "en": "Adhi Poson Full Moon Poya Day",
+        "si": "අධි පොසොන් පුර පසළොස්වක පෝය දිනය",
+        "ta": "அதி பொசோன் முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "06-29": {
+      "id": "poson-full-moon-poya-day",
+      "name": {
+        "en": "Poson Full Moon Poya Day",
+        "si": "පොසොන් පුර පසළොස්වක පෝය දිනය",
+        "ta": "பொசோன் முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "07-29": {
+      "id": "esala-full-moon-poya-day",
+      "name": {
+        "en": "Esala Full Moon Poya Day",
+        "si": "ඇසළ පුර පසළොස්වක පෝය දිනය",
+        "ta": "எசல முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "08-26": {
+      "id": "milad-un-nabi-holy-prophet-s-birthday",
+      "name": {
+        "en": "Milad-Un-Nabi (Holy Prophet’s Birthday)",
+        "si": "මිලාද්-උන්-නබි (නබි නායකතුමාගේ උපන් දිනය)",
+        "ta": "மீலாது நபி (நபி பெருமானின் பிறந்த தினம்)"
+      },
+      "type": "public"
+    },
+    "08-27": {
+      "id": "nikini-full-moon-poya-day",
+      "name": {
+        "en": "Nikini Full Moon Poya Day",
+        "si": "නිකිණි පුර පසළොස්වක පෝය දිනය",
+        "ta": "நிகினி முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "09-26": {
+      "id": "binara-full-moon-poya-day",
+      "name": {
+        "en": "Binara Full Moon Poya Day",
+        "si": "බිනර පුර පසළොස්වක පෝය දිනය",
+        "ta": "பினர முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "10-25": {
+      "id": "vap-full-moon-poya-day",
+      "name": {
+        "en": "Vap Full Moon Poya Day",
+        "si": "වප් පුර පසළොස්වක පෝය දිනය",
+        "ta": "வப் முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "11-08": {
+      "id": "deepavali-festival-day",
+      "name": {
+        "en": "Deepavali Festival Day",
+        "si": "දීපවාලි උත්සව දිනය",
+        "ta": "தீபாவளி பண்டிகை தினம்"
+      },
+      "type": "public"
+    },
+    "11-24": {
+      "id": "il-full-moon-poya-day",
+      "name": {
+        "en": "Il Full Moon Poya Day",
+        "si": "ඉල් පුර පසළොස්වක පෝය දිනය",
+        "ta": "இல் முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "12-23": {
+      "id": "unduvap-full-moon-poya-day",
+      "name": {
+        "en": "Unduvap Full Moon Poya Day",
+        "si": "උඳුවප් පුර පසළොස්වක පෝය දිනය",
+        "ta": "உந்துவப் முழு நிலவு போயா தினம்"
+      },
+      "type": "public"
+    },
+    "12-25": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "si": "නත්තල් දිනය",
+        "ta": "கிறிஸ்மஸ் தினம்"
+      },
+      "type": "public"
+    },
+    "easter -2": {
+      "id": "good-friday",
+      "name": {
+        "en": "Good Friday",
+        "si": "මහ සිකුරාදා",
+        "ta": "புனித வெள்ளி"
+      },
+      "type": "public"
+    }
+  }
+}

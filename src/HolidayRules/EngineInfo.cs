@@ -4,5 +4,5 @@ namespace HolidayRules;
 public static class EngineInfo
 {
     /// <summary>The rule-file schema version this engine reads.</summary>
-    public const int SupportedSchemaVersion = 1;
+    public static int SupportedSchemaVersion { get; } = 1;
 }

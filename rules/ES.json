@@ -1,0 +1,3124 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "ES",
+  "names": {
+    "es": "España",
+    "ca": "Espanya",
+    "en": "Spain"
+  },
+  "langs": [
+    "es"
+  ],
+  "zones": [
+    "Europe/Madrid",
+    "Africa/Ceuta",
+    "Atlantic/Canary"
+  ],
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "substitutes 01-01 if sunday then next monday": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      },
+      "type": "observance",
+      "substitute": true
+    },
+    "01-06": {
+      "id": "epiphany",
+      "name": {
+        "en": "Epiphany",
+        "am": "ብርሐነ ጥምቀት",
+        "da": "Åbenbaring",
+        "de": "Heilige Drei Könige",
+        "de-ch": "Dreikönigstag",
+        "es": "Día de los Reyes Magos",
+        "et": "kolmekuningapäev",
+        "fi": "loppiainen",
+        "fr": "l’Épiphanie",
+        "el": "Θεοφάνεια",
+        "hr": "Bogojavljenje ili Sveta tri kralja",
+        "hu": "vízkereszt",
+        "it": "Epifania",
+        "is": "Þrettándinn",
+        "lb": "Dräikinneksdag",
+        "nl": "Driekoningen",
+        "mk": "Богојавление",
+        "pl": "Święto Trzech Króli",
+        "pt": "Epifania do Senhor",
+        "sk": "Zjavenie Pána",
+        "sv": "trettondedag jul",
+        "ti": "ጥምቀት",
+        "vi": "Lễ Hiển Linh"
+      }
+    },
+    "substitutes 01-06 if sunday then next monday": {
+      "id": "epiphany",
+      "name": {
+        "en": "Epiphany",
+        "am": "ብርሐነ ጥምቀት",
+        "da": "Åbenbaring",
+        "de": "Heilige Drei Könige",
+        "de-ch": "Dreikönigstag",
+        "es": "Día de los Reyes Magos",
+        "et": "kolmekuningapäev",
+        "fi": "loppiainen",
+        "fr": "l’Épiphanie",
+        "el": "Θεοφάνεια",
+        "hr": "Bogojavljenje ili Sveta tri kralja",
+        "hu": "vízkereszt",
+        "it": "Epifania",
+        "is": "Þrettándinn",
+        "lb": "Dräikinneksdag",
+        "nl": "Driekoningen",
+        "mk": "Богојавление",
+        "pl": "Święto Trzech Króli",
+        "pt": "Epifania do Senhor",
+        "sk": "Zjavenie Pána",
+        "sv": "trettondedag jul",
+        "ti": "ጥምቀት",
+        "vi": "Lễ Hiển Linh"
+      },
+      "type": "observance",
+      "substitute": true
+    },
+    "03-19": {
+      "id": "saint-joseph",
+      "name": {
+        "en": "Saint Joseph",
+        "de-at": "Josefitag",
+        "de": "Josefstag",
+        "es": "San José",
+        "it": "San Giuseppe",
+        "mt": "San Ġużepp",
+        "nl": "Hoogfeest van de Heilige Jozef",
+        "vi": "Kính Thánh Giuse"
+      },
+      "type": "observance"
+    },
+    "easter -2": {
+      "id": "good-friday",
+      "name": {
+        "en": "Good Friday",
+        "am": "ስቅለት",
+        "bg": "Разпети петък",
+        "bs": "Dobar petak",
+        "cz": "Velký pátek",
+        "da": "Langfredag",
+        "de": "Karfreitag",
+        "es": "Viernes Santo",
+        "fi": "pitkäperjantai",
+        "fil": "Biyernes Santo",
+        "fo": "Langafríggjadagur",
+        "fr": "Vendredi saint",
+        "el": "Μεγάλη Παρασκευή",
+        "et": "suur reede",
+        "ge": "წითელი პარასკევი",
+        "hi": "गुड फ्राइडे",
+        "hr": "Veliki petak",
+        "hu": "nagypéntek",
+        "id": "Wafat Yesus Kristus",
+        "it": "Venerdì santo",
+        "is": "Föstudagurinn langi",
+        "kl": "tallimanngornersuaq",
+        "lb": "Karfreideg",
+        "lv": "Lielā Piektdiena",
+        "ms": "Jumat Agung",
+        "mt": "Il-Ġimgħa l-Kbira",
+        "nl": "Goede Vrijdag",
+        "no": "Langfredag",
+        "pap": "Diabierna Santo",
+        "pl": "Wielki Piątek",
+        "pt": "Sexta-Feira Santa",
+        "ro": "Vinerea Mare",
+        "sk": "Veľký piatok",
+        "sq": "E Premtja e Madhe",
+        "sr": "Католички Велики петак",
+        "sv": "långfredagen",
+        "sw": "Ijumaa Kuu",
+        "ta": "புனித வெள்ளி",
+        "vi": "Thứ sáu Tuần Thánh",
+        "zh": "耶穌受難節"
+      }
+    },
+    "easter": {
+      "id": "easter-sunday",
+      "name": {
+        "en": "Easter Sunday",
+        "am": "ፋሲካ",
+        "bg": "Великден",
+        "bs": "Vaskrs",
+        "cz": "Velikonoční neděle",
+        "da": "Påskedag",
+        "de": "Ostersonntag",
+        "el": "Πάσχα",
+        "es": "Pascua",
+        "et": "lihavõtted",
+        "fi": "pääsiäispäivä",
+        "fil": "Pasko ng Pagkabuhay",
+        "fo": "Páskadagur",
+        "fr": "Pâques",
+        "ge": "აღდგომა",
+        "hr": "Uskrs",
+        "hu": "húsvétvasárnap",
+        "it": "Domenica di Pasqua",
+        "is": "Páskadagur",
+        "kl": "poorskip-ullua",
+        "lb": "Ouschtersonndeg",
+        "lt": "Velykos",
+        "lv": "Lieldienas",
+        "nl": "Pasen",
+        "no": "Første påskedag",
+        "pap": "Dia Pasco di Resureccion",
+        "pl": "pierwszy dzień Wielkiej Nocy",
+        "pt": "Páscoa",
+        "ro": "Paștele",
+        "sk": "Veľká noc",
+        "sl": "velikonočna nedelja",
+        "sq": "Pashkët Katolike",
+        "sr": "Католички Васкрс",
+        "sv": "påskdagen",
+        "sw": "Pasaka",
+        "vi": "Lễ Phục Sinh",
+        "zh": "复活节"
+      },
+      "type": "observance"
+    },
+    "05-01": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "1st sunday in May": {
+      "id": "mother-s-day",
+      "name": {
+        "en": "Mother’s Day",
+        "cz": "Den matek",
+        "da": "Mors Dag",
+        "de": "Muttertag",
+        "el": "Γιορτή της μητέρας",
+        "es": "Día de la Madre",
+        "et": "emadepäev",
+        "fi": "Äitienpäivä",
+        "fr": "Fête des Mères",
+        "hr": "Majčin dan",
+        "hu": "anyák napja",
+        "hy": "Ցեղասպանության զոհերի հիշատակի օր",
+        "is": "Mæðradagurinn",
+        "it": "Festa della mamma",
+        "lt": "Motinos diena",
+        "lv": "Mātes diena",
+        "nl": "Moederdag",
+        "no": "Morsdag",
+        "pt": "Dia das Mães",
+        "pl": "Dzień Matki",
+        "ro": "Ziua Mamei",
+        "sq": "Dita e Nënës",
+        "sv": "Mors dag",
+        "vi": "Ngày của mẹ"
+      },
+      "type": "observance"
+    },
+    "easter 49": {
+      "id": "pentecost",
+      "name": {
+        "en": "Pentecost",
+        "da": "Pinsedag",
+        "de": "Pfingstsonntag",
+        "el": "Πεντηκοστή",
+        "es": "Pentecostés",
+        "et": "nelipühade 1. püha",
+        "fi": "helluntaipäivä",
+        "fo": "Hvítusunnudagur",
+        "fr": "Pentecôte",
+        "hu": "pünkösdvasárnap",
+        "it": "Pentecoste",
+        "is": "Hvítasunnudagur",
+        "kl": "piinsip ullua",
+        "lb": "Päischtsonndeg",
+        "nl": "Pinksteren",
+        "no": "Første pinsedag",
+        "mk": "Духовден",
+        "pl": "pierwszy dzień Zielonych Świątek",
+        "ro": "Rusaliile",
+        "sl": "binkošti",
+        "sv": "pingstdagen",
+        "uk": "Трійця",
+        "vi": "Lễ Chúa Thánh Thần Hiện Xuống"
+      },
+      "type": "observance"
+    },
+    "08-15": {
+      "id": "assumption",
+      "name": {
+        "en": "Assumption",
+        "de": "Mariä Himmelfahrt",
+        "es": "Asunción",
+        "fr": "Assomption",
+        "el": "Κοίμηση της Θεοτόκου",
+        "hr": "Velika Gospa",
+        "it": "Assunzione di Maria",
+        "lb": "Léiffrawëschdag",
+        "lt": "Žolinė",
+        "mg": "Asompsiona",
+        "mk": "Успение на Пресвета Богородица",
+        "mt": "Santa Marija",
+        "nl": "O.L.V. Hemelvaart",
+        "pl": "Wniebowzięcie Najświętszej Maryi Panny",
+        "pt": "Assunção de Maria",
+        "ro": "Adormirea Maicii Domnului",
+        "sl": "Marijino vnebovzetje",
+        "sq": "Shën Mëria e Gushtit",
+        "vi": "Đức Mẹ Lên Trời"
+      }
+    },
+    "10-12": {
+      "id": "fiesta-nacional-de-espana",
+      "name": {
+        "es": "Fiesta Nacional de España"
+      }
+    },
+    "substitutes 10-12 if sunday then next monday": {
+      "id": "fiesta-nacional-de-espana",
+      "name": {
+        "es": "Fiesta Nacional de España"
+      },
+      "type": "observance",
+      "substitute": true
+    },
+    "11-01": {
+      "id": "all-saints-day",
+      "name": {
+        "en": "All Saints’ Day",
+        "bs": "Dita e të gjithë Shenjtorëve",
+        "de": "Allerheiligen",
+        "es": "Todos los Santos",
+        "fi": "pyhäinpäivä",
+        "fil": "Undás; Todos los Santos; Araw ng mga Santo",
+        "fr": "Toussaint",
+        "hr": "Svi sveti",
+        "hu": "mindenszentek",
+        "it": "Ognissanti",
+        "lb": "Allerhellegen",
+        "lt": "Visų šventųjų diena",
+        "mg": "Fetin'ny olo-masina",
+        "mk": "Празникот на сите светци",
+        "nl": "Allerheiligen",
+        "pl": "Wszystkich Świętych",
+        "pt": "Todos os santos",
+        "sk": "Sviatok všetkých svätých",
+        "sq": "Të gjitha Saints",
+        "sr": "Сви Свети",
+        "sv": "alla helgons dag",
+        "vi": "Lễ Các Thánh"
+      }
+    },
+    "12-06": {
+      "id": "dia-de-la-constitucion-espanola",
+      "name": {
+        "es": "Día de la Constitución Española"
+      }
+    },
+    "12-08": {
+      "id": "immaculate-conception",
+      "name": {
+        "en": "Immaculate Conception",
+        "de": "Mariä Empfängnis",
+        "es": "La inmaculada concepción",
+        "fr": "Immaculée Conception",
+        "it": "Immacolata Concezione",
+        "mt": "Il-Kunċizzjoni",
+        "nl": "Onbevlekte Ontvangenis van Maria",
+        "pt": "Imaculada Conceição"
+      }
+    },
+    "substitutes 12-08 if sunday then next monday": {
+      "id": "immaculate-conception",
+      "name": {
+        "en": "Immaculate Conception",
+        "de": "Mariä Empfängnis",
+        "es": "La inmaculada concepción",
+        "fr": "Immaculée Conception",
+        "it": "Immacolata Concezione",
+        "mt": "Il-Kunċizzjoni",
+        "nl": "Onbevlekte Ontvangenis van Maria",
+        "pt": "Imaculada Conceição"
+      },
+      "type": "observance",
+      "substitute": true
+    },
+    "12-25": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    },
+    "substitutes 12-25 if sunday then next monday": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      },
+      "substitute": true
+    }
+  },
+  "states": {
+    "AN": {
+      "names": {
+        "es": "Andalucía"
+      },
+      "days": {
+        "02-28": {
+          "id": "dia-de-andalucia",
+          "name": {
+            "es": "Día de Andalucía"
+          }
+        },
+        "substitutes 02-28 if Sunday then next Monday": {
+          "id": "dia-de-andalucia",
+          "name": {
+            "es": "Día de Andalucía"
+          },
+          "substitute": true
+        },
+        "substitutes 05-01 if Sunday then next Monday": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          },
+          "substitute": true
+        },
+        "substitutes 08-15 if Sunday then next Monday": {
+          "id": "assumption",
+          "name": {
+            "en": "Assumption",
+            "de": "Mariä Himmelfahrt",
+            "es": "Asunción",
+            "fr": "Assomption",
+            "el": "Κοίμηση της Θεοτόκου",
+            "hr": "Velika Gospa",
+            "it": "Assunzione di Maria",
+            "lb": "Léiffrawëschdag",
+            "lt": "Žolinė",
+            "mg": "Asompsiona",
+            "mk": "Успение на Пресвета Богородица",
+            "mt": "Santa Marija",
+            "nl": "O.L.V. Hemelvaart",
+            "pl": "Wniebowzięcie Najświętszej Maryi Panny",
+            "pt": "Assunção de Maria",
+            "ro": "Adormirea Maicii Domnului",
+            "sl": "Marijino vnebovzetje",
+            "sq": "Shën Mëria e Gushtit",
+            "vi": "Đức Mẹ Lên Trời"
+          },
+          "substitute": true
+        },
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "substitutes 11-01 if sunday then next monday": {
+          "id": "all-saints-day",
+          "name": {
+            "en": "All Saints’ Day",
+            "bs": "Dita e të gjithë Shenjtorëve",
+            "de": "Allerheiligen",
+            "es": "Todos los Santos",
+            "fi": "pyhäinpäivä",
+            "fil": "Undás; Todos los Santos; Araw ng mga Santo",
+            "fr": "Toussaint",
+            "hr": "Svi sveti",
+            "hu": "mindenszentek",
+            "it": "Ognissanti",
+            "lb": "Allerhellegen",
+            "lt": "Visų šventųjų diena",
+            "mg": "Fetin'ny olo-masina",
+            "mk": "Празникот на сите светци",
+            "nl": "Allerheiligen",
+            "pl": "Wszystkich Świętych",
+            "pt": "Todos os santos",
+            "sk": "Sviatok všetkých svätých",
+            "sq": "Të gjitha Saints",
+            "sr": "Сви Свети",
+            "sv": "alla helgons dag",
+            "vi": "Lễ Các Thánh"
+          },
+          "substitute": true
+        },
+        "substitutes 12-06 if sunday then next monday": {
+          "id": "dia-de-la-constitucion-espanola",
+          "name": {
+            "es": "Día de la Constitución Española"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "AR": {
+      "names": {
+        "es": "Aragón"
+      },
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "04-23": {
+          "id": "dia-de-aragon",
+          "name": {
+            "es": "Día de Aragón"
+          }
+        },
+        "substitutes 04-23 if Sunday then next Monday": {
+          "id": "dia-de-aragon",
+          "name": {
+            "es": "Día de Aragón"
+          },
+          "substitute": true
+        },
+        "substitutes 05-01 if Sunday then next Monday": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          },
+          "substitute": true
+        },
+        "substitutes 08-15 if Sunday then next Monday": {
+          "id": "assumption",
+          "name": {
+            "en": "Assumption",
+            "de": "Mariä Himmelfahrt",
+            "es": "Asunción",
+            "fr": "Assomption",
+            "el": "Κοίμηση της Θεοτόκου",
+            "hr": "Velika Gospa",
+            "it": "Assunzione di Maria",
+            "lb": "Léiffrawëschdag",
+            "lt": "Žolinė",
+            "mg": "Asompsiona",
+            "mk": "Успение на Пресвета Богородица",
+            "mt": "Santa Marija",
+            "nl": "O.L.V. Hemelvaart",
+            "pl": "Wniebowzięcie Najświętszej Maryi Panny",
+            "pt": "Assunção de Maria",
+            "ro": "Adormirea Maicii Domnului",
+            "sl": "Marijino vnebovzetje",
+            "sq": "Shën Mëria e Gushtit",
+            "vi": "Đức Mẹ Lên Trời"
+          },
+          "substitute": true
+        },
+        "substitutes 11-01 if sunday then next monday": {
+          "id": "all-saints-day",
+          "name": {
+            "en": "All Saints’ Day",
+            "bs": "Dita e të gjithë Shenjtorëve",
+            "de": "Allerheiligen",
+            "es": "Todos los Santos",
+            "fi": "pyhäinpäivä",
+            "fil": "Undás; Todos los Santos; Araw ng mga Santo",
+            "fr": "Toussaint",
+            "hr": "Svi sveti",
+            "hu": "mindenszentek",
+            "it": "Ognissanti",
+            "lb": "Allerhellegen",
+            "lt": "Visų šventųjų diena",
+            "mg": "Fetin'ny olo-masina",
+            "mk": "Празникот на сите светци",
+            "nl": "Allerheiligen",
+            "pl": "Wszystkich Świętych",
+            "pt": "Todos os santos",
+            "sk": "Sviatok všetkých svätých",
+            "sq": "Të gjitha Saints",
+            "sr": "Сви Свети",
+            "sv": "alla helgons dag",
+            "vi": "Lễ Các Thánh"
+          },
+          "substitute": true
+        },
+        "substitutes 12-06 if sunday then next monday": {
+          "id": "dia-de-la-constitucion-espanola",
+          "name": {
+            "es": "Día de la Constitución Española"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "AS": {
+      "names": {
+        "es": "Asturias"
+      },
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "substitutes 05-01 if Sunday then next Monday": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          },
+          "substitute": true
+        },
+        "substitutes 08-15 if Sunday then next Monday": {
+          "id": "assumption",
+          "name": {
+            "en": "Assumption",
+            "de": "Mariä Himmelfahrt",
+            "es": "Asunción",
+            "fr": "Assomption",
+            "el": "Κοίμηση της Θεοτόκου",
+            "hr": "Velika Gospa",
+            "it": "Assunzione di Maria",
+            "lb": "Léiffrawëschdag",
+            "lt": "Žolinė",
+            "mg": "Asompsiona",
+            "mk": "Успение на Пресвета Богородица",
+            "mt": "Santa Marija",
+            "nl": "O.L.V. Hemelvaart",
+            "pl": "Wniebowzięcie Najświętszej Maryi Panny",
+            "pt": "Assunção de Maria",
+            "ro": "Adormirea Maicii Domnului",
+            "sl": "Marijino vnebovzetje",
+            "sq": "Shën Mëria e Gushtit",
+            "vi": "Đức Mẹ Lên Trời"
+          },
+          "substitute": true
+        },
+        "09-08": {
+          "id": "dia-de-asturias",
+          "name": {
+            "es": "Día de Asturias"
+          }
+        },
+        "substitutes 09-08 if Sunday then next Monday": {
+          "id": "dia-de-asturias",
+          "name": {
+            "es": "Día de Asturias"
+          },
+          "substitute": true
+        },
+        "substitutes 11-01 if sunday then next monday": {
+          "id": "all-saints-day",
+          "name": {
+            "en": "All Saints’ Day",
+            "bs": "Dita e të gjithë Shenjtorëve",
+            "de": "Allerheiligen",
+            "es": "Todos los Santos",
+            "fi": "pyhäinpäivä",
+            "fil": "Undás; Todos los Santos; Araw ng mga Santo",
+            "fr": "Toussaint",
+            "hr": "Svi sveti",
+            "hu": "mindenszentek",
+            "it": "Ognissanti",
+            "lb": "Allerhellegen",
+            "lt": "Visų šventųjų diena",
+            "mg": "Fetin'ny olo-masina",
+            "mk": "Празникот на сите светци",
+            "nl": "Allerheiligen",
+            "pl": "Wszystkich Świętych",
+            "pt": "Todos os santos",
+            "sk": "Sviatok všetkých svätých",
+            "sq": "Të gjitha Saints",
+            "sr": "Сви Свети",
+            "sv": "alla helgons dag",
+            "vi": "Lễ Các Thánh"
+          },
+          "substitute": true
+        },
+        "substitutes 12-06 if sunday then next monday": {
+          "id": "dia-de-la-constitucion-espanola",
+          "name": {
+            "es": "Día de la Constitución Española"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "CB": {
+      "names": {
+        "es": "Cantabria"
+      },
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          },
+          "disable": [
+            "2018-03-29"
+          ]
+        },
+        "07-28": {
+          "id": "dia-de-las-instituciones-de-cantabria",
+          "name": {
+            "es": "Día de las Instituciones de Cantabria"
+          }
+        },
+        "09-15": {
+          "id": "la-bien-aparecida",
+          "name": {
+            "es": "La Bien Aparecida"
+          }
+        },
+        "substitutes 09-15 if Sunday then next Monday": {
+          "id": "la-bien-aparecida",
+          "name": {
+            "es": "La Bien Aparecida"
+          },
+          "disable": [
+            "2019-09-16",
+            "2024-09-16"
+          ]
+        },
+        "substitutes 12-06 if sunday then next monday": {
+          "id": "dia-de-la-constitucion-espanola",
+          "name": {
+            "es": "Día de la Constitución Española"
+          },
+          "substitute": true,
+          "disable": [
+            "2020-12-07"
+          ]
+        },
+        "2019-04-22": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "2020-04-13": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "2024-04-01": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "2019-07-25": {
+          "id": "santiago-apostol",
+          "name": {
+            "es": "Santiago Apóstol"
+          }
+        },
+        "2024-07-25": {
+          "id": "santiago-apostol",
+          "name": {
+            "es": "Santiago Apóstol"
+          }
+        },
+        "2019-12-09": {
+          "id": "immaculate-conception",
+          "name": {
+            "en": "Immaculate Conception",
+            "de": "Mariä Empfängnis",
+            "es": "La inmaculada concepción",
+            "fr": "Immaculée Conception",
+            "it": "Immacolata Concezione",
+            "mt": "Il-Kunċizzjoni",
+            "nl": "Onbevlekte Ontvangenis van Maria",
+            "pt": "Imaculada Conceição"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "CE": {
+      "names": {
+        "es": "Ciudad de Ceuta"
+      },
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "08-05": {
+          "id": "nuestra-senora-de-africa",
+          "name": {
+            "es": "Nuestra Señora de África"
+          }
+        },
+        "substitutes 08-05 if Sunday then next Monday": {
+          "id": "nuestra-senora-de-africa",
+          "name": {
+            "es": "Nuestra Señora de África"
+          },
+          "substitute": true
+        },
+        "09-02": {
+          "id": "dia-de-ceuta",
+          "name": {
+            "es": "Día de Ceuta"
+          }
+        },
+        "substitutes 09-02 if Sunday then next Monday": {
+          "id": "dia-de-ceuta",
+          "name": {
+            "es": "Día de Ceuta"
+          },
+          "substitute": true
+        },
+        "9 Dhu al-Hijjah": {
+          "id": "arafat-day",
+          "name": {
+            "en": "Arafat Day",
+            "ar": "يوم عرفة",
+            "es": "Fiesta del Sacrificio-Eidul Adha",
+            "ms": "Hari Arafah",
+            "nl": "Dag van Arafat"
+          }
+        }
+      }
+    },
+    "CL": {
+      "names": {
+        "es": "Castilla y León",
+        "en": "Castile and León"
+      },
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "04-23": {
+          "id": "fiesta-de-castilla-y-leon",
+          "name": {
+            "es": "Fiesta de Castilla y León"
+          }
+        },
+        "substitutes 04-23 if Sunday then next Monday": {
+          "id": "fiesta-de-castilla-y-leon",
+          "name": {
+            "es": "Fiesta de Castilla y León"
+          },
+          "substitute": true
+        },
+        "substitutes 05-01 if Sunday then next Monday": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          },
+          "substitute": true
+        },
+        "substitutes 08-15 if Sunday then next Monday": {
+          "id": "assumption",
+          "name": {
+            "en": "Assumption",
+            "de": "Mariä Himmelfahrt",
+            "es": "Asunción",
+            "fr": "Assomption",
+            "el": "Κοίμηση της Θεοτόκου",
+            "hr": "Velika Gospa",
+            "it": "Assunzione di Maria",
+            "lb": "Léiffrawëschdag",
+            "lt": "Žolinė",
+            "mg": "Asompsiona",
+            "mk": "Успение на Пресвета Богородица",
+            "mt": "Santa Marija",
+            "nl": "O.L.V. Hemelvaart",
+            "pl": "Wniebowzięcie Najświętszej Maryi Panny",
+            "pt": "Assunção de Maria",
+            "ro": "Adormirea Maicii Domnului",
+            "sl": "Marijino vnebovzetje",
+            "sq": "Shën Mëria e Gushtit",
+            "vi": "Đức Mẹ Lên Trời"
+          },
+          "substitute": true
+        },
+        "substitutes 11-01 if sunday then next monday": {
+          "id": "all-saints-day",
+          "name": {
+            "en": "All Saints’ Day",
+            "bs": "Dita e të gjithë Shenjtorëve",
+            "de": "Allerheiligen",
+            "es": "Todos los Santos",
+            "fi": "pyhäinpäivä",
+            "fil": "Undás; Todos los Santos; Araw ng mga Santo",
+            "fr": "Toussaint",
+            "hr": "Svi sveti",
+            "hu": "mindenszentek",
+            "it": "Ognissanti",
+            "lb": "Allerhellegen",
+            "lt": "Visų šventųjų diena",
+            "mg": "Fetin'ny olo-masina",
+            "mk": "Празникот на сите светци",
+            "nl": "Allerheiligen",
+            "pl": "Wszystkich Świętych",
+            "pt": "Todos os santos",
+            "sk": "Sviatok všetkých svätých",
+            "sq": "Të gjitha Saints",
+            "sr": "Сви Свети",
+            "sv": "alla helgons dag",
+            "vi": "Lễ Các Thánh"
+          },
+          "substitute": true
+        },
+        "substitutes 12-06 if sunday then next monday": {
+          "id": "dia-de-la-constitucion-espanola",
+          "name": {
+            "es": "Día de la Constitución Española"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "CM": {
+      "names": {
+        "es": "Castile-La Mancha"
+      },
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "05-31 since 2020": {
+          "id": "dia-de-castilla-la-mancha",
+          "name": {
+            "es": "Día de Castilla-La Mancha"
+          }
+        },
+        "easter 60": {
+          "id": "corpus-christi",
+          "name": {
+            "en": "Corpus Christi",
+            "de": "Fronleichnam",
+            "es": "Corpus Christi",
+            "fr": "la Fête-Dieu",
+            "it": "Corpus Domini",
+            "hr": "Tijelovo",
+            "nl": "Sacramentsdag",
+            "pl": "dzień Bożego Ciała",
+            "pt": "Corpo de Deus",
+            "vi": "Lễ Mình và Máu Thánh Chúa Kitô"
+          }
+        },
+        "substitutes 11-01 if sunday then next monday": {
+          "id": "all-saints-day",
+          "name": {
+            "en": "All Saints’ Day",
+            "bs": "Dita e të gjithë Shenjtorëve",
+            "de": "Allerheiligen",
+            "es": "Todos los Santos",
+            "fi": "pyhäinpäivä",
+            "fil": "Undás; Todos los Santos; Araw ng mga Santo",
+            "fr": "Toussaint",
+            "hr": "Svi sveti",
+            "hu": "mindenszentek",
+            "it": "Ognissanti",
+            "lb": "Allerhellegen",
+            "lt": "Visų šventųjų diena",
+            "mg": "Fetin'ny olo-masina",
+            "mk": "Празникот на сите светци",
+            "nl": "Allerheiligen",
+            "pl": "Wszystkich Świętych",
+            "pt": "Todos os santos",
+            "sk": "Sviatok všetkých svätých",
+            "sq": "Të gjitha Saints",
+            "sr": "Сви Свети",
+            "sv": "alla helgons dag",
+            "vi": "Lễ Các Thánh"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "CN": {
+      "names": {
+        "es": "Islas Canarias",
+        "en": "Canary Islands"
+      },
+      "zones": [
+        "Atlantic/Canary"
+      ],
+      "dayoff": "sunday",
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "05-30": {
+          "id": "canary-islands-day",
+          "name": {
+            "es": "Día de Canarias",
+            "en": "Canary Islands Day"
+          }
+        },
+        "substitutes 05-30 if Sunday then next Monday": {
+          "id": "canary-islands-day",
+          "name": {
+            "es": "Día de Canarias",
+            "en": "Canary Islands Day"
+          },
+          "substitute": true
+        },
+        "substitutes 08-15 if Sunday then next Monday": {
+          "id": "assumption",
+          "name": {
+            "en": "Assumption",
+            "de": "Mariä Himmelfahrt",
+            "es": "Asunción",
+            "fr": "Assomption",
+            "el": "Κοίμηση της Θεοτόκου",
+            "hr": "Velika Gospa",
+            "it": "Assunzione di Maria",
+            "lb": "Léiffrawëschdag",
+            "lt": "Žolinė",
+            "mg": "Asompsiona",
+            "mk": "Успение на Пресвета Богородица",
+            "mt": "Santa Marija",
+            "nl": "O.L.V. Hemelvaart",
+            "pl": "Wniebowzięcie Najświętszej Maryi Panny",
+            "pt": "Assunção de Maria",
+            "ro": "Adormirea Maicii Domnului",
+            "sl": "Marijino vnebovzetje",
+            "sq": "Shën Mëria e Gushtit",
+            "vi": "Đức Mẹ Lên Trời"
+          },
+          "substitute": true
+        },
+        "substitutes 11-01 if sunday then next monday": {
+          "id": "all-saints-day",
+          "name": {
+            "en": "All Saints’ Day",
+            "bs": "Dita e të gjithë Shenjtorëve",
+            "de": "Allerheiligen",
+            "es": "Todos los Santos",
+            "fi": "pyhäinpäivä",
+            "fil": "Undás; Todos los Santos; Araw ng mga Santo",
+            "fr": "Toussaint",
+            "hr": "Svi sveti",
+            "hu": "mindenszentek",
+            "it": "Ognissanti",
+            "lb": "Allerhellegen",
+            "lt": "Visų šventųjų diena",
+            "mg": "Fetin'ny olo-masina",
+            "mk": "Празникот на сите светци",
+            "nl": "Allerheiligen",
+            "pl": "Wszystkich Świętych",
+            "pt": "Todos os santos",
+            "sk": "Sviatok všetkých svätých",
+            "sq": "Të gjitha Saints",
+            "sr": "Сви Свети",
+            "sv": "alla helgons dag",
+            "vi": "Lễ Các Thánh"
+          },
+          "substitute": true
+        }
+      },
+      "regions": {
+        "EH": {
+          "names": {
+            "es": "El Hierro"
+          },
+          "days": {
+            "09-24": {
+              "id": "nuestra-senora-de-los-reyes",
+              "name": {
+                "es": "Nuestra Señora de los Reyes"
+              }
+            }
+          }
+        },
+        "FU": {
+          "names": {
+            "es": "Fuerteventura"
+          },
+          "days": {
+            "09-18": {
+              "id": "nuestra-senora-de-la-pena",
+              "name": {
+                "es": "Nuestra Señora de la Peña"
+              }
+            }
+          }
+        },
+        "GC": {
+          "names": {
+            "es": "Gran Canaria"
+          },
+          "days": {
+            "09-08": {
+              "id": "nuestra-senora-del-pino",
+              "name": {
+                "es": "Nuestra Señora del Pino"
+              }
+            }
+          }
+        },
+        "LG": {
+          "names": {
+            "es": "La Gomera"
+          },
+          "days": {
+            "10-05": {
+              "id": "nuestra-senora-de-guadalupe",
+              "name": {
+                "es": "Nuestra Señora de Guadalupe"
+              }
+            }
+          }
+        },
+        "LP": {
+          "names": {
+            "es": "La Palma"
+          },
+          "days": {
+            "08-05": {
+              "id": "nuestra-senora-de-las-nieves",
+              "name": {
+                "es": "Nuestra Señora de las Nieves"
+              }
+            }
+          }
+        },
+        "LA": {
+          "names": {
+            "es": "Lanzarote"
+          },
+          "days": {
+            "09-15": {
+              "id": "nuestra-senora-de-los-dolores",
+              "name": {
+                "es": "Nuestra Señora de los Dolores"
+              }
+            }
+          }
+        },
+        "TE": {
+          "names": {
+            "es": "Tenerife"
+          },
+          "days": {
+            "09-07": {
+              "id": "la-bajada-de-la-virgen-del-socorro",
+              "name": {
+                "es": "La Bajada de la Virgen del Socorro"
+              }
+            }
+          }
+        }
+      }
+    },
+    "CT": {
+      "names": {
+        "ca": "Catalunya",
+        "es": "Cataluña",
+        "en": "Catalonia"
+      },
+      "days": {
+        "09-11": {
+          "id": "diada-de-catalunya",
+          "name": {
+            "ca": "Diada de Catalunya",
+            "es": "Dia de Cataluña"
+          }
+        },
+        "06-24": {
+          "id": "sant-joan",
+          "name": {
+            "ca": "Sant Joan",
+            "es": "San Juan"
+          }
+        },
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          },
+          "type": "observance"
+        },
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "easter 50": {
+          "id": "whit-monday",
+          "name": {
+            "en": "Whit Monday",
+            "da": "Anden Pinsedag",
+            "de": "Pfingstmontag",
+            "el": "Αγίου Πνεύματος",
+            "es": "Lunes de Pentecostés",
+            "fo": "Annar hvítusunnudagur",
+            "fr": "Lundi de Pentecôte",
+            "hu": "pünkösdhétfő",
+            "is": "Annar í hvítasunnu",
+            "it": "Lunedì di Pentecoste",
+            "kl": "piinsip aappaa",
+            "mg": "Alatsinain'ny Pentekosta",
+            "lb": "Péngschtméindeg",
+            "nl": "Tweede pinksterdag",
+            "no": "Andre pinsedag",
+            "ro": "A doua zi de Rusalii",
+            "sv": "annandag pingst"
+          },
+          "active": [
+            {
+              "from": "2011-01-01",
+              "to": "2012-01-01"
+            },
+            {
+              "from": "2016-01-01",
+              "to": "2017-01-01"
+            },
+            {
+              "from": "2022-01-01",
+              "to": "2023-01-01"
+            }
+          ]
+        },
+        "substitutes 05-01 if Saturday, Sunday then next Monday": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          },
+          "substitute": true
+        },
+        "12-26": {
+          "id": "sant-esteve",
+          "name": {
+            "ca": "Sant Esteve",
+            "es": "San Esteban"
+          }
+        }
+      },
+      "regions": {
+        "B": {
+          "names": {
+            "ca": "Barcelona",
+            "es": "Barcelona"
+          },
+          "days": {
+            "easter 50": {
+              "id": "whit-monday",
+              "name": {
+                "en": "Whit Monday",
+                "da": "Anden Pinsedag",
+                "de": "Pfingstmontag",
+                "el": "Αγίου Πνεύματος",
+                "es": "Lunes de Pentecostés",
+                "fo": "Annar hvítusunnudagur",
+                "fr": "Lundi de Pentecôte",
+                "hu": "pünkösdhétfő",
+                "is": "Annar í hvítasunnu",
+                "it": "Lunedì di Pentecoste",
+                "kl": "piinsip aappaa",
+                "mg": "Alatsinain'ny Pentekosta",
+                "lb": "Péngschtméindeg",
+                "nl": "Tweede pinksterdag",
+                "no": "Andre pinsedag",
+                "ro": "A doua zi de Rusalii",
+                "sv": "annandag pingst"
+              },
+              "active": [
+                {
+                  "from": "2011-01-01"
+                }
+              ],
+              "disable": [
+                "2015-05-25",
+                "2023-05-29"
+              ],
+              "enable": [
+                "2015-06-01",
+                "2023-06-05"
+              ]
+            },
+            "09-24 if sunday then next monday": {
+              "id": "mare-de-deu-de-la-merce",
+              "name": {
+                "ca": "Mare de Déu de la Mercè",
+                "es": "Nuestra Señora de la Merced"
+              }
+            },
+            "2016-02-12": {
+              "id": "santa-eulalia",
+              "name": {
+                "ca": "Santa Eulàlia",
+                "es": "Santa Eulalia"
+              }
+            },
+            "2022-09-26": {
+              "id": "mare-de-deu-de-la-merce-trasllat",
+              "name": {
+                "ca": "Mare de Déu de la Mercè (trasllat)",
+                "es": "Nuestra Señora de la Merced (traslado)"
+              }
+            }
+          }
+        }
+      }
+    },
+    "EX": {
+      "names": {
+        "es": "Extremadura"
+      },
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "substitutes 05-01 if Sunday then next Monday": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          },
+          "substitute": true
+        },
+        "09-08": {
+          "id": "dia-de-extremadura",
+          "name": {
+            "es": "Día de Extremadura"
+          }
+        },
+        "substitutes 09-08 if Sunday then next Monday": {
+          "id": "dia-de-extremadura",
+          "name": {
+            "es": "Día de Extremadura"
+          },
+          "substitute": true
+        },
+        "substitutes 11-01 if sunday then next monday": {
+          "id": "all-saints-day",
+          "name": {
+            "en": "All Saints’ Day",
+            "bs": "Dita e të gjithë Shenjtorëve",
+            "de": "Allerheiligen",
+            "es": "Todos los Santos",
+            "fi": "pyhäinpäivä",
+            "fil": "Undás; Todos los Santos; Araw ng mga Santo",
+            "fr": "Toussaint",
+            "hr": "Svi sveti",
+            "hu": "mindenszentek",
+            "it": "Ognissanti",
+            "lb": "Allerhellegen",
+            "lt": "Visų šventųjų diena",
+            "mg": "Fetin'ny olo-masina",
+            "mk": "Празникот на сите светци",
+            "nl": "Allerheiligen",
+            "pl": "Wszystkich Świętych",
+            "pt": "Todos os santos",
+            "sk": "Sviatok všetkých svätých",
+            "sq": "Të gjitha Saints",
+            "sr": "Сви Свети",
+            "sv": "alla helgons dag",
+            "vi": "Lễ Các Thánh"
+          },
+          "substitute": true
+        },
+        "substitutes 12-06 if sunday then next monday": {
+          "id": "dia-de-la-constitucion-espanola",
+          "name": {
+            "es": "Día de la Constitución Española"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "GA": {
+      "names": {
+        "es": "Galicia"
+      },
+      "days": {
+        "03-19": {
+          "id": "saint-joseph",
+          "name": {
+            "en": "Saint Joseph",
+            "de-at": "Josefitag",
+            "de": "Josefstag",
+            "es": "San José",
+            "it": "San Giuseppe",
+            "mt": "San Ġużepp",
+            "nl": "Hoogfeest van de Heilige Jozef",
+            "vi": "Kính Thánh Giuse"
+          }
+        },
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "05-17": {
+          "id": "dia-de-las-letras-gallegas",
+          "name": {
+            "es": "Día de las Letras Gallegas"
+          }
+        },
+        "07-25": {
+          "id": "dia-nacional-de-galicia",
+          "name": {
+            "es": "Día Nacional de Galicia"
+          }
+        }
+      }
+    },
+    "IB": {
+      "names": {
+        "es": "Illes Balears",
+        "en": "Balearic Islands"
+      },
+      "days": {
+        "03-01": {
+          "id": "dia-de-les-illes-balears",
+          "name": {
+            "es": "Día de les Illes Balears"
+          }
+        },
+        "substitutes 03-01 if Sunday then next Monday": {
+          "id": "dia-de-les-illes-balears",
+          "name": {
+            "es": "Día de les Illes Balears"
+          },
+          "substitute": true
+        },
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "12-26": {
+          "id": "sant-esteve",
+          "name": {
+            "es": "Sant Esteve"
+          },
+          "type": "observance"
+        }
+      }
+    },
+    "MC": {
+      "names": {
+        "es": "Murcia Region"
+      },
+      "days": {
+        "03-19": {
+          "id": "saint-joseph",
+          "name": {
+            "en": "Saint Joseph",
+            "de-at": "Josefitag",
+            "de": "Josefstag",
+            "es": "San José",
+            "it": "San Giuseppe",
+            "mt": "San Ġużepp",
+            "nl": "Hoogfeest van de Heilige Jozef",
+            "vi": "Kính Thánh Giuse"
+          },
+          "disable": [
+            "2022-03-19"
+          ]
+        },
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "substitutes 05-01 if Sunday then next Monday": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day",
+            "en-us": "Labor Day",
+            "ar": "يوم العمال",
+            "be": "Дзень працы",
+            "bg": "Ден на труда",
+            "bs": "Radni dan",
+            "cz": "Svátek práce",
+            "da": "1. maj",
+            "de": "Tag der Arbeit",
+            "el": "Εργατική Πρωτομαγιά",
+            "es": "Día del Trabajador",
+            "et": "kevadpüha",
+            "fi": "vappu",
+            "fil": "Araw ng mga Manggagawa",
+            "fr": "Fête du travail",
+            "hr": "Praznik rada",
+            "hu": "a munka ünnepe",
+            "hy": "Աշխատանքի օր",
+            "id": "Hari Buruh Internasional",
+            "it": "Festa del lavoro",
+            "is": "Hátíðisdagur Verkamanna",
+            "lb": "Éischte Mee",
+            "lt": "Tarptautinė darbo diena",
+            "lv": "Darba svētki",
+            "nl": "Dag van de Arbeid",
+            "no": "Arbeidernes dag",
+            "mg": "Fetin'ny asa",
+            "mk": "Ден на трудот",
+            "ms": "Hari Pekerja",
+            "mt": "Jum il-Ħaddiem",
+            "pap": "Dia di Obrero",
+            "pl": "Święto Pracy",
+            "pt": "Dia do trabalhador",
+            "ro": "Ziua muncii",
+            "sk": "Sviatok práce",
+            "sl": "praznik dela",
+            "sq": "Dita Ndërkombëtare e Punonjësve",
+            "sr": "Празник рада",
+            "sv": "första maj",
+            "ti": "የላብ አደሮች ቀን",
+            "uk": "День міжнародної солідарності трудящих",
+            "vi": "Quốc tế Lao động",
+            "zh": "劳动节"
+          },
+          "substitute": true
+        },
+        "substitutes 12-06 if sunday then next monday": {
+          "id": "dia-de-la-constitucion-espanola",
+          "name": {
+            "es": "Día de la Constitución Española"
+          },
+          "substitute": true
+        },
+        "06-09": {
+          "id": "dia-de-la-region-de-murcia",
+          "name": {
+            "es": "Día de la Región de Murcia"
+          },
+          "disable": [
+            "2019-06-09"
+          ],
+          "enable": [
+            "2019-06-10"
+          ]
+        },
+        "2019-01-07": {
+          "id": "epiphany",
+          "name": {
+            "en": "Epiphany",
+            "am": "ብርሐነ ጥምቀት",
+            "da": "Åbenbaring",
+            "de": "Heilige Drei Könige",
+            "de-ch": "Dreikönigstag",
+            "es": "Día de los Reyes Magos",
+            "et": "kolmekuningapäev",
+            "fi": "loppiainen",
+            "fr": "l’Épiphanie",
+            "el": "Θεοφάνεια",
+            "hr": "Bogojavljenje ili Sveta tri kralja",
+            "hu": "vízkereszt",
+            "it": "Epifania",
+            "is": "Þrettándinn",
+            "lb": "Dräikinneksdag",
+            "nl": "Driekoningen",
+            "mk": "Богојавление",
+            "pl": "Święto Trzech Króli",
+            "pt": "Epifania do Senhor",
+            "sk": "Zjavenie Pána",
+            "sv": "trettondedag jul",
+            "ti": "ጥምቀት",
+            "vi": "Lễ Hiển Linh"
+          },
+          "substitute": true
+        },
+        "2023-01-02": {
+          "id": "new-year-s-day",
+          "name": {
+            "en": "New Year’s Day",
+            "am": "እንቁጣጣሽ",
+            "ar": "عيد رأس السنة",
+            "az": "Yeni il",
+            "be": "Новы год",
+            "bg": "Нова Година",
+            "bs": "Novogodisnji dan",
+            "ca": "Any nou",
+            "cz": "Nový rok",
+            "da": "Nytårsdag",
+            "de": "Neujahr",
+            "el": "Πρωτοχρονιά",
+            "es": "Año Nuevo",
+            "et": "uusaasta",
+            "fi": "uudenvuodenpäivä",
+            "fil": "Araw ng Bagong Taon",
+            "fo": "Nýggjársdagur",
+            "fr": "Nouvel An",
+            "ge": "ახალი წელი",
+            "hr": "Nova godina",
+            "hu": "újév",
+            "hy": "Ամանոր",
+            "id": "Hari tahun baru",
+            "it": "Capodanno",
+            "is": "Nýársdagur",
+            "jp": "元日",
+            "kk": "Жаңа жыл",
+            "kl": "ukiortaaq",
+            "ko": "신정",
+            "lb": "Neijoerschdag",
+            "lt": "Naujieji metai",
+            "lv": "Jaunais Gads",
+            "mg": "Taom-baovao",
+            "mk": "Нова Година",
+            "ms": "Hari Tahun Baru",
+            "mt": "L-Ewwel tas-Sena",
+            "nl": "Nieuwjaar",
+            "no": "Første nyttårsdag",
+            "pap": "Aña Nobo",
+            "pl": "Nowy Rok",
+            "pt": "Ano Novo",
+            "ro": "Anul nou",
+            "ru": "Новый год",
+            "sl": "novo leto",
+            "sq": "Viti i Ri",
+            "sr": "Нова година",
+            "sv": "nyårsdagen",
+            "sw": "Mwaka mpya",
+            "th": "วันขึ้นปีใหม่",
+            "ti": "ሓዲሽ ዓመት",
+            "tr": "Yılbaşı",
+            "uk": "Новий Рік",
+            "vi": "Tết Dương lịch",
+            "zh": "元旦"
+          },
+          "substitute": true
+        },
+        "2024-12-09": {
+          "id": "immaculate-conception",
+          "name": {
+            "en": "Immaculate Conception",
+            "de": "Mariä Empfängnis",
+            "es": "La inmaculada concepción",
+            "fr": "Immaculée Conception",
+            "it": "Immacolata Concezione",
+            "mt": "Il-Kunċizzjoni",
+            "nl": "Onbevlekte Ontvangenis van Maria",
+            "pt": "Imaculada Conceição"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "MD": {
+      "names": {
+        "es": "Comunidad de Madrid"
+      },
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "05-02 if Sunday then next Monday": {
+          "id": "dia-de-la-comunidad-de-madrid",
+          "name": {
+            "es": "Día de la Comunidad de Madrid"
+          }
+        },
+        "substitutes 05-02 if Sunday then next Monday": {
+          "id": "dia-de-la-comunidad-de-madrid",
+          "name": {
+            "es": "Día de la Comunidad de Madrid"
+          },
+          "substitute": true
+        },
+        "05-16": {
+          "id": "san-isidro-labrador",
+          "name": {
+            "es": "San Isidro Labrador"
+          },
+          "type": "observance"
+        },
+        "11-09 if sunday then next monday": {
+          "id": "nuestra-senora-de-la-almudena",
+          "name": {
+            "es": "Nuestra Señora de la Almudena"
+          },
+          "type": "observance"
+        },
+        "substitutes 11-01 if sunday then next monday": {
+          "id": "all-saints-day",
+          "name": {
+            "en": "All Saints’ Day",
+            "bs": "Dita e të gjithë Shenjtorëve",
+            "de": "Allerheiligen",
+            "es": "Todos los Santos",
+            "fi": "pyhäinpäivä",
+            "fil": "Undás; Todos los Santos; Araw ng mga Santo",
+            "fr": "Toussaint",
+            "hr": "Svi sveti",
+            "hu": "mindenszentek",
+            "it": "Ognissanti",
+            "lb": "Allerhellegen",
+            "lt": "Visų šventųjų diena",
+            "mg": "Fetin'ny olo-masina",
+            "mk": "Празникот на сите светци",
+            "nl": "Allerheiligen",
+            "pl": "Wszystkich Świętych",
+            "pt": "Todos os santos",
+            "sk": "Sviatok všetkých svätých",
+            "sq": "Të gjitha Saints",
+            "sr": "Сви Свети",
+            "sv": "alla helgons dag",
+            "vi": "Lễ Các Thánh"
+          },
+          "substitute": true
+        },
+        "substitutes 12-06 if sunday then next monday": {
+          "id": "dia-de-la-constitucion-espanola",
+          "name": {
+            "es": "Día de la Constitución Española"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "ML": {
+      "names": {
+        "es": "Ciudad de Melilla"
+      },
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "1 Shawwal": {
+          "id": "end-of-ramadan-eid-al-fitr",
+          "name": {
+            "en": "End of Ramadan (Eid al-Fitr)",
+            "am": "ዒድ አል ፈጥር",
+            "ar": "عيد الفطر",
+            "az": "Ramazan Bayramı",
+            "bn": "ঈদুল ফিতর",
+            "bs": "Ramazanski bajram",
+            "de": "Zuckerfest",
+            "es": "Fiesta del Eid Fitr",
+            "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ",
+            "fil": "Pagwawakas ng Ramadan",
+            "fr": "Fête de fin du Ramadan",
+            "hr": "Ramazanski bajram",
+            "id": "Hari Raya Idul Fitri",
+            "nl": "Suikerfeest (Eid al-Fitr)",
+            "mk": "Рамазан Бајрам",
+            "ms": "Hari Raya Aidil Fitri",
+            "sq": "Fitër Bajrami",
+            "tr": "Ramazan Bayramı",
+            "sr": "Рамазански Бајрам",
+            "sw": "Idd-ul-Fitr"
+          }
+        },
+        "10 Dhu al-Hijjah": {
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "name": {
+            "en": "Feast of the Sacrifice (Eid al-Adha)",
+            "am": "ዒድ አል አድሐ",
+            "ar": "عيد الأضحى",
+            "az": "Qurban Bayramı",
+            "bn": "ঈদুল আযহা",
+            "bs": "Kurbanski bajram",
+            "de": "Opferfest",
+            "es": "Fiesta del Sacrificio-Aid Al Adha",
+            "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+            "fil": "Eidul Adha",
+            "fr": "Fête du mouton",
+            "hr": "Kurban-bajram",
+            "id": "Hari Raya Idul Adha",
+            "nl": "Offerfeest (Eid Al-Adha)",
+            "mk": "Курбан Бајрам",
+            "ms": "Hari Raya Haji",
+            "sq": "Kurban Bajrami",
+            "tr": "Kurban Bayramı",
+            "sr": "Курбански Бајрам",
+            "sw": "Idd-ul-Azha"
+          }
+        },
+        "substitutes 12-06 if sunday then next monday": {
+          "id": "dia-de-la-constitucion-espanola",
+          "name": {
+            "es": "Día de la Constitución Española"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "NC": {
+      "names": {
+        "es": "Comunidad Foral de Navarra",
+        "en": "Navarra Chartered Community"
+      },
+      "days": {
+        "03-19": {
+          "id": "saint-joseph",
+          "name": {
+            "en": "Saint Joseph",
+            "de-at": "Josefitag",
+            "de": "Josefstag",
+            "es": "San José",
+            "it": "San Giuseppe",
+            "mt": "San Ġużepp",
+            "nl": "Hoogfeest van de Heilige Jozef",
+            "vi": "Kính Thánh Giuse"
+          }
+        },
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "substitutes 11-01 if sunday then next monday": {
+          "id": "all-saints-day",
+          "name": {
+            "en": "All Saints’ Day",
+            "bs": "Dita e të gjithë Shenjtorëve",
+            "de": "Allerheiligen",
+            "es": "Todos los Santos",
+            "fi": "pyhäinpäivä",
+            "fil": "Undás; Todos los Santos; Araw ng mga Santo",
+            "fr": "Toussaint",
+            "hr": "Svi sveti",
+            "hu": "mindenszentek",
+            "it": "Ognissanti",
+            "lb": "Allerhellegen",
+            "lt": "Visų šventųjų diena",
+            "mg": "Fetin'ny olo-masina",
+            "mk": "Празникот на сите светци",
+            "nl": "Allerheiligen",
+            "pl": "Wszystkich Świętych",
+            "pt": "Todos os santos",
+            "sk": "Sviatok všetkých svätých",
+            "sq": "Të gjitha Saints",
+            "sr": "Сви Свети",
+            "sv": "alla helgons dag",
+            "vi": "Lễ Các Thánh"
+          },
+          "substitute": true
+        },
+        "substitutes 12-06 if sunday then next monday": false
+      }
+    },
+    "PV": {
+      "names": {
+        "es": "País Vasco",
+        "en": "Basque Country"
+      },
+      "days": {
+        "03-19": {
+          "id": "saint-joseph",
+          "name": {
+            "en": "Saint Joseph",
+            "de-at": "Josefitag",
+            "de": "Josefstag",
+            "es": "San José",
+            "it": "San Giuseppe",
+            "mt": "San Ġużepp",
+            "nl": "Hoogfeest van de Heilige Jozef",
+            "vi": "Kính Thánh Giuse"
+          }
+        },
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "07-25": {
+          "id": "santiago-apostol",
+          "name": {
+            "es": "Santiago Apóstol"
+          }
+        },
+        "2022-09-06": {
+          "id": "v-centenario-vuelta-al-mundo",
+          "name": {
+            "es": "V Centenario Vuelta al Mundo"
+          }
+        }
+      }
+    },
+    "RI": {
+      "names": {
+        "es": "La Rioja"
+      },
+      "days": {
+        "easter -3": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        },
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "06-09": {
+          "id": "dia-de-la-rioja",
+          "name": {
+            "es": "Día de La Rioja"
+          }
+        },
+        "substitutes 12-06 if sunday then next monday": {
+          "id": "dia-de-la-constitucion-espanola",
+          "name": {
+            "es": "Día de la Constitución Española"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "VC": {
+      "names": {
+        "es": "Comunitat Valenciana",
+        "en": "Valencian Community"
+      },
+      "days": {
+        "03-19": {
+          "id": "saint-joseph",
+          "name": {
+            "en": "Saint Joseph",
+            "de-at": "Josefitag",
+            "de": "Josefstag",
+            "es": "San José",
+            "it": "San Giuseppe",
+            "mt": "San Ġużepp",
+            "nl": "Hoogfeest van de Heilige Jozef",
+            "vi": "Kính Thánh Giuse"
+          }
+        },
+        "easter 1": {
+          "id": "easter-monday",
+          "name": {
+            "en": "Easter Monday",
+            "bg": "Велики понеделник",
+            "bs": "Uskrsni ponedjeljak",
+            "cz": "Velikonoční pondělí",
+            "da": "Anden påskedag",
+            "de": "Ostermontag",
+            "el": "Δευτέρα του Πάσχα",
+            "es": "Lunes de Pascua",
+            "fi": "toinen pääsiäispäivä",
+            "fo": "Annar páskadagur",
+            "fr": "Lundi de Pâques",
+            "ge": "აღდგომის ორშაბათი",
+            "hr": "Uskršnji ponedjeljak",
+            "hu": "húsvéthétfő",
+            "it": "Lunedì dell’Angelo",
+            "is": "Annar í páskum",
+            "kl": "poorskip-aappaa",
+            "lb": "Ouschterméindeg",
+            "lt": "Velykų pirmadienis",
+            "lv": "Otrās Lieldienas",
+            "mg": "Alatsinain'ny Paska",
+            "mk": "вториот ден на Велигден",
+            "nl": "Tweede paasdag",
+            "no": "Andre påskedag",
+            "pap": "Di dos Dia Pasco di Resureccion",
+            "pl": "drugi dzień Wielkiej Nocy",
+            "ro": "A doua zi de Paști",
+            "sk": "Veľkonočný pondelok",
+            "sl": "velikonočni ponedeljek",
+            "sr": "Католички Васкрсни понедељак",
+            "sv": "annandag påsk",
+            "sw": "Jumatatu ya Pasaka",
+            "vi": "Thứ hai phục sinh",
+            "zh": "復活節星期一"
+          }
+        },
+        "06-24": {
+          "id": "san-juan",
+          "name": {
+            "es": "San Juan",
+            "ca": "Sant Joan"
+          },
+          "disable": [
+            "2027-06-24"
+          ]
+        },
+        "10-09": {
+          "id": "dia-de-la-comunitat-valenciana",
+          "name": {
+            "es": "Día de la Comunitat Valenciana",
+            "ca": "Dia de la Comunitat Valenciana"
+          }
+        },
+        "substitutes 12-25 if sunday then next monday": {
+          "id": "christmas-day",
+          "name": {
+            "en": "Christmas Day",
+            "am": "ልደተ-ለእግዚእነ/ ገና",
+            "ar": "عيد الميلاد المجيد",
+            "bg": "Коледа",
+            "bn": "বড়দিন",
+            "bs": "Božić",
+            "de-at": "Christtag",
+            "ca": "Nadal",
+            "cz": "1. svátek vánoční",
+            "da": "Juledag",
+            "de": "Weihnachten",
+            "de-ch": "Weihnachtstag",
+            "el": "Χριστούγεννα",
+            "es": "Navidad",
+            "et": "esimene jõulupüha",
+            "fi": "joulupäivä",
+            "fil": "Araw ng Pasko",
+            "fo": "Fyrsti jóladagur",
+            "fr": "Noël",
+            "hr": "Božić",
+            "hu": "karácsony",
+            "hy": "Սուրբ Ծնունդ",
+            "id": "Hari Raya Natal",
+            "it": "Natale di Gesù",
+            "is": "Jóladagur",
+            "jp": "クリスマス",
+            "kl": "juullerujussuaq",
+            "ko": "기독탄신일",
+            "lb": "Chrëschtdag",
+            "lt": "Šv. Kalėdos",
+            "lv": "Ziemassvētki",
+            "mg": "Krismasy",
+            "mk": "Католички Божиќ",
+            "ms": "Hari Krismas",
+            "mt": "Il-Milied",
+            "nl": "Kerstmis",
+            "no": "Første juledag",
+            "pap": "Dia Pasco di Nascimento",
+            "pl": "pierwszy dzień Bożego Narodzenia",
+            "pt": "Natal",
+            "ro": "Crăciunul",
+            "ru": "Рождество Христово",
+            "sk": "Prvý sviatok vianočný",
+            "sl": "božič",
+            "sq": "Krishtlindja",
+            "sr": "Католички Божић",
+            "sv": "juldagen",
+            "sw": "Krismasi",
+            "ti": "ልደት",
+            "uk": "Різдво Христове",
+            "vi": "Lễ Giáng Sinh",
+            "zh": "聖誕節"
+          },
+          "substitute": true,
+          "disable": [
+            "2022-12-26"
+          ]
+        },
+        "2022-04-14": {
+          "id": "maundy-thursday",
+          "name": {
+            "en": "Maundy Thursday",
+            "cz": "Zelený čtvrtek",
+            "da": "Skærtorsdag",
+            "de": "Gründonnerstag",
+            "es": "Jueves Santo",
+            "fil": "Huwebes Santo",
+            "fo": "Skírhósdagur",
+            "fr": "Jeudi saint",
+            "is": "Skírdagur",
+            "it": "Giovedì santo",
+            "kl": "sisamanngortoq illernartoq",
+            "lb": "Gréngen Donneschdeg",
+            "nl": "Witte Donderdag",
+            "no": "Skjærtorsdag",
+            "pl": "Wielki Czwartek",
+            "sv": "skärtorsdagen",
+            "vi": "Thứ năm Tuần Thánh"
+          }
+        }
+      }
+    }
+  }
+}

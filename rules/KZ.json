@@ -1,0 +1,316 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "KZ",
+  "names": {
+    "kk": "Қазақстан",
+    "ru": "Казахстан",
+    "en": "Kazakhstan"
+  },
+  "langs": [
+    "kk",
+    "ru"
+  ],
+  "zones": [
+    "Asia/Almaty",
+    "Asia/Qyzylorda",
+    "Asia/Aqtobe",
+    "Asia/Aqtau",
+    "Asia/Atyrau",
+    "Asia/Oral"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01 and if saturday then next monday if sunday then next tuesday": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      },
+      "substitute": true
+    },
+    "01-02 and if saturday then next monday if sunday then next tuesday": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      },
+      "substitute": true
+    },
+    "01-07": {
+      "id": "orthodox-christmas",
+      "name": {
+        "kk": "Рождество Христово",
+        "ru": "Рождество Христово",
+        "en": "Orthodox Christmas"
+      }
+    },
+    "03-08 and if saturday,sunday then next monday": {
+      "id": "international-women-s-day",
+      "name": {
+        "en": "International Women’s Day",
+        "az": "Qadınlar günü",
+        "be": "Міжнародны жаночы дзень",
+        "bg": "Ден на жената",
+        "de": "Internationaler Frauentag",
+        "fr": "Journée internationale des femmes",
+        "ge": "ქალთა საერთაშორისო დღე",
+        "hu": "nemzetközi nőnap",
+        "hy": "Կանանց տոն",
+        "kk": "Халықаралық әйелдер күні",
+        "lb": "Internationale Fraendag",
+        "nl": "Internationale Vrouwendag",
+        "no": "Kvinnedagen",
+        "pl": "Dzień Kobiet",
+        "pt": "Dia Internacional da Mulher",
+        "ro": "Ziua Internationala a Femeii",
+        "ru": "Международный женский день",
+        "sl": "Mednarodni dan žena",
+        "uk": "Міжнародний жіночий день",
+        "vi": "Quốc tế Phụ nữ",
+        "zh": "国际妇女节",
+        "ti": "መዓልቲ ኣነስቲ",
+        "es": "Día de la Mujer"
+      },
+      "substitute": true
+    },
+    "03-15 and if saturday,sunday then next monday since 2026": {
+      "id": "constitution-day",
+      "name": {
+        "kk": "Конституция күні",
+        "ru": "День Конституции",
+        "en": "Constitution Day"
+      },
+      "substitute": true
+    },
+    "03-21 and if saturday then next monday if sunday then next tuesday": {
+      "id": "nauryz",
+      "name": {
+        "kk": "Наурыз мейрамы",
+        "ru": "Наурыз мейрамы",
+        "en": "Nauryz"
+      },
+      "substitute": true
+    },
+    "03-22 and if saturday then next monday if sunday then next tuesday": {
+      "id": "nauryz",
+      "name": {
+        "kk": "Наурыз мейрамы",
+        "ru": "Наурыз мейрамы",
+        "en": "Nauryz"
+      },
+      "substitute": true
+    },
+    "03-23 and if saturday then next monday if sunday then next tuesday": {
+      "id": "nauryz",
+      "name": {
+        "kk": "Наурыз мейрамы",
+        "ru": "Наурыз мейрамы",
+        "en": "Nauryz"
+      },
+      "substitute": true
+    },
+    "05-01 and if saturday,sunday then next monday": {
+      "id": "people-s-unity-day",
+      "name": {
+        "kk": "Қазақстан халқының бірлігі күні",
+        "ru": "День единства народа Казахстана",
+        "en": "People’s Unity Day"
+      },
+      "substitute": true
+    },
+    "05-07 and if saturday,sunday then next monday since 2013": {
+      "id": "defender-of-the-fatherland-day",
+      "name": {
+        "kk": "Отан Қорғаушы күні",
+        "ru": "День Защитника Отечества",
+        "en": "Defender of the Fatherland Day"
+      },
+      "substitute": true
+    },
+    "05-09 and if saturday,sunday then next monday": {
+      "id": "victory-day",
+      "name": {
+        "kk": "Жеңіс күні",
+        "ru": "День Победы",
+        "en": "Victory Day"
+      },
+      "substitute": true
+    },
+    "07-06 and if saturday,sunday then next monday": {
+      "id": "capital-city-day",
+      "name": {
+        "kk": "Астана күні",
+        "ru": "День столицы",
+        "en": "Capital City Day"
+      },
+      "substitute": true
+    },
+    "08-30 and if saturday,sunday then next monday prior to 2026": {
+      "id": "constitution-day",
+      "name": {
+        "kk": "Конституция күні",
+        "ru": "День Конституции",
+        "en": "Constitution Day"
+      },
+      "substitute": true
+    },
+    "10-25 and if saturday,sunday then next monday": {
+      "id": "republic-day",
+      "name": {
+        "kk": "Республика күні",
+        "ru": "День Республики",
+        "en": "Republic Day"
+      },
+      "substitute": true,
+      "active": [
+        {
+          "from": "1995-01-01",
+          "to": "2009-12-31"
+        },
+        {
+          "from": "2022-01-01"
+        }
+      ]
+    },
+    "12-01 and if saturday,sunday then next monday since 2012 and prior to 2022": {
+      "id": "first-president-s-day",
+      "name": {
+        "kk": "Тұңғыш Президент күні",
+        "ru": "День Первого Президента",
+        "en": "First President’s Day"
+      },
+      "substitute": true
+    },
+    "12-16 and if saturday then next monday if sunday then next tuesday": {
+      "id": "independence-day",
+      "name": {
+        "kk": "Тәуелсіздік күні",
+        "ru": "День независимости",
+        "en": "Independence Day"
+      },
+      "substitute": true
+    },
+    "12-17 and if saturday then next monday if sunday then next tuesday prior to 2022": {
+      "id": "independence-day",
+      "name": {
+        "kk": "Тәуелсіздік күні",
+        "ru": "День независимости",
+        "en": "Independence Day"
+      },
+      "substitute": true
+    },
+    "10 Dhu al-Hijjah": {
+      "id": "eid-al-adha",
+      "name": {
+        "kk": "Құрбан айт",
+        "ru": "Курбан-айт",
+        "en": "Eid al-Adha"
+      }
+    }
+  }
+}

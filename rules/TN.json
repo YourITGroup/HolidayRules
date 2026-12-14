@@ -1,0 +1,249 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "TN",
+  "names": {
+    "ar": "الجمهورية التونسية",
+    "fr": "République tunisienne",
+    "en": "Tunisia"
+  },
+  "langs": [
+    "ar",
+    "fr"
+  ],
+  "zones": [
+    "Africa/Tunis"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "01-14": {
+      "id": "fete-de-la-revolution-et-de-la-jeunesse",
+      "name": {
+        "fr": "Fête de la Révolution et de la Jeunesse",
+        "ar": "عيد الثورة و الشباب"
+      }
+    },
+    "03-20": {
+      "id": "fete-de-l-independance",
+      "name": {
+        "fr": "Fête de l'indépendance",
+        "ar": "عيد الإستقلال"
+      }
+    },
+    "04-09": {
+      "id": "journee-des-martyrs",
+      "name": {
+        "fr": "Journée des Martyrs",
+        "ar": "عيد الشهداء"
+      }
+    },
+    "12 Rabi al-awwal": {
+      "id": "birthday-of-muhammad-mawlid",
+      "name": {
+        "en": "Birthday of Muhammad (Mawlid)",
+        "am": "መውሊድ",
+        "ar": "المولد النبويّ",
+        "bn": "ঈদে মিলাদুন্নবী",
+        "bs": "Mevlud",
+        "fr": "Mawlid",
+        "id": "Maulid Nabi Muhammad",
+        "ms": "Hari Keputeraan Nabi Muhammad S.A.W.",
+        "nl": "Geboortedag Mohammed (Mawlid an-Nabi)",
+        "sq": "Mevludi"
+      }
+    },
+    "1 Muharram": {
+      "id": "islamic-new-year",
+      "name": {
+        "en": "Islamic New Year",
+        "ar": "رأس السنة الهجرية",
+        "bs": "Nova hidžretska godina",
+        "fil": "Unang Araw ng Muharram",
+        "fr": "Nouvel an islamique",
+        "hr": "Nova hidžretska godina",
+        "id": "Tahun Baru Islam",
+        "ms": "Awal Muharram",
+        "nl": "Islamitisch Nieuwjaar",
+        "sq": "Viti i Ri hixhri"
+      }
+    },
+    "1 Shawwal": {
+      "id": "end-of-ramadan-eid-al-fitr",
+      "name": {
+        "en": "End of Ramadan (Eid al-Fitr)",
+        "am": "ዒድ አል ፈጥር",
+        "ar": "عيد الفطر",
+        "az": "Ramazan Bayramı",
+        "bn": "ঈদুল ফিতর",
+        "bs": "Ramazanski bajram",
+        "de": "Zuckerfest",
+        "es": "Fiesta del Eid Fitr",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ",
+        "fil": "Pagwawakas ng Ramadan",
+        "fr": "Fête de fin du Ramadan",
+        "hr": "Ramazanski bajram",
+        "id": "Hari Raya Idul Fitri",
+        "nl": "Suikerfeest (Eid al-Fitr)",
+        "mk": "Рамазан Бајрам",
+        "ms": "Hari Raya Aidil Fitri",
+        "sq": "Fitër Bajrami",
+        "tr": "Ramazan Bayramı",
+        "sr": "Рамазански Бајрам",
+        "sw": "Idd-ul-Fitr"
+      }
+    },
+    "10 Dhu al-Hijjah": {
+      "id": "feast-of-the-sacrifice-eid-al-adha",
+      "name": {
+        "en": "Feast of the Sacrifice (Eid al-Adha)",
+        "am": "ዒድ አል አድሐ",
+        "ar": "عيد الأضحى",
+        "az": "Qurban Bayramı",
+        "bn": "ঈদুল আযহা",
+        "bs": "Kurbanski bajram",
+        "de": "Opferfest",
+        "es": "Fiesta del Sacrificio-Aid Al Adha",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+        "fil": "Eidul Adha",
+        "fr": "Fête du mouton",
+        "hr": "Kurban-bajram",
+        "id": "Hari Raya Idul Adha",
+        "nl": "Offerfeest (Eid Al-Adha)",
+        "mk": "Курбан Бајрам",
+        "ms": "Hari Raya Haji",
+        "sq": "Kurban Bajrami",
+        "tr": "Kurban Bayramı",
+        "sr": "Курбански Бајрам",
+        "sw": "Idd-ul-Azha"
+      }
+    },
+    "05-01": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "07-25": {
+      "id": "fete-de-la-republique",
+      "name": {
+        "fr": "Fête de la République",
+        "ar": "عيد الجمهورية"
+      }
+    },
+    "08-13": {
+      "id": "fete-de-la-femme-et-de-la-famille",
+      "name": {
+        "fr": "Fête de la Femme et de la Famille",
+        "ar": "عيد المرأة"
+      }
+    },
+    "10-15": {
+      "id": "fete-de-l-evacuation",
+      "name": {
+        "fr": "Fête de l'Évacuation",
+        "ar": "عيد الجلاء"
+      }
+    }
+  }
+}

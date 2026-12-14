@@ -1,0 +1,2195 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "MY",
+  "names": {
+    "en": "Malaysia"
+  },
+  "langs": [
+    "ms"
+  ],
+  "zones": [
+    "Asia/Kuala_Lumpur",
+    "Asia/Kuching"
+  ],
+  "dayoff": "Saturday",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "substitutes 01-01 if Sunday then next Monday": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      },
+      "substitute": true
+    },
+    "chinese 01-0-01": {
+      "id": "chinese-new-year",
+      "name": {
+        "en": "Chinese New Year",
+        "ms": "Tahun Baru Cina"
+      }
+    },
+    "chinese 01-0-02": {
+      "id": "chinese-new-year",
+      "name": {
+        "en": "Chinese New Year",
+        "ms": "Tahun Baru Cina"
+      }
+    },
+    "substitutes chinese 01-0-01 if Sunday then next Monday": {
+      "id": "chinese-new-year",
+      "name": {
+        "en": "Chinese New Year",
+        "ms": "Tahun Baru Cina"
+      },
+      "substitute": true
+    },
+    "substitutes chinese 01-0-02 if Sunday then next Monday": {
+      "id": "chinese-new-year",
+      "name": {
+        "en": "Chinese New Year",
+        "ms": "Tahun Baru Cina"
+      },
+      "substitute": true
+    },
+    "05-01": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "substitutes 05-01 if Sunday then next Monday": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      },
+      "substitute": true
+    },
+    "1st Monday in June": {
+      "id": "yang-di-pertuan-agong-s-birthday",
+      "name": {
+        "en": "Yang di-Pertuan Agong’s Birthday",
+        "ms": "Hari Keputeraan Yang di-Pertuan Agong"
+      }
+    },
+    "08-31": {
+      "id": "independence-day",
+      "name": {
+        "en": "Independence Day",
+        "ar": "عيد الاستقلال",
+        "be": "Дзень Незалежнасці",
+        "bg": "Ден на независимостта",
+        "bs": "Dan nezavisnosti",
+        "de": "Unabhängigkeitstag",
+        "es": "Día de la Independencia",
+        "et": "iseseisvuspäev",
+        "fi": "itsenäisyyspäivä",
+        "fil": "Araw ng Kalayaan",
+        "fr": "Jour de l’Indépendance",
+        "hr": "Dan neovisnosti",
+        "hy": "Անկախության օր",
+        "id": "Hari Ulang Tahun Kemerdekaan Republik Indonesia",
+        "mk": "Ден на независноста",
+        "ms": "Hari Kebangsaan",
+        "mt": "Jum l-Indipendenza",
+        "nl": "Onafhankelijkheidsdag",
+        "pl": "Narodowe Święto Niepodległości",
+        "pt": "Dia da Independência",
+        "ro": "Ziua Independentei",
+        "sq": "Dita e Pavarësisë",
+        "sr": "Дан независности",
+        "sv": "självständighetsdagen",
+        "sw": "Siku ya uhuru",
+        "ti": "መዓልቲ ናጽነት",
+        "uk": "День Незалежності",
+        "vi": "Ngày Độc lập"
+      }
+    },
+    "substitutes 08-31 if Sunday then next Monday": {
+      "id": "independence-day",
+      "name": {
+        "en": "Independence Day",
+        "ar": "عيد الاستقلال",
+        "be": "Дзень Незалежнасці",
+        "bg": "Ден на независимостта",
+        "bs": "Dan nezavisnosti",
+        "de": "Unabhängigkeitstag",
+        "es": "Día de la Independencia",
+        "et": "iseseisvuspäev",
+        "fi": "itsenäisyyspäivä",
+        "fil": "Araw ng Kalayaan",
+        "fr": "Jour de l’Indépendance",
+        "hr": "Dan neovisnosti",
+        "hy": "Անկախության օր",
+        "id": "Hari Ulang Tahun Kemerdekaan Republik Indonesia",
+        "mk": "Ден на независноста",
+        "ms": "Hari Kebangsaan",
+        "mt": "Jum l-Indipendenza",
+        "nl": "Onafhankelijkheidsdag",
+        "pl": "Narodowe Święto Niepodległości",
+        "pt": "Dia da Independência",
+        "ro": "Ziua Independentei",
+        "sq": "Dita e Pavarësisë",
+        "sr": "Дан независности",
+        "sv": "självständighetsdagen",
+        "sw": "Siku ya uhuru",
+        "ti": "መዓልቲ ናጽነት",
+        "uk": "День Незалежності",
+        "vi": "Ngày Độc lập"
+      },
+      "substitute": true
+    },
+    "09-16": {
+      "id": "malaysia-day",
+      "name": {
+        "en": "Malaysia Day",
+        "ms": "Hari Malaysia"
+      }
+    },
+    "substitutes 09-16 if Sunday then next Monday": {
+      "id": "malaysia-day",
+      "name": {
+        "en": "Malaysia Day",
+        "ms": "Hari Malaysia"
+      },
+      "substitute": true
+    },
+    "12-25": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    },
+    "substitutes 12-25 if Sunday then next Monday": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      },
+      "substitute": true
+    },
+    "17 Ramadan": {
+      "id": "day-of-nuzul-al-quran",
+      "name": {
+        "en": "Day of Nuzul Al-Quran",
+        "ms": "Hari Nuzul Al-Quran"
+      },
+      "disable": [
+        "2022-04-18",
+        "2026-03-06"
+      ],
+      "enable": [
+        "2022-04-19",
+        "2026-03-07"
+      ]
+    },
+    "1 Shawwal": {
+      "id": "end-of-ramadan-eid-al-fitr",
+      "name": {
+        "en": "End of Ramadan (Eid al-Fitr)",
+        "am": "ዒድ አል ፈጥር",
+        "ar": "عيد الفطر",
+        "az": "Ramazan Bayramı",
+        "bn": "ঈদুল ফিতর",
+        "bs": "Ramazanski bajram",
+        "de": "Zuckerfest",
+        "es": "Fiesta del Eid Fitr",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ",
+        "fil": "Pagwawakas ng Ramadan",
+        "fr": "Fête de fin du Ramadan",
+        "hr": "Ramazanski bajram",
+        "id": "Hari Raya Idul Fitri",
+        "nl": "Suikerfeest (Eid al-Fitr)",
+        "mk": "Рамазан Бајрам",
+        "ms": "Hari Raya Aidil Fitri",
+        "sq": "Fitër Bajrami",
+        "tr": "Ramazan Bayramı",
+        "sr": "Рамазански Бајрам",
+        "sw": "Idd-ul-Fitr"
+      },
+      "disable": [
+        "2022-05-02",
+        "2026-03-20"
+      ],
+      "enable": [
+        "2022-05-03",
+        "2026-03-21"
+      ]
+    },
+    "2 Shawwal": {
+      "id": "end-of-ramadan-eid-al-fitr",
+      "name": {
+        "en": "End of Ramadan (Eid al-Fitr)",
+        "am": "ዒድ አል ፈጥር",
+        "ar": "عيد الفطر",
+        "az": "Ramazan Bayramı",
+        "bn": "ঈদুল ফিতর",
+        "bs": "Ramazanski bajram",
+        "de": "Zuckerfest",
+        "es": "Fiesta del Eid Fitr",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ",
+        "fil": "Pagwawakas ng Ramadan",
+        "fr": "Fête de fin du Ramadan",
+        "hr": "Ramazanski bajram",
+        "id": "Hari Raya Idul Fitri",
+        "nl": "Suikerfeest (Eid al-Fitr)",
+        "mk": "Рамазан Бајрам",
+        "ms": "Hari Raya Aidil Fitri",
+        "sq": "Fitër Bajrami",
+        "tr": "Ramazan Bayramı",
+        "sr": "Рамазански Бајрам",
+        "sw": "Idd-ul-Fitr"
+      },
+      "disable": [
+        "2022-05-03",
+        "2026-03-21"
+      ],
+      "enable": [
+        "2022-05-04",
+        "2026-03-22"
+      ]
+    },
+    "10 Dhu al-Hijjah": {
+      "id": "feast-of-the-sacrifice-eid-al-adha",
+      "name": {
+        "en": "Feast of the Sacrifice (Eid al-Adha)",
+        "am": "ዒድ አል አድሐ",
+        "ar": "عيد الأضحى",
+        "az": "Qurban Bayramı",
+        "bn": "ঈদুল আযহা",
+        "bs": "Kurbanski bajram",
+        "de": "Opferfest",
+        "es": "Fiesta del Sacrificio-Aid Al Adha",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+        "fil": "Eidul Adha",
+        "fr": "Fête du mouton",
+        "hr": "Kurban-bajram",
+        "id": "Hari Raya Idul Adha",
+        "nl": "Offerfeest (Eid Al-Adha)",
+        "mk": "Курбан Бајрам",
+        "ms": "Hari Raya Haji",
+        "sq": "Kurban Bajrami",
+        "tr": "Kurban Bayramı",
+        "sr": "Курбански Бајрам",
+        "sw": "Idd-ul-Azha"
+      },
+      "disable": [
+        "2022-07-09"
+      ],
+      "enable": [
+        "2022-07-10"
+      ]
+    },
+    "1 Muharram": {
+      "id": "islamic-new-year",
+      "name": {
+        "en": "Islamic New Year",
+        "ar": "رأس السنة الهجرية",
+        "bs": "Nova hidžretska godina",
+        "fil": "Unang Araw ng Muharram",
+        "fr": "Nouvel an islamique",
+        "hr": "Nova hidžretska godina",
+        "id": "Tahun Baru Islam",
+        "ms": "Awal Muharram",
+        "nl": "Islamitisch Nieuwjaar",
+        "sq": "Viti i Ri hixhri"
+      },
+      "disable": [
+        "2026-06-16"
+      ],
+      "enable": [
+        "2026-06-17"
+      ]
+    },
+    "12 Rabi al-awwal": {
+      "id": "birthday-of-muhammad-mawlid",
+      "name": {
+        "en": "Birthday of Muhammad (Mawlid)",
+        "am": "መውሊድ",
+        "ar": "المولد النبويّ",
+        "bn": "ঈদে মিলাদুন্নবী",
+        "bs": "Mevlud",
+        "fr": "Mawlid",
+        "id": "Maulid Nabi Muhammad",
+        "ms": "Hari Keputeraan Nabi Muhammad S.A.W.",
+        "nl": "Geboortedag Mohammed (Mawlid an-Nabi)",
+        "sq": "Mevludi"
+      },
+      "disable": [
+        "2022-10-08"
+      ],
+      "enable": [
+        "2022-10-09"
+      ]
+    },
+    "2010-05-28": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2011-05-17": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2012-05-06": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2013-05-25": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2014-05-15": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2015-06-02": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2016-05-22": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2017-05-10": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2018-05-29": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2019-05-19": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2020-05-07": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2021-05-26": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2022-05-15": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2022-05-16": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      },
+      "substitute": true
+    },
+    "2023-05-04": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2024-05-22": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2025-05-12": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2026-05-31": {
+      "id": "vesak-day",
+      "name": {
+        "en": "Vesak Day",
+        "id": "Hari Raya Waisak",
+        "nl": "Vesakha Puja",
+        "th": "วันวิสาขบูชา"
+      }
+    },
+    "2016-10-29": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2017-10-18": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2018-11-06": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2019-10-27": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2019-10-28": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      },
+      "substitute": true
+    },
+    "2020-11-14": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2021-11-04": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2022-10-24": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2023-11-12": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2023-11-13": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      },
+      "substitute": true
+    },
+    "2024-10-31": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2025-10-20": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2026-11-08": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2026-11-09": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      },
+      "substitute": true
+    },
+    "2027-10-28": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2028-11-15": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2029-11-05": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    },
+    "2030-10-25": {
+      "id": "deepavali",
+      "name": {
+        "en": "Deepavali",
+        "nl": "Divali"
+      }
+    }
+  },
+  "states": {
+    "10": {
+      "names": {
+        "ms": "Selangor"
+      },
+      "days": {
+        "12-11": {
+          "id": "sultan-of-selangor-s-birthday",
+          "name": {
+            "en": "Sultan of Selangor’s Birthday",
+            "id": "Hari Keputeraan Sultan Selangor"
+          }
+        },
+        "2016-01-24": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2017-02-10": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2018-01-31": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2019-01-21": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2020-02-08": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2021-01-28": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2022-01-18": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2023-02-05": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2024-01-25": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2025-02-11": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2026-02-01": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        }
+      }
+    },
+    "11": {
+      "names": {
+        "ms": "Terengganu"
+      },
+      "days": {
+        "01-01": false,
+        "03-04": {
+          "id": "anniversary-of-installation-of-the-sultan-of-terengganu",
+          "name": {
+            "en": "Anniversary of Installation of the Sultan of Terengganu",
+            "ms": "Hari Ulang Tahun Pertabalan Sultan Terengganu"
+          }
+        },
+        "04-26": {
+          "id": "sultan-of-terengganu-s-birthday",
+          "name": {
+            "en": "Sultan of Terengganu’s Birthday",
+            "ms": "Hari Keputeraan Sultan Terengganu"
+          }
+        },
+        "27 Rajab": {
+          "id": "laylat-al-mi-raj",
+          "name": {
+            "en": "Laylat al-Miʿraj",
+            "ar": "الإسراء والمعراج",
+            "bs": "Lejletul Mi'radž",
+            "id": "Isra Mikraj Nabi Muhammad",
+            "ms": "Israk dan Mikraj",
+            "nl": "Hemelvaart Mohammed (Lailat-ul-Meraj)",
+            "sq": "Nata e Miraxhit",
+            "tr": "Miraç Gecesi"
+          }
+        },
+        "9 Dhu al-Hijjah": {
+          "id": "arafat-day",
+          "name": {
+            "en": "Arafat Day",
+            "ar": "يوم عرفة",
+            "es": "Fiesta del Sacrificio-Eidul Adha",
+            "ms": "Hari Arafah",
+            "nl": "Dag van Arafat"
+          }
+        },
+        "11 Dhu al-Hijjah": {
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "name": {
+            "en": "Feast of the Sacrifice (Eid al-Adha)",
+            "am": "ዒድ አል አድሐ",
+            "ar": "عيد الأضحى",
+            "az": "Qurban Bayramı",
+            "bn": "ঈদুল আযহা",
+            "bs": "Kurbanski bajram",
+            "de": "Opferfest",
+            "es": "Fiesta del Sacrificio-Aid Al Adha",
+            "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+            "fil": "Eidul Adha",
+            "fr": "Fête du mouton",
+            "hr": "Kurban-bajram",
+            "id": "Hari Raya Idul Adha",
+            "nl": "Offerfeest (Eid Al-Adha)",
+            "mk": "Курбан Бајрам",
+            "ms": "Hari Raya Haji",
+            "sq": "Kurban Bajrami",
+            "tr": "Kurban Bayramı",
+            "sr": "Курбански Бајрам",
+            "sw": "Idd-ul-Azha"
+          }
+        }
+      }
+    },
+    "12": {
+      "names": {
+        "ms": "Sabah"
+      },
+      "days": {
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        },
+        "05-30": {
+          "id": "tadau-kaamatan",
+          "name": {
+            "en": "Tadau Kaamatan",
+            "ms": "Pesta Kaamatan"
+          }
+        },
+        "05-31": {
+          "id": "tadau-kaamatan",
+          "name": {
+            "en": "Tadau Kaamatan",
+            "ms": "Pesta Kaamatan"
+          }
+        },
+        "1st Saturday in October": {
+          "id": "sabah-state-governor-s-birthday",
+          "name": {
+            "en": "Sabah State Governor’s Birthday",
+            "ms": "Hari Jadi Yang di-Pertua Negeri Sabah"
+          }
+        },
+        "12-24": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        },
+        "17 Ramadan": false
+      }
+    },
+    "13": {
+      "names": {
+        "ms": "Sarawak"
+      },
+      "days": {
+        "2016-10-29": false,
+        "2017-10-18": false,
+        "2018-11-06": false,
+        "2019-10-27": false,
+        "2020-11-14": false,
+        "2021-11-04": false,
+        "2022-10-24": false,
+        "2023-11-13": false,
+        "2024-10-31": false,
+        "2025-10-20": false,
+        "2026-11-09": false,
+        "2027-10-28": false,
+        "2028-11-15": false,
+        "2029-11-05": false,
+        "2030-10-25": false,
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        },
+        "06-01": {
+          "id": "gawai-dayak",
+          "name": {
+            "en": "Gawai Dayak",
+            "ms": "Perayaan Hari Gawai Dayak"
+          }
+        },
+        "06-02": {
+          "id": "gawai-dayak",
+          "name": {
+            "en": "Gawai Dayak",
+            "ms": "Perayaan Hari Gawai Dayak"
+          }
+        },
+        "07-22": {
+          "id": "sarawak-independence-day",
+          "name": {
+            "en": "Sarawak Independence Day",
+            "ms": "Hari Kemerdekaan Sarawak"
+          }
+        },
+        "2nd Saturday in October": {
+          "id": "sarawak-state-governor-s-birthday",
+          "name": {
+            "en": "Sarawak State Governor’s Birthday",
+            "ms": "Hari Jadi Yang di-Pertua Negeri Sarawak"
+          }
+        },
+        "17 Ramadan": false
+      }
+    },
+    "14": {
+      "names": {
+        "ms": "Kuala Lumpur"
+      },
+      "days": {
+        "02-01": {
+          "id": "federal-territory-day",
+          "name": {
+            "en": "Federal Territory Day",
+            "ms": "Hari Wilayah Persekutuan"
+          }
+        },
+        "2016-01-24": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2017-02-10": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2018-01-31": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2019-01-21": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2020-02-08": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2021-01-28": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2022-01-18": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2023-02-05": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2024-01-25": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2025-02-11": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2026-02-01": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        }
+      }
+    },
+    "15": {
+      "names": {
+        "ms": "Labuan"
+      },
+      "days": {
+        "02-01": {
+          "id": "federal-territory-day",
+          "name": {
+            "en": "Federal Territory Day",
+            "ms": "Hari Wilayah Persekutuan"
+          }
+        },
+        "05-30": {
+          "id": "tadau-kaamatan",
+          "name": {
+            "en": "Tadau Kaamatan",
+            "ms": "Pesta Kaamatan"
+          }
+        },
+        "05-31": {
+          "id": "tadau-kaamatan",
+          "name": {
+            "en": "Tadau Kaamatan",
+            "ms": "Pesta Kaamatan"
+          }
+        }
+      }
+    },
+    "16": {
+      "names": {
+        "ms": "Putrajaya"
+      },
+      "days": {
+        "02-01": {
+          "id": "federal-territory-day",
+          "name": {
+            "en": "Federal Territory Day",
+            "ms": "Hari Wilayah Persekutuan"
+          }
+        },
+        "2016-01-24": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2017-02-10": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2018-01-31": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2019-01-21": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2020-02-08": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2021-01-28": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2022-01-18": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2023-02-05": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2024-01-25": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2025-02-11": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2026-02-01": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        }
+      }
+    },
+    "01": {
+      "names": {
+        "ms": "Johor"
+      },
+      "days": {
+        "01-01": false,
+        "03-23": {
+          "id": "sultan-of-johor-s-birthday",
+          "name": {
+            "en": "Sultan of Johor’s Birthday",
+            "ms": "Hari Keputeraan Sultan Johor"
+          }
+        },
+        "1 Ramadan": {
+          "id": "first-day-of-ramadan",
+          "name": {
+            "en": "First day of Ramadan",
+            "am": "ረመዳን",
+            "ar": "اليوم الأول من رمضان",
+            "bs": "Prvi dan posta",
+            "ms": "Awal Ramadan",
+            "nl": "Eerste dag van Ramadan",
+            "sq": "Dita e parë e agjërimit"
+          }
+        },
+        "17 Ramadan": false,
+        "6 Safar": {
+          "id": "hari-hol-of-sultan-iskandar-of-johor",
+          "name": {
+            "en": "Hari Hol of Sultan Iskandar of Johor",
+            "ms": "Hari Hol Almarhum Sultan Iskandar"
+          }
+        },
+        "2016-01-24": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2017-02-10": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2018-01-31": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2019-01-21": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2020-02-08": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2021-01-28": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2022-01-18": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2023-02-05": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2024-01-25": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2025-02-11": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2026-02-01": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        }
+      }
+    },
+    "02": {
+      "names": {
+        "ms": "Kedah"
+      },
+      "days": {
+        "01-01": false,
+        "3rd Sunday in June": {
+          "id": "sultan-of-kedah-s-birthday",
+          "name": {
+            "en": "Sultan of Kedah’s Birthday",
+            "ms": "Hari Keputeraan Sultan Kedah"
+          }
+        },
+        "27 Rajab": {
+          "id": "laylat-al-mi-raj",
+          "name": {
+            "en": "Laylat al-Miʿraj",
+            "ar": "الإسراء والمعراج",
+            "bs": "Lejletul Mi'radž",
+            "id": "Isra Mikraj Nabi Muhammad",
+            "ms": "Israk dan Mikraj",
+            "nl": "Hemelvaart Mohammed (Lailat-ul-Meraj)",
+            "sq": "Nata e Miraxhit",
+            "tr": "Miraç Gecesi"
+          }
+        },
+        "1 Ramadan": {
+          "id": "first-day-of-ramadan",
+          "name": {
+            "en": "First day of Ramadan",
+            "am": "ረመዳን",
+            "ar": "اليوم الأول من رمضان",
+            "bs": "Prvi dan posta",
+            "ms": "Awal Ramadan",
+            "nl": "Eerste dag van Ramadan",
+            "sq": "Dita e parë e agjërimit"
+          }
+        },
+        "17 Ramadan": false,
+        "11 Dhu al-Hijjah": {
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "name": {
+            "en": "Feast of the Sacrifice (Eid al-Adha)",
+            "am": "ዒድ አል አድሐ",
+            "ar": "عيد الأضحى",
+            "az": "Qurban Bayramı",
+            "bn": "ঈদুল আযহা",
+            "bs": "Kurbanski bajram",
+            "de": "Opferfest",
+            "es": "Fiesta del Sacrificio-Aid Al Adha",
+            "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+            "fil": "Eidul Adha",
+            "fr": "Fête du mouton",
+            "hr": "Kurban-bajram",
+            "id": "Hari Raya Idul Adha",
+            "nl": "Offerfeest (Eid Al-Adha)",
+            "mk": "Курбан Бајрам",
+            "ms": "Hari Raya Haji",
+            "sq": "Kurban Bajrami",
+            "tr": "Kurban Bayramı",
+            "sr": "Курбански Бајрам",
+            "sw": "Idd-ul-Azha"
+          }
+        },
+        "2016-01-24": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2017-02-10": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2018-01-31": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2019-01-21": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2020-02-08": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2021-01-28": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2022-01-18": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2023-02-05": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2024-01-25": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2025-02-11": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2026-02-01": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        }
+      }
+    },
+    "03": {
+      "names": {
+        "ms": "Kelantan"
+      },
+      "days": {
+        "01-01": false,
+        "11 Dhu al-Hijjah": {
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "name": {
+            "en": "Feast of the Sacrifice (Eid al-Adha)",
+            "am": "ዒድ አል አድሐ",
+            "ar": "عيد الأضحى",
+            "az": "Qurban Bayramı",
+            "bn": "ঈদুল আযহা",
+            "bs": "Kurbanski bajram",
+            "de": "Opferfest",
+            "es": "Fiesta del Sacrificio-Aid Al Adha",
+            "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+            "fil": "Eidul Adha",
+            "fr": "Fête du mouton",
+            "hr": "Kurban-bajram",
+            "id": "Hari Raya Idul Adha",
+            "nl": "Offerfeest (Eid Al-Adha)",
+            "mk": "Курбан Бајрам",
+            "ms": "Hari Raya Haji",
+            "sq": "Kurban Bajrami",
+            "tr": "Kurban Bayramı",
+            "sr": "Курбански Бајрам",
+            "sw": "Idd-ul-Azha"
+          }
+        },
+        "11-11": {
+          "id": "sultan-of-kelantan-s-birthday",
+          "name": {
+            "en": "Sultan of Kelantan’s Birthday",
+            "ms": "Hari Keputeraan Sultan Kelantan"
+          }
+        },
+        "11-12": {
+          "id": "sultan-of-kelantan-s-birthday",
+          "name": {
+            "en": "Sultan of Kelantan’s Birthday",
+            "ms": "Hari Keputeraan Sultan Kelantan"
+          }
+        }
+      }
+    },
+    "04": {
+      "names": {
+        "ms": "Malacca"
+      },
+      "days": {
+        "04-15": {
+          "id": "declaration-of-malacca-city-as-historical-city",
+          "name": {
+            "en": "Declaration of Malacca City as Historical City",
+            "ms": "Hari Perisytiharan Bandar Melaka sebagai Bandaraya Bersejarah"
+          }
+        },
+        "08-24": {
+          "id": "melaka-state-governor-s-birthday",
+          "name": {
+            "en": "Melaka State Governor’s Birthday",
+            "ms": "Hari Jadi Yang di-Pertua Negeri Melaka"
+          }
+        },
+        "1 Ramadan": {
+          "id": "first-day-of-ramadan",
+          "name": {
+            "en": "First day of Ramadan",
+            "am": "ረመዳን",
+            "ar": "اليوم الأول من رمضان",
+            "bs": "Prvi dan posta",
+            "ms": "Awal Ramadan",
+            "nl": "Eerste dag van Ramadan",
+            "sq": "Dita e parë e agjërimit"
+          }
+        },
+        "17 Ramadan": false
+      }
+    },
+    "05": {
+      "names": {
+        "ms": "Negeri Sembilan"
+      },
+      "days": {
+        "01-14": {
+          "id": "yang-di-pertuan-besar-of-negeri-sembilan-s-birthday",
+          "name": {
+            "en": "Yang di-Pertuan Besar of Negeri Sembilan’s Birthday",
+            "ms": "Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan"
+          }
+        },
+        "27 Rajab": {
+          "id": "laylat-al-mi-raj",
+          "name": {
+            "en": "Laylat al-Miʿraj",
+            "ar": "الإسراء والمعراج",
+            "bs": "Lejletul Mi'radž",
+            "id": "Isra Mikraj Nabi Muhammad",
+            "ms": "Israk dan Mikraj",
+            "nl": "Hemelvaart Mohammed (Lailat-ul-Meraj)",
+            "sq": "Nata e Miraxhit",
+            "tr": "Miraç Gecesi"
+          }
+        },
+        "17 Ramadan": false,
+        "2016-01-24": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2017-02-10": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2018-01-31": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2019-01-21": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2020-02-08": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2021-01-28": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2022-01-18": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2023-02-05": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2024-01-25": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2025-02-11": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2026-02-01": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        }
+      }
+    },
+    "06": {
+      "names": {
+        "ms": "Pahang"
+      },
+      "days": {
+        "05-22": {
+          "id": "hari-hol-of-pahang",
+          "name": {
+            "en": "Hari Hol of Pahang",
+            "ms": "Hari Hol Pahang"
+          }
+        },
+        "07-30": {
+          "id": "sultan-of-pahang-s-birthday",
+          "name": {
+            "en": "Sultan of Pahang’s Birthday",
+            "ms": "Hari Keputeraan Sultan Pahang"
+          }
+        }
+      }
+    },
+    "07": {
+      "names": {
+        "ms": "Penang"
+      },
+      "days": {
+        "07-07": {
+          "id": "declaration-of-george-town-as-world-heritage-site",
+          "name": {
+            "en": "Declaration of George Town as World Heritage Site",
+            "id": "Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia"
+          }
+        },
+        "2nd Saturday in July": {
+          "id": "penang-state-governor-s-birthday",
+          "name": {
+            "en": "Penang State Governor’s Birthday",
+            "ms": "Hari Jadi Yang di-Pertua Negeri Pulau Pinang"
+          }
+        },
+        "2016-01-24": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2017-02-10": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2018-01-31": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2019-01-21": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2020-02-08": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2021-01-28": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2022-01-18": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2023-02-05": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2024-01-25": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2025-02-11": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2026-02-01": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        }
+      }
+    },
+    "08": {
+      "names": {
+        "ms": "Perak"
+      },
+      "days": {
+        "1st Friday in November": {
+          "id": "sultan-of-perak-s-birthday",
+          "name": {
+            "en": "Sultan of Perak’s Birthday",
+            "ms": "Hari Keputeraan Sultan Perak"
+          }
+        },
+        "2016-01-24": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2017-02-10": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2018-01-31": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2019-01-21": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2020-02-08": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2021-01-28": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2022-01-18": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2023-02-05": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2024-01-25": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2025-02-11": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        },
+        "2026-02-01": {
+          "id": "thaipusam",
+          "name": {
+            "en": "Thaipusam",
+            "ms": "Hari Thaipusam"
+          }
+        }
+      }
+    },
+    "09": {
+      "names": {
+        "ms": "Perlis"
+      },
+      "days": {
+        "01-01": false,
+        "07-17": {
+          "id": "raja-of-perlis-s-birthday",
+          "name": {
+            "en": "Raja of Perlis’s Birthday",
+            "id": "Hari Keputeraan Raja Perlis"
+          }
+        },
+        "27 Rajab": {
+          "id": "laylat-al-mi-raj",
+          "name": {
+            "en": "Laylat al-Miʿraj",
+            "ar": "الإسراء والمعراج",
+            "bs": "Lejletul Mi'radž",
+            "id": "Isra Mikraj Nabi Muhammad",
+            "ms": "Israk dan Mikraj",
+            "nl": "Hemelvaart Mohammed (Lailat-ul-Meraj)",
+            "sq": "Nata e Miraxhit",
+            "tr": "Miraç Gecesi"
+          }
+        },
+        "11 Dhu al-Hijjah": {
+          "id": "feast-of-the-sacrifice-eid-al-adha",
+          "name": {
+            "en": "Feast of the Sacrifice (Eid al-Adha)",
+            "am": "ዒድ አል አድሐ",
+            "ar": "عيد الأضحى",
+            "az": "Qurban Bayramı",
+            "bn": "ঈদুল আযহা",
+            "bs": "Kurbanski bajram",
+            "de": "Opferfest",
+            "es": "Fiesta del Sacrificio-Aid Al Adha",
+            "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+            "fil": "Eidul Adha",
+            "fr": "Fête du mouton",
+            "hr": "Kurban-bajram",
+            "id": "Hari Raya Idul Adha",
+            "nl": "Offerfeest (Eid Al-Adha)",
+            "mk": "Курбан Бајрам",
+            "ms": "Hari Raya Haji",
+            "sq": "Kurban Bajrami",
+            "tr": "Kurban Bayramı",
+            "sr": "Курбански Бајрам",
+            "sw": "Idd-ul-Azha"
+          }
+        }
+      }
+    }
+  }
+}

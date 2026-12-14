@@ -1,0 +1,70 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "XA",
+  "names": { "en": "Example A", "de": "Beispiel A" },
+  "langs": ["de"],
+  "zones": ["Europe/Berlin"],
+  "dayoff": "sunday",
+  "weekend": ["saturday", "sunday"],
+  "days": {
+    "01-01": {
+      "id": "new-years-day",
+      "name": { "en": "New Year's Day", "de-ch": "Neujahrstag", "de": "Neujahr" }
+    },
+    "easter 1": { "id": "easter-monday", "name": { "en": "Easter Monday", "de": "Ostermontag" } },
+    "05-01": {
+      "id": "labour-day",
+      "name": { "en": "Labour Day", "de": "Tag der Arbeit" },
+      "type": "bank",
+      "disable": ["2027-05-01"],
+      "enable": ["2027-05-03"]
+    },
+    "06-15": {
+      "id": "flag-day",
+      "name": { "en": "Flag Day" },
+      "type": "observance",
+      "active": [{ "from": "2025-01-01", "to": "2028-01-01" }]
+    },
+    "08-01": { "id": "summer-day", "name": { "en": "Summer Day" } },
+    "3rd monday in September": { "id": "respect-day", "name": { "en": "Respect Day" } },
+    "09-22": { "id": "autumn-day", "name": { "en": "Autumn Day" } },
+    "09-21 if 09-20 and 09-22 is public holiday": { "id": "bridge-day", "name": { "en": "Bridge Day" } },
+    "12-26 and if saturday then next monday": {
+      "id": "boxing-day",
+      "name": { "en": "Boxing Day", "de": "Stephanstag" },
+      "substitute": true
+    },
+    "02-29": { "id": "leap-day", "name": { "en": "Leap Day" }, "type": "optional" },
+    "1 Shawwal": { "id": "end-of-ramadan", "name": { "en": "End of Ramadan" } },
+    "12-24 14:00": { "id": "christmas-eve", "name": { "en": "Christmas Eve" }, "type": "bank" },
+    "12-30 P4D": { "id": "year-end-break", "name": { "en": "Year-end Break" }, "type": "school" },
+    "tibetan 1-0-1": { "id": "losar", "name": { "en": "Losar" } },
+    "10-03 on sundy": { "id": "typo-day", "name": { "en": "Typo Day" } }
+  },
+  "states": {
+    "ST": {
+      "names": { "en": "State", "de": "Staat" },
+      "days": {
+        "08-01": false,
+        "09-09": { "id": "state-day", "name": { "en": "State Day" } }
+      },
+      "regions": {
+        "RG": {
+          "names": { "en": "Region" },
+          "days": {
+            "11-11": { "id": "region-day", "name": { "en": "Region Day" } },
+            "03-23 if Tuesday,Wednesday,Thursday then previous Monday if Friday,Saturday,Sunday then next Monday if is public holiday then next Monday": {
+              "id": "anniversary-day",
+              "name": { "en": "Anniversary Day" }
+            }
+          }
+        }
+      }
+    },
+    "S2": {
+      "names": { "en": "Second State" },
+      "days": {}
+    }
+  }
+}

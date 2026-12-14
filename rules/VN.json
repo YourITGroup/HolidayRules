@@ -1,0 +1,479 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "VN",
+  "names": {
+    "vi": "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+    "en": "Vietnam"
+  },
+  "langs": [
+    "vi"
+  ],
+  "zones": [
+    "Asia/Ho_Chi_Minh",
+    "Asia/Bangkok"
+  ],
+  "dayoff": "",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "vietnamese 1-0-1": {
+      "id": "vietnamese-new-year",
+      "name": {
+        "en": "Vietnamese New Year",
+        "vi": "Tết Nguyên đán"
+      }
+    },
+    "1 day before vietnamese 1-0-1 P5D": {
+      "id": "vietnamese-new-year-holidays",
+      "name": {
+        "en": "Vietnamese New Year Holidays",
+        "vi": "Kỳ nghỉ tết Nguyên đán"
+      },
+      "note": "The five-day holiday period may vary according to annual announcements and the employer's chosen schedule."
+    },
+    "1 day before vietnamese 1-0-1": {
+      "id": "vietnamese-new-year-s-eve",
+      "name": {
+        "en": "Vietnamese New Year's Eve",
+        "vi": "Giao thừa tết Nguyên đán"
+      },
+      "type": "observance"
+    },
+    "vietnamese 3-0-10": {
+      "id": "hung-kings-commemorations",
+      "name": {
+        "en": "Hung Kings Commemorations",
+        "vi": "Giỗ Tổ Hùng Vương"
+      }
+    },
+    "04-30": {
+      "id": "day-of-liberating-the-south-for-national-reunification",
+      "name": {
+        "en": "Day of liberating the South for national reunification",
+        "vi": "Ngày Giải phóng miền Nam, thống nhất đất nước"
+      }
+    },
+    "05-01": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Ngày Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "09-02": {
+      "id": "national-day",
+      "name": {
+        "en": "National Day",
+        "vi": "Ngày Quốc khánh"
+      }
+    },
+    "11-24 since 2026": {
+      "id": "vietnam-culture-day",
+      "name": {
+        "en": "Vietnam Culture Day",
+        "vi": "Ngày Văn hóa Việt Nam"
+      },
+      "type": "public"
+    },
+    "01-09": {
+      "id": "vietnamese-students-day",
+      "name": {
+        "en": "Vietnamese Students' Day",
+        "vi": "Ngày truyền thống học sinh, sinh viên Việt Nam"
+      },
+      "type": "observance"
+    },
+    "02-03": {
+      "id": "communist-party-of-viet-nam-foundation-anniversary",
+      "name": {
+        "en": "Communist Party of Viet Nam Foundation Anniversary",
+        "vi": "Ngày thành lập Đảng Cộng sản Việt Nam"
+      },
+      "type": "observance"
+    },
+    "02-27": {
+      "id": "vietnamese-doctors-day",
+      "name": {
+        "en": "Vietnamese Doctors' Day",
+        "vi": "Ngày Thầy thuốc Việt Nam"
+      },
+      "type": "observance"
+    },
+    "03-08": {
+      "id": "international-women-s-day",
+      "name": {
+        "en": "International Women’s Day",
+        "az": "Qadınlar günü",
+        "be": "Міжнародны жаночы дзень",
+        "bg": "Ден на жената",
+        "de": "Internationaler Frauentag",
+        "fr": "Journée internationale des femmes",
+        "ge": "ქალთა საერთაშორისო დღე",
+        "hu": "nemzetközi nőnap",
+        "hy": "Կանանց տոն",
+        "kk": "Халықаралық әйелдер күні",
+        "lb": "Internationale Fraendag",
+        "nl": "Internationale Vrouwendag",
+        "no": "Kvinnedagen",
+        "pl": "Dzień Kobiet",
+        "pt": "Dia Internacional da Mulher",
+        "ro": "Ziua Internationala a Femeii",
+        "ru": "Международный женский день",
+        "sl": "Mednarodni dan žena",
+        "uk": "Міжнародний жіночий день",
+        "vi": "Ngày Quốc tế Phụ nữ",
+        "zh": "国际妇女节",
+        "ti": "መዓልቲ ኣነስቲ",
+        "es": "Día de la Mujer"
+      },
+      "type": "observance"
+    },
+    "03-26": {
+      "id": "ho-chi-minh-communist-youth-union-foundation-anniversary",
+      "name": {
+        "en": "Ho Chi Minh Communist Youth Union Foundation Anniversary",
+        "vi": "Ngày thành lập Đoàn TNCS Hồ Chí Minh"
+      },
+      "type": "observance"
+    },
+    "03-27": {
+      "id": "vietnam-sports-day",
+      "name": {
+        "en": "Vietnam Sports Day",
+        "vi": "Ngày Thể thao Việt Nam"
+      },
+      "type": "observance"
+    },
+    "04-21 prior to 2022": {
+      "id": "vietnam-book-day",
+      "name": {
+        "en": "Vietnam Book Day",
+        "vi": "Ngày Sách Việt Nam"
+      },
+      "type": "observance"
+    },
+    "04-21 since 2022": {
+      "id": "vietnam-book-and-reading-culture-day",
+      "name": {
+        "en": "Vietnam Book and Reading Culture Day",
+        "vi": "Ngày Sách và Văn hóa đọc Việt Nam"
+      },
+      "type": "observance"
+    },
+    "05-07": {
+      "id": "dien-bien-phu-victory-day",
+      "name": {
+        "en": "Dien Bien Phu Victory Day",
+        "vi": "Ngày Chiến thắng Điện Biên Phủ"
+      },
+      "type": "observance"
+    },
+    "05-19": {
+      "id": "president-ho-chi-minh-s-birthday",
+      "name": {
+        "en": "President Ho Chi Minh’s Birthday",
+        "vi": "Ngày sinh Chủ tịch Hồ Chí Minh"
+      },
+      "type": "observance"
+    },
+    "06-01": {
+      "id": "international-children-s-day",
+      "name": {
+        "en": "International Children’s Day",
+        "vi": "Ngày Quốc tế Thiếu nhi"
+      },
+      "type": "observance"
+    },
+    "06-21": {
+      "id": "vietnam-revolutionary-press-day",
+      "name": {
+        "en": "Vietnam Revolutionary Press Day",
+        "vi": "Ngày Báo chí cách mạng Việt Nam"
+      },
+      "type": "observance"
+    },
+    "06-28": {
+      "id": "vietnamese-family-day",
+      "name": {
+        "en": "Vietnamese Family Day",
+        "vi": "Ngày Gia đình Việt Nam"
+      },
+      "type": "observance"
+    },
+    "07-27": {
+      "id": "remembrance-day",
+      "name": {
+        "en": "Remembrance Day",
+        "vi": "Ngày Thương binh – Liệt sĩ"
+      },
+      "type": "observance"
+    },
+    "07-28": {
+      "id": "vietnam-trade-union-foundation-anniversary",
+      "name": {
+        "en": "Vietnam Trade Union Foundation Anniversary",
+        "vi": "Ngày thành lập Công đoàn Việt Nam"
+      },
+      "type": "observance"
+    },
+    "08-19": {
+      "id": "august-revolution-commemoration-day",
+      "name": {
+        "en": "August Revolution Commemoration Day",
+        "vi": "Ngày Cách mạng tháng Tám"
+      },
+      "type": "observance"
+    },
+    "10-02": {
+      "id": "vietnam-learning-promotion-day",
+      "name": {
+        "en": "Vietnam Learning Promotion Day",
+        "vi": "Ngày Khuyến học Việt Nam"
+      },
+      "type": "observance"
+    },
+    "10-10": {
+      "id": "capital-liberation-day",
+      "name": {
+        "en": "Capital Liberation Day",
+        "vi": "Ngày Giải phóng Thủ đô"
+      },
+      "type": "observance"
+    },
+    "10-13": {
+      "id": "vietnamese-entrepreneurs-day",
+      "name": {
+        "en": "Vietnamese Entrepreneurs' Day",
+        "vi": "Ngày Doanh nhân Việt Nam"
+      },
+      "type": "observance"
+    },
+    "10-20": {
+      "id": "vietnamese-women-s-day",
+      "name": {
+        "en": "Vietnamese Women’s Day",
+        "vi": "Ngày Phụ nữ Việt Nam"
+      },
+      "type": "observance"
+    },
+    "11-09": {
+      "id": "vietnam-law-day",
+      "name": {
+        "en": "Vietnam Law Day",
+        "vi": "Ngày Pháp luật Việt Nam"
+      },
+      "type": "observance"
+    },
+    "11-18": {
+      "id": "great-national-unity-day",
+      "name": {
+        "en": "Great National Unity Day",
+        "vi": "Ngày hội Đại đoàn kết toàn dân tộc"
+      },
+      "type": "observance"
+    },
+    "11-20": {
+      "id": "vietnamese-teacher-s-day",
+      "name": {
+        "en": "Vietnamese Teacher’s Day",
+        "vi": "Ngày Nhà giáo Việt Nam"
+      },
+      "type": "observance"
+    },
+    "11-23": {
+      "id": "vietnam-cultural-heritage-day",
+      "name": {
+        "en": "Vietnam Cultural Heritage Day",
+        "vi": "Ngày Di sản văn hóa Việt Nam"
+      },
+      "type": "observance"
+    },
+    "12-22": {
+      "id": "vietnam-people-s-army-foundation-anniversary-national-defence-day",
+      "name": {
+        "en": "Vietnam People's Army Foundation Anniversary / National Defence Day",
+        "vi": "Ngày thành lập Quân đội nhân dân Việt Nam / Ngày hội Quốc phòng toàn dân"
+      },
+      "type": "observance"
+    },
+    "12-26": {
+      "id": "vietnam-population-day",
+      "name": {
+        "en": "Vietnam Population Day",
+        "vi": "Ngày Dân số Việt Nam"
+      },
+      "type": "observance"
+    },
+    "vietnamese 1-0-5": {
+      "id": "victory-of-ngoc-hoi-ong-a",
+      "name": {
+        "en": "Victory of Ngọc Hồi-Đống Đa",
+        "vi": "Chiến thắng Ngọc Hồi – Đống Đa"
+      },
+      "type": "observance"
+    },
+    "vietnamese 1-0-15": {
+      "id": "lantern-festival",
+      "name": {
+        "en": "Lantern Festival",
+        "vi": "Tết Nguyên tiêu"
+      },
+      "type": "observance"
+    },
+    "vietnamese 5-01 solarterm": {
+      "id": "start-of-thanh-minh-solar-term",
+      "name": {
+        "en": "Start of Thanh Minh Solar Term",
+        "vi": "Ngày bắt đầu tiết Thanh minh"
+      },
+      "type": "observance"
+    },
+    "vietnamese 3-0-3": {
+      "id": "cold-food-festival",
+      "name": {
+        "en": "Cold Food Festival",
+        "vi": "Tết Hàn thực"
+      },
+      "type": "observance"
+    },
+    "vietnamese 4-0-15": {
+      "id": "buddha-s-birthday",
+      "name": {
+        "en": "Buddha’s Birthday",
+        "vi": "Đại lễ Phật đản"
+      },
+      "type": "observance"
+    },
+    "vietnamese 5-0-5": {
+      "id": "mid-year-festival",
+      "name": {
+        "en": "Mid-year Festival",
+        "vi": "Tết Đoan ngọ"
+      },
+      "type": "observance"
+    },
+    "vietnamese 7-0-15": {
+      "id": "seventh-lunar-month-full-moon-vu-lan-festival",
+      "name": {
+        "en": "Seventh Lunar Month Full Moon / Vu Lan Festival",
+        "vi": "Rằm tháng Bảy – Lễ Vu lan"
+      },
+      "type": "observance"
+    },
+    "vietnamese 8-0-15": {
+      "id": "mid-autumn-festival",
+      "name": {
+        "en": "Mid-Autumn Festival",
+        "vi": "Tết Trung thu"
+      },
+      "type": "observance"
+    },
+    "vietnamese 12-0-23": {
+      "id": "kitchen-gods-day",
+      "name": {
+        "en": "Kitchen Gods' Day",
+        "vi": "Tết ông Công, ông Táo"
+      },
+      "type": "observance"
+    }
+  }
+}

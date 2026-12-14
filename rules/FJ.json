@@ -1,0 +1,470 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "FJ",
+  "names": {
+    "fj": "Matanitu Tugalala o Viti",
+    "en": "Fiji"
+  },
+  "langs": [
+    "fj",
+    "en"
+  ],
+  "zones": [
+    "Pacific/Fiji"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "easter -2": {
+      "id": "good-friday",
+      "name": {
+        "en": "Good Friday",
+        "am": "ስቅለት",
+        "bg": "Разпети петък",
+        "bs": "Dobar petak",
+        "cz": "Velký pátek",
+        "da": "Langfredag",
+        "de": "Karfreitag",
+        "es": "Viernes Santo",
+        "fi": "pitkäperjantai",
+        "fil": "Biyernes Santo",
+        "fo": "Langafríggjadagur",
+        "fr": "Vendredi saint",
+        "el": "Μεγάλη Παρασκευή",
+        "et": "suur reede",
+        "ge": "წითელი პარასკევი",
+        "hi": "गुड फ्राइडे",
+        "hr": "Veliki petak",
+        "hu": "nagypéntek",
+        "id": "Wafat Yesus Kristus",
+        "it": "Venerdì santo",
+        "is": "Föstudagurinn langi",
+        "kl": "tallimanngornersuaq",
+        "lb": "Karfreideg",
+        "lv": "Lielā Piektdiena",
+        "ms": "Jumat Agung",
+        "mt": "Il-Ġimgħa l-Kbira",
+        "nl": "Goede Vrijdag",
+        "no": "Langfredag",
+        "pap": "Diabierna Santo",
+        "pl": "Wielki Piątek",
+        "pt": "Sexta-Feira Santa",
+        "ro": "Vinerea Mare",
+        "sk": "Veľký piatok",
+        "sq": "E Premtja e Madhe",
+        "sr": "Католички Велики петак",
+        "sv": "långfredagen",
+        "sw": "Ijumaa Kuu",
+        "ta": "புனித வெள்ளி",
+        "vi": "Thứ sáu Tuần Thánh",
+        "zh": "耶穌受難節"
+      }
+    },
+    "easter -1": {
+      "id": "easter-saturday",
+      "name": {
+        "en": "Easter Saturday",
+        "cz": "Bílá sobota",
+        "de": "Karsamstag",
+        "es": "Sabado Santo",
+        "fil": "Sabado de Gloria",
+        "fr": "Samedi saint",
+        "ge": "დიდი შაბათი",
+        "hu": "nagyszombat",
+        "it": "Sabato santo",
+        "lb": "Karsamschdeg",
+        "nl": "Dag voor Pasen",
+        "no": "Påskeaften",
+        "pl": "Wielka Sobota",
+        "sv": "påskafton",
+        "vi": "Thứ bảy Tuần Thánh",
+        "zh": "耶穌受難節翌日"
+      }
+    },
+    "easter": {
+      "id": "easter-sunday",
+      "name": {
+        "en": "Easter Sunday",
+        "am": "ፋሲካ",
+        "bg": "Великден",
+        "bs": "Vaskrs",
+        "cz": "Velikonoční neděle",
+        "da": "Påskedag",
+        "de": "Ostersonntag",
+        "el": "Πάσχα",
+        "es": "Pascua",
+        "et": "lihavõtted",
+        "fi": "pääsiäispäivä",
+        "fil": "Pasko ng Pagkabuhay",
+        "fo": "Páskadagur",
+        "fr": "Pâques",
+        "ge": "აღდგომა",
+        "hr": "Uskrs",
+        "hu": "húsvétvasárnap",
+        "it": "Domenica di Pasqua",
+        "is": "Páskadagur",
+        "kl": "poorskip-ullua",
+        "lb": "Ouschtersonndeg",
+        "lt": "Velykos",
+        "lv": "Lieldienas",
+        "nl": "Pasen",
+        "no": "Første påskedag",
+        "pap": "Dia Pasco di Resureccion",
+        "pl": "pierwszy dzień Wielkiej Nocy",
+        "pt": "Páscoa",
+        "ro": "Paștele",
+        "sk": "Veľká noc",
+        "sl": "velikonočna nedelja",
+        "sq": "Pashkët Katolike",
+        "sr": "Католички Васкрс",
+        "sv": "påskdagen",
+        "sw": "Pasaka",
+        "vi": "Lễ Phục Sinh",
+        "zh": "复活节"
+      },
+      "type": "observance"
+    },
+    "easter 1": {
+      "id": "easter-monday",
+      "name": {
+        "en": "Easter Monday",
+        "bg": "Велики понеделник",
+        "bs": "Uskrsni ponedjeljak",
+        "cz": "Velikonoční pondělí",
+        "da": "Anden påskedag",
+        "de": "Ostermontag",
+        "el": "Δευτέρα του Πάσχα",
+        "es": "Lunes de Pascua",
+        "fi": "toinen pääsiäispäivä",
+        "fo": "Annar páskadagur",
+        "fr": "Lundi de Pâques",
+        "ge": "აღდგომის ორშაბათი",
+        "hr": "Uskršnji ponedjeljak",
+        "hu": "húsvéthétfő",
+        "it": "Lunedì dell’Angelo",
+        "is": "Annar í páskum",
+        "kl": "poorskip-aappaa",
+        "lb": "Ouschterméindeg",
+        "lt": "Velykų pirmadienis",
+        "lv": "Otrās Lieldienas",
+        "mg": "Alatsinain'ny Paska",
+        "mk": "вториот ден на Велигден",
+        "nl": "Tweede paasdag",
+        "no": "Andre påskedag",
+        "pap": "Di dos Dia Pasco di Resureccion",
+        "pl": "drugi dzień Wielkiej Nocy",
+        "ro": "A doua zi de Paști",
+        "sk": "Veľkonočný pondelok",
+        "sl": "velikonočni ponedeljek",
+        "sr": "Католички Васкрсни понедељак",
+        "sv": "annandag påsk",
+        "sw": "Jumatatu ya Pasaka",
+        "vi": "Thứ hai phục sinh",
+        "zh": "復活節星期一"
+      }
+    },
+    "09-07": {
+      "id": "constitution-day",
+      "name": {
+        "en": "Constitution Day",
+        "da": "Grundlovsdag",
+        "de": "Tag der Verfassung",
+        "ca": "Dia de la Constitució",
+        "es": "Día de la Constitución",
+        "fil": "Araw ng Saligang Batas",
+        "fo": "Grundlógardagur",
+        "hy": "Սահմանադրության օր",
+        "jp": "憲法記念日",
+        "ko": "제헌절",
+        "nl": "Dag van de Grondwet",
+        "no": "Grunnlovsdagen",
+        "pt": "Dia da Constituição",
+        "ro": "Ziua Constituției",
+        "sk": "Deň Ústavy",
+        "sq": "Dita e Kushtetutës",
+        "uk": "День Конституції",
+        "vi": "Ngày pháp luật"
+      }
+    },
+    "10-10 and if Sunday then next Monday": {
+      "id": "fiji-day",
+      "name": {
+        "en": "Fiji Day"
+      },
+      "substitute": true
+    },
+    "12-25 if Sunday then next Monday": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    },
+    "12-26 if Sunday then next Monday if Monday then next Tuesday": {
+      "id": "boxing-day",
+      "name": {
+        "en": "Boxing Day",
+        "bg": "2-ри ден на Коледа",
+        "cz": "2. svátek vánoční",
+        "da": "Anden Juledag",
+        "de": "2. Weihnachtstag",
+        "de-at": "Stefanitag",
+        "de-ch": "Stephanstag",
+        "el": "Δεύτερη μέρα των Χριστουγέννων",
+        "es": "San Esteban",
+        "et": "teine jõulupüha",
+        "fi": "tapaninpäivä",
+        "fo": "Fyrsti gerandisdagur eftir jóladag",
+        "fr": "Lendemain de Noël",
+        "hr": "Sveti Stjepan",
+        "hu": "karácsony másnapja",
+        "it": "Santo Stefano",
+        "is": "Annar í jólum",
+        "kl": "juullip aappaa",
+        "lb": "Stiefesdag",
+        "lt": "2. Kalėdų diena",
+        "lv": "Otrie Ziemassvētki",
+        "nl": "Tweede kerstdag",
+        "no": "Andre juledag",
+        "pap": "Di dos Dia Pasco di Nascimento",
+        "pl": "drugi dzień Bożego Narodzenia",
+        "ro": "A doua zi de Crăciun",
+        "sk": "Druhý sviatok vianočný",
+        "sv": "annandag jul",
+        "vi": "Ngày tặng quà"
+      }
+    },
+    "12 Rabi al-awwal": {
+      "id": "birthday-of-muhammad-mawlid",
+      "name": {
+        "en": "Birthday of Muhammad (Mawlid)",
+        "am": "መውሊድ",
+        "ar": "المولد النبويّ",
+        "bn": "ঈদে মিলাদুন্নবী",
+        "bs": "Mevlud",
+        "fr": "Mawlid",
+        "id": "Maulid Nabi Muhammad",
+        "ms": "Hari Keputeraan Nabi Muhammad S.A.W.",
+        "nl": "Geboortedag Mohammed (Mawlid an-Nabi)",
+        "sq": "Mevludi"
+      }
+    },
+    "2014-10-22": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2015-11-10": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2016-10-29": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2017-10-19": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2018-11-07": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2019-10-27": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2019-10-28": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      },
+      "substitute": true
+    },
+    "2020-11-14": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2020-11-16": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      },
+      "substitute": true
+    },
+    "2021-11-04": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2022-10-24": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2023-11-12": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2023-11-13": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      },
+      "substitute": true
+    },
+    "2024-11-01": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    },
+    "2025-10-21": {
+      "id": "diwali",
+      "name": {
+        "en": "Diwali",
+        "nl": "Divali"
+      }
+    }
+  }
+}

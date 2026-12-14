@@ -9,10 +9,18 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
     <PackageReference Include="xunit" Version="2.9.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+    <PackageReference Include="Xunit.SkippableFact" Version="1.5.85" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="../../src/HolidayRules/HolidayRules.csproj" />
+    <ProjectReference Include="../../src/HolidayRules.Data/HolidayRules.Data.csproj" />
+    <ProjectReference Include="../../tools/HolidayRules.Publish/HolidayRules.Publish.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Fixtures/**" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Catalog/Files/**" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>

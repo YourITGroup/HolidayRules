@@ -1,0 +1,244 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "IR",
+  "names": {
+    "fa": "جمهوری اسلامی ایران",
+    "en": "Iran"
+  },
+  "langs": [
+    "fa",
+    "en"
+  ],
+  "zones": [
+    "Asia/Tehran"
+  ],
+  "dayoff": "Friday",
+  "days": {
+    "1 Farvardin": {
+      "id": "nowruz",
+      "name": {
+        "fa": "نوروز",
+        "en": "Nowruz"
+      }
+    },
+    "2 Farvardin": {
+      "id": "nowruz",
+      "name": {
+        "fa": "نوروز",
+        "en": "Nowruz"
+      }
+    },
+    "3 Farvardin": {
+      "id": "nowruz",
+      "name": {
+        "fa": "نوروز",
+        "en": "Nowruz"
+      }
+    },
+    "4 Farvardin": {
+      "id": "nowruz",
+      "name": {
+        "fa": "نوروز",
+        "en": "Nowruz"
+      }
+    },
+    "12 Farvardin": {
+      "id": "islamic-republic-day",
+      "name": {
+        "fa": "روز جمهوری اسلامی",
+        "en": "Islamic Republic Day"
+      }
+    },
+    "13 Farvardin": {
+      "id": "sizdah-bedar",
+      "name": {
+        "fa": "سیزده بدر",
+        "en": "Sizdah Bedar"
+      }
+    },
+    "14 Khordad": {
+      "id": "imam-khomeini-s-demise",
+      "name": {
+        "fa": "رﺣﻠﺖ اﻣﺎم ﺧﻤﯿﻨﯽ",
+        "en": "Imam Khomeini’s Demise"
+      }
+    },
+    "15 Khordad": {
+      "id": "revolt-of-khordad-15",
+      "name": {
+        "fa": "قیام ۱۵ خرداد",
+        "en": "Revolt of Khordad 15"
+      }
+    },
+    "22 Bahman": {
+      "id": "anniversary-of-islamic-revolution",
+      "name": {
+        "fa": "انقلاب اسلامی پنجاه و هفت",
+        "en": "Anniversary of Islamic Revolution"
+      }
+    },
+    "29 Esfand": {
+      "id": "nationalization-of-the-iranian-oil-industry",
+      "name": {
+        "fa": "ملی شدن صنعت نفت",
+        "en": "Nationalization of the Iranian oil industry"
+      }
+    },
+    "9 Muharram": {
+      "id": "tasoua",
+      "name": {
+        "fa": "ﺗﺎﺳﻮﻋﺎی ﺣﺴﯿﻨﯽ",
+        "en": "Tasoua"
+      }
+    },
+    "10 Muharram": {
+      "id": "ashoura",
+      "name": {
+        "fa": "ﻋﺎﺷﻮرای ﺣﺴﯿﻨﯽ",
+        "en": "Ashoura"
+      }
+    },
+    "20 Safar": {
+      "id": "arbaeen-e-hosseini",
+      "name": {
+        "fa": "اربعین حسینی",
+        "en": "Arbaeen-e Hosseini"
+      }
+    },
+    "28 Safar": {
+      "id": "demise-of-prophet-muhammad-and-imam-hassan-mujtaba",
+      "name": {
+        "fa": "رﺣﻠﺖ ﺣﻀﺮت رﺳﻮل اﮐﺮم صلّی الله علیه وآله و سلّم",
+        "en": "Demise of Prophet Muhammad and Imam Hassan (Mujtaba)"
+      }
+    },
+    "30 Safar": {
+      "id": "martyrdom-of-imam-reza",
+      "name": {
+        "fa": "ﺷﻬﺎدت ﺣﻀﺮت اﻣﺎم رﺿﺎ ﻋﻠﯿﻪاﻟﺴﻼم",
+        "en": "Martyrdom of Imam Reza"
+      }
+    },
+    "8 Rabi al-awwal": {
+      "id": "martyrdom-of-imam-hassan",
+      "name": {
+        "fa": "شهادت امام حسن عسكری علیه‌السلام",
+        "en": "Martyrdom of Imam Hassan"
+      }
+    },
+    "17 Rabi al-awwal": {
+      "id": "birthday-of-muhammad-prophet",
+      "name": {
+        "fa": "ولادت حضرت رسول اکرم صلّی الله علیه وآله و سلّم",
+        "en": "Birthday of Muhammad Prophet"
+      }
+    },
+    "3 Jumada al-thani": {
+      "id": "martyrdom-of-fatima-zahara",
+      "name": {
+        "fa": "ﺷﻬﺎدت ﺣﻀﺮت ﻓﺎﻃﻤﻪ زﻫﺮا ﺳﻼم اﷲ ﻋﻠﯿﻬﺎ",
+        "en": "Martyrdom of Fatima-Zahara"
+      }
+    },
+    "13 Rajab": {
+      "id": "birthday-of-imam-ali",
+      "name": {
+        "fa": "وﻻدت ﺣﻀﺮت اﻣﺎم ﻋﻠﯽ ﻋﻠﯿﻪ اﻟﺴﻼم",
+        "en": "Birthday of Imam Ali"
+      }
+    },
+    "27 Rajab": {
+      "id": "mabaas-of-muhammad",
+      "name": {
+        "fa": "ﻣﺒﻌﺚ ﺣﻀﺮت رﺳﻮل اﮐﺮم ﺻﻠﯽ اﷲ ﻋﻠﯿﻪ و آﻟﻪ",
+        "en": "Mabaas of Muhammad"
+      }
+    },
+    "15 Shaban": {
+      "id": "birthday-of-imam-mahdi",
+      "name": {
+        "fa": "وﻻدت ﺣﻀﺮت ﻗﺎﺋﻢ ﻋﺠﻞاﷲ ﺗﻌﺎﻟﯽ ﻓﺮﺟﻪ شریف",
+        "en": "Birthday of Imam Mahdi"
+      }
+    },
+    "21 Ramadan": {
+      "id": "martyrdom-of-imam-ali",
+      "name": {
+        "fa": "ﺷﻬﺎدت ﺣﻀﺮت ﻋﻠﯽ ﻋﻠﯿﻪاﻟﺴﻼم",
+        "en": "Martyrdom of Imam Ali"
+      }
+    },
+    "1 Shawwal": {
+      "id": "end-of-ramadan-eid-al-fitr",
+      "name": {
+        "en": "End of Ramadan (Eid al-Fitr)",
+        "am": "ዒድ አል ፈጥር",
+        "ar": "عيد الفطر",
+        "az": "Ramazan Bayramı",
+        "bn": "ঈদুল ফিতর",
+        "bs": "Ramazanski bajram",
+        "de": "Zuckerfest",
+        "es": "Fiesta del Eid Fitr",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ",
+        "fil": "Pagwawakas ng Ramadan",
+        "fr": "Fête de fin du Ramadan",
+        "hr": "Ramazanski bajram",
+        "id": "Hari Raya Idul Fitri",
+        "nl": "Suikerfeest (Eid al-Fitr)",
+        "mk": "Рамазан Бајрам",
+        "ms": "Hari Raya Aidil Fitri",
+        "sq": "Fitër Bajrami",
+        "tr": "Ramazan Bayramı",
+        "sr": "Рамазански Бајрам",
+        "sw": "Idd-ul-Fitr"
+      }
+    },
+    "2 Shawwal": {
+      "id": "holyday-for-fetr-eeid",
+      "name": {
+        "fa": "ﺑﻪ ﻣﻨﺎﺳﺒﺖ ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ",
+        "en": "Holyday for Fetr Eeid"
+      }
+    },
+    "25 Shawwal": {
+      "id": "martyrdom-of-imam-jafar",
+      "name": {
+        "fa": "ﺷﻬﺎدت ﺣﻀﺮت اﻣﺎم ﺟﻌﻔﺮ ﺻﺎدق ﻋﻠﯿﻪاﻟﺴﻼم",
+        "en": "Martyrdom of Imam Jafar"
+      }
+    },
+    "10 Dhu al-Hijjah": {
+      "id": "feast-of-the-sacrifice-eid-al-adha",
+      "name": {
+        "en": "Feast of the Sacrifice (Eid al-Adha)",
+        "am": "ዒድ አል አድሐ",
+        "ar": "عيد الأضحى",
+        "az": "Qurban Bayramı",
+        "bn": "ঈদুল আযহা",
+        "bs": "Kurbanski bajram",
+        "de": "Opferfest",
+        "es": "Fiesta del Sacrificio-Aid Al Adha",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+        "fil": "Eidul Adha",
+        "fr": "Fête du mouton",
+        "hr": "Kurban-bajram",
+        "id": "Hari Raya Idul Adha",
+        "nl": "Offerfeest (Eid Al-Adha)",
+        "mk": "Курбан Бајрам",
+        "ms": "Hari Raya Haji",
+        "sq": "Kurban Bajrami",
+        "tr": "Kurban Bayramı",
+        "sr": "Курбански Бајрам",
+        "sw": "Idd-ul-Azha"
+      }
+    },
+    "18 Dhu al-Hijjah": {
+      "id": "eid-al-ghadeer",
+      "name": {
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻏﺪﯾﺮ ﺧﻢ",
+        "en": "Eid al-Ghadeer"
+      }
+    }
+  }
+}

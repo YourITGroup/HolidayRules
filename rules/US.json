@@ -1,0 +1,2884 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "US",
+  "names": {
+    "en": "United States of America"
+  },
+  "langs": [
+    "en-us",
+    "en"
+  ],
+  "zones": [
+    "America/New_York",
+    "America/Detroit",
+    "America/Kentucky/Louisville",
+    "America/Kentucky/Monticello",
+    "America/Indiana/Indianapolis",
+    "America/Indiana/Vincennes",
+    "America/Indiana/Winamac",
+    "America/Indiana/Marengo",
+    "America/Indiana/Petersburg",
+    "America/Indiana/Vevay",
+    "America/Chicago",
+    "America/Indiana/Tell_City",
+    "America/Indiana/Knox",
+    "America/Menominee",
+    "America/North_Dakota/Center",
+    "America/North_Dakota/New_Salem",
+    "America/North_Dakota/Beulah",
+    "America/Denver",
+    "America/Boise",
+    "America/Phoenix",
+    "America/Los_Angeles",
+    "America/Metlakatla",
+    "America/Anchorage",
+    "America/Juneau",
+    "America/Sitka",
+    "America/Yakutat",
+    "America/Nome",
+    "America/Adak",
+    "Pacific/Honolulu"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01 and if sunday then next monday if saturday then previous friday": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      },
+      "substitute": true
+    },
+    "3rd monday in January": {
+      "id": "martin-luther-king-jr-day",
+      "name": {
+        "en": "Martin Luther King Jr. Day",
+        "es": "Natalicio de Martin Luther King, Jr."
+      }
+    },
+    "3rd monday in February": {
+      "id": "washington-s-birthday",
+      "name": {
+        "en": "Washington’s Birthday",
+        "es": "Día de los Presidentes"
+      }
+    },
+    "02-14": {
+      "id": "valentine-s-day",
+      "name": {
+        "en": "Valentine’s Day",
+        "de": "Valentinstag",
+        "fr": "Saint-Valentin",
+        "hu": "Valentin-nap",
+        "lb": "Vältesdag",
+        "nl": "Valentijnsdag",
+        "no": "Valentinsdag",
+        "pl": "Walentynki",
+        "pt": "Dia dos Namorados",
+        "vi": "Lễ tình nhân"
+      },
+      "type": "observance"
+    },
+    "03-17": {
+      "id": "st-patrick-s-day",
+      "name": {
+        "en": "St. Patrick’s Day"
+      },
+      "type": "observance"
+    },
+    "easter": {
+      "id": "easter-sunday",
+      "name": {
+        "en": "Easter Sunday",
+        "am": "ፋሲካ",
+        "bg": "Великден",
+        "bs": "Vaskrs",
+        "cz": "Velikonoční neděle",
+        "da": "Påskedag",
+        "de": "Ostersonntag",
+        "el": "Πάσχα",
+        "es": "Pascua",
+        "et": "lihavõtted",
+        "fi": "pääsiäispäivä",
+        "fil": "Pasko ng Pagkabuhay",
+        "fo": "Páskadagur",
+        "fr": "Pâques",
+        "ge": "აღდგომა",
+        "hr": "Uskrs",
+        "hu": "húsvétvasárnap",
+        "it": "Domenica di Pasqua",
+        "is": "Páskadagur",
+        "kl": "poorskip-ullua",
+        "lb": "Ouschtersonndeg",
+        "lt": "Velykos",
+        "lv": "Lieldienas",
+        "nl": "Pasen",
+        "no": "Første påskedag",
+        "pap": "Dia Pasco di Resureccion",
+        "pl": "pierwszy dzień Wielkiej Nocy",
+        "pt": "Páscoa",
+        "ro": "Paștele",
+        "sk": "Veľká noc",
+        "sl": "velikonočna nedelja",
+        "sq": "Pashkët Katolike",
+        "sr": "Католички Васкрс",
+        "sv": "påskdagen",
+        "sw": "Pasaka",
+        "vi": "Lễ Phục Sinh",
+        "zh": "复活节"
+      },
+      "type": "observance"
+    },
+    "04-15 if friday then next monday if saturday,sunday then next tuesday": {
+      "id": "tax-day",
+      "name": {
+        "en": "Tax Day"
+      },
+      "type": "observance"
+    },
+    "wednesday before 04-28": {
+      "id": "administrative-professionals-day",
+      "name": {
+        "en": "Administrative Professionals Day"
+      },
+      "type": "observance"
+    },
+    "2nd sunday in May": {
+      "id": "mother-s-day",
+      "name": {
+        "en": "Mother’s Day",
+        "cz": "Den matek",
+        "da": "Mors Dag",
+        "de": "Muttertag",
+        "el": "Γιορτή της μητέρας",
+        "es": "Día de la Madre",
+        "et": "emadepäev",
+        "fi": "Äitienpäivä",
+        "fr": "Fête des Mères",
+        "hr": "Majčin dan",
+        "hu": "anyák napja",
+        "hy": "Ցեղասպանության զոհերի հիշատակի օր",
+        "is": "Mæðradagurinn",
+        "it": "Festa della mamma",
+        "lt": "Motinos diena",
+        "lv": "Mātes diena",
+        "nl": "Moederdag",
+        "no": "Morsdag",
+        "pt": "Dia das Mães",
+        "pl": "Dzień Matki",
+        "ro": "Ziua Mamei",
+        "sq": "Dita e Nënës",
+        "sv": "Mors dag",
+        "vi": "Ngày của mẹ"
+      },
+      "type": "observance"
+    },
+    "monday before 06-01": {
+      "id": "memorial-day",
+      "name": {
+        "en": "Memorial Day",
+        "es": "Recordación de los Muertos de la Guerra"
+      }
+    },
+    "06-19 and if sunday then next monday if saturday then previous friday since 2021": {
+      "id": "juneteenth",
+      "name": {
+        "en": "Juneteenth"
+      },
+      "substitute": true
+    },
+    "3rd sunday in June": {
+      "id": "father-s-day",
+      "name": {
+        "en": "Father’s Day",
+        "et": "isadepäev",
+        "fi": "Isänpäivä",
+        "fr": "Fête des Pères",
+        "lt": "Tėvo diena",
+        "nl": "Vaderdag",
+        "pl": "Dzień Ojca",
+        "pt": "Dia dos Pais",
+        "no": "Farsdag",
+        "sv": "Fars dag",
+        "vi": "Ngày của cha",
+        "es": "Día del Padre"
+      },
+      "type": "observance"
+    },
+    "07-04 and if sunday then next monday if saturday then previous friday": {
+      "id": "independence-day",
+      "name": {
+        "en": "Independence Day",
+        "ar": "عيد الاستقلال",
+        "be": "Дзень Незалежнасці",
+        "bg": "Ден на независимостта",
+        "bs": "Dan nezavisnosti",
+        "de": "Unabhängigkeitstag",
+        "es": "Día de la Independencia",
+        "et": "iseseisvuspäev",
+        "fi": "itsenäisyyspäivä",
+        "fil": "Araw ng Kalayaan",
+        "fr": "Jour de l’Indépendance",
+        "hr": "Dan neovisnosti",
+        "hy": "Անկախության օր",
+        "id": "Hari Ulang Tahun Kemerdekaan Republik Indonesia",
+        "mk": "Ден на независноста",
+        "ms": "Hari Kebangsaan",
+        "mt": "Jum l-Indipendenza",
+        "nl": "Onafhankelijkheidsdag",
+        "pl": "Narodowe Święto Niepodległości",
+        "pt": "Dia da Independência",
+        "ro": "Ziua Independentei",
+        "sq": "Dita e Pavarësisë",
+        "sr": "Дан независности",
+        "sv": "självständighetsdagen",
+        "sw": "Siku ya uhuru",
+        "ti": "መዓልቲ ናጽነት",
+        "uk": "День Незалежності",
+        "vi": "Ngày Độc lập"
+      },
+      "substitute": true
+    },
+    "1st monday in September": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "2nd monday in October": {
+      "id": "columbus-day",
+      "name": {
+        "en": "Columbus Day",
+        "es": "Descubrimiento de América"
+      }
+    },
+    "10-31 18:00": {
+      "id": "halloween",
+      "name": {
+        "en": "Halloween"
+      },
+      "type": "observance"
+    },
+    "11-11": {
+      "id": "veterans-day",
+      "name": {
+        "en": "Veterans Day",
+        "es": "Día del Veterano"
+      }
+    },
+    "substitutes 11-11 if sunday then next monday if saturday then previous friday": {
+      "id": "veterans-day",
+      "name": {
+        "en": "Veterans Day",
+        "es": "Día del Veterano"
+      },
+      "type": "bank",
+      "substitute": true,
+      "note": "Federal Government offices are closed"
+    },
+    "tuesday after 1st monday in November every 4 years since 1848": {
+      "id": "election-day",
+      "name": {
+        "en": "Election Day"
+      },
+      "type": "observance"
+    },
+    "4th thursday in November": {
+      "id": "thanksgiving-day",
+      "name": {
+        "en": "Thanksgiving Day",
+        "es": "Acción de Gracias"
+      }
+    },
+    "friday after 4th thursday in November": {
+      "id": "day-after-thanksgiving-day",
+      "name": {
+        "en": "Day after Thanksgiving Day",
+        "es": "Dia despues Acción de Gracias"
+      },
+      "type": "observance"
+    },
+    "12-24": {
+      "id": "christmas-eve",
+      "name": {
+        "en": "Christmas Eve",
+        "bg": "Бъдни вечер",
+        "bs": "Badnji dan",
+        "cz": "Štědrý den",
+        "da": "Juleaftensdag",
+        "de": "Heiliger Abend",
+        "es": "Nochebuena",
+        "et": "jõululaupäev",
+        "fo": "Jólaaftan",
+        "fi": "jouluaatto",
+        "fil": "Bisperas ng Pasko",
+        "fr": "Veille de Noël",
+        "hr": "Badnji dan",
+        "hu": "szenteste",
+        "is": "Aðfangadagur",
+        "kl": "juulliaraq",
+        "lb": "Hellegowend",
+        "lt": "Šv. Kūčios",
+        "lv": "Ziemassvētku vakars",
+        "ms": "Hari Sebelum Krismas",
+        "nl": "Kerstavond",
+        "no": "Julaften",
+        "pl": "Wigilia Bożego Narodzenia",
+        "pt": "Noite de Natal",
+        "sk": "Štedrý deň",
+        "sq": "Nata e Krishtlindjes",
+        "sr": "Бадњи дан",
+        "sv": "julafton",
+        "vi": "Đêm Giáng Sinh"
+      },
+      "type": "optional"
+    },
+    "12-25 and if sunday then next monday if saturday then previous friday": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      },
+      "substitute": true
+    },
+    "12-31": {
+      "id": "new-year-s-eve",
+      "name": {
+        "en": "New Year’s Eve",
+        "da": "Nytårsaften",
+        "de": "Silvester",
+        "es": "Fin del Año",
+        "fi": "Uudenvuodenaatto",
+        "fil": "Bisperas ng Bagong Taon",
+        "fo": "Nýggjársaftan",
+        "fr": "Saint-Sylvestre",
+        "hu": "Szilveszter",
+        "hy": "Նոր տարվա գիշեր",
+        "is": "Gamlársdagur",
+        "it": "Ultimo dell’anno",
+        "jp": "大晦日",
+        "lb": "Silvester",
+        "lv": "Vecgada vakars",
+        "nl": "Oudejaarsavond",
+        "no": "Nyttårsaften",
+        "pl": "Sylwester",
+        "pt": "Véspera de Ano Novo",
+        "sv": "nyårsafton",
+        "th": "วันสิ้นปี",
+        "vi": "Đêm giao thừa"
+      },
+      "type": "observance"
+    }
+  },
+  "states": {
+    "AL": {
+      "names": {
+        "en-us": "Alabama"
+      },
+      "zones": [
+        "America/Chicago"
+      ],
+      "days": {
+        "3rd monday in January": {
+          "id": "robert-e-lee-martin-luther-king-birthday",
+          "name": {
+            "en": "Robert E. Lee/Martin Luther King Birthday"
+          }
+        },
+        "3rd monday in February": {
+          "id": "george-washington-thomas-jefferson-birthday",
+          "name": {
+            "en": "George Washington/Thomas Jefferson Birthday"
+          }
+        },
+        "4th monday in April": {
+          "id": "confederate-memorial-day",
+          "name": {
+            "en": "Confederate Memorial Day"
+          }
+        },
+        "1st monday in June": {
+          "id": "jefferson-davis-birthday",
+          "name": {
+            "en": "Jefferson Davis’ birthday"
+          }
+        }
+      }
+    },
+    "AK": {
+      "names": {
+        "en-us": "Alaska"
+      },
+      "zones": [
+        "America/Anchorage",
+        "America/Metlakatla",
+        "America/Juneau",
+        "America/Sitka",
+        "America/Yakutat",
+        "America/Nome"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "president-s-day",
+          "name": {
+            "en": "President’s Day"
+          }
+        },
+        "monday before April": {
+          "id": "seward-s-day",
+          "name": {
+            "en": "Seward’s Day"
+          }
+        },
+        "2nd monday in October": {
+          "id": "columbus-day",
+          "name": {
+            "en": "Columbus Day"
+          },
+          "active": [
+            {
+              "to": "2017-01-01"
+            }
+          ]
+        },
+        "2nd monday in October #1": {
+          "id": "indigenous-peoples-day",
+          "name": {
+            "en": "Indigenous Peoples’ Day"
+          },
+          "active": [
+            {
+              "from": "2017-01-01"
+            }
+          ]
+        },
+        "10-18": {
+          "id": "alaska-day",
+          "name": {
+            "en": "Alaska Day"
+          }
+        }
+      }
+    },
+    "AZ": {
+      "names": {
+        "en-us": "Arizona"
+      },
+      "zones": [
+        "America/Phoenix",
+        "America/Denver"
+      ],
+      "days": {
+        "3rd monday in January": {
+          "id": "dr-martin-luther-king-jr-civil-rights-day",
+          "name": {
+            "en": "Dr. Martin Luther King Jr./ Civil Rights Day"
+          }
+        },
+        "3rd monday in February": {
+          "id": "lincoln-washington-presidents-day",
+          "name": {
+            "en": "Lincoln/Washington Presidents’ Day"
+          }
+        }
+      }
+    },
+    "AR": {
+      "names": {
+        "en-us": "Arkansas"
+      },
+      "zones": [
+        "America/Chicago"
+      ],
+      "days": {
+        "3rd monday in January": {
+          "id": "dr-martin-luther-king-jr-robert-e-lee-s-birthdays",
+          "name": {
+            "en": "Dr. Martin Luther King Jr./Robert E. Lee’s Birthdays"
+          }
+        },
+        "3rd monday in February": {
+          "id": "george-washington-s-birthday-daisy-gatson-bates-day",
+          "name": {
+            "en": "George Washington’s Birthday/Daisy Gatson Bates Day"
+          }
+        },
+        "12-24": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        }
+      }
+    },
+    "CA": {
+      "names": {
+        "en-us": "California"
+      },
+      "zones": [
+        "America/Los_Angeles"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents’ Day"
+          }
+        },
+        "2nd monday in October": false,
+        "02-15": {
+          "id": "susan-b-anthony-day",
+          "name": {
+            "en": "Susan B. Anthony Day"
+          },
+          "type": "observance"
+        },
+        "03-31 and if sunday then next monday": {
+          "id": "cesar-chavez-day",
+          "name": {
+            "en": "César Chávez Day"
+          },
+          "substitute": true
+        },
+        "05-19": {
+          "id": "malcolm-x-day",
+          "name": {
+            "en": "Malcolm X Day"
+          },
+          "type": "observance"
+        },
+        "05-23": {
+          "id": "harvey-milk-day",
+          "name": {
+            "en": "Harvey Milk Day"
+          },
+          "type": "observance"
+        },
+        "friday after 4th thursday in November": {
+          "id": "day-after-thanksgiving-day",
+          "name": {
+            "en": "Day after Thanksgiving Day"
+          },
+          "type": "public"
+        }
+      },
+      "regions": {
+        "LA": {
+          "names": {
+            "en-us": "Los Angeles"
+          },
+          "days": {
+            "08-24": {
+              "id": "kobe-bryant-day",
+              "name": {
+                "en": "Kobe Bryant Day"
+              },
+              "type": "observance",
+              "active": [
+                {
+                  "from": "2016"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "CO": {
+      "names": {
+        "en-us": "Colorado"
+      },
+      "zones": [
+        "America/Denver"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "washington-lincoln-day",
+          "name": {
+            "en": "Washington-Lincoln Day"
+          }
+        },
+        "1st monday in October": {
+          "id": "frances-xavier-cabrini-day",
+          "name": {
+            "en": "Frances Xavier Cabrini Day"
+          },
+          "active": [
+            {
+              "from": "2020-01-01"
+            }
+          ]
+        },
+        "2nd monday in October": {
+          "type": "observance"
+        }
+      }
+    },
+    "CT": {
+      "names": {
+        "en-us": "Connecticut"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "02-12": {
+          "id": "lincoln-s-birthday",
+          "name": {
+            "en": "Lincoln’s Birthday"
+          }
+        },
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        }
+      }
+    },
+    "DE": {
+      "names": {
+        "en-us": "Delaware"
+      },
+      "days": {
+        "2nd monday in October": false,
+        "3rd monday in February": false,
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        },
+        "friday after 4th thursday in November": {
+          "id": "day-after-thanksgiving",
+          "name": {
+            "en": "Day After Thanksgiving"
+          }
+        },
+        "tuesday after 1st monday in November in even years": {
+          "id": "election-day",
+          "name": {
+            "en": "Election Day"
+          }
+        }
+      }
+    },
+    "DC": {
+      "names": {
+        "en-us": "District of Columbia"
+      },
+      "days": {
+        "04-16": {
+          "id": "emancipation-day",
+          "name": {
+            "en": "Emancipation Day"
+          }
+        },
+        "2nd monday in October": {
+          "id": "columbus-day",
+          "name": {
+            "en": "Columbus Day"
+          },
+          "active": [
+            {
+              "to": "2019-10-08"
+            }
+          ]
+        },
+        "2nd monday in October #1": {
+          "id": "indigenous-peoples-day",
+          "name": {
+            "en": "Indigenous Peoples’ Day"
+          },
+          "active": [
+            {
+              "from": "2019-10-09"
+            }
+          ]
+        }
+      }
+    },
+    "FL": {
+      "names": {
+        "en-us": "Florida"
+      },
+      "days": {
+        "2026-02-16": {
+          "id": "commemoration-of-america-s-250th-birthday",
+          "name": {
+            "en": "Commemoration of America’s 250th Birthday"
+          }
+        },
+        "2nd monday in October": false,
+        "3rd monday in February": false,
+        "02-15": {
+          "id": "susan-b-anthony-day",
+          "name": {
+            "en": "Susan B. Anthony Day"
+          }
+        },
+        "friday after 4th thursday in November": {
+          "id": "day-after-thanksgiving",
+          "name": {
+            "en": "Day After Thanksgiving"
+          }
+        }
+      }
+    },
+    "GA": {
+      "names": {
+        "en-us": "Georgia"
+      },
+      "days": {
+        "3rd monday in February": false,
+        "monday before 05-01 #1": {
+          "id": "confederate-memorial-day",
+          "name": {
+            "en": "Confederate Memorial Day"
+          },
+          "active": [
+            {
+              "to": "2016-01-01"
+            }
+          ]
+        },
+        "monday before 05-01 #2": {
+          "id": "state-holiday",
+          "name": {
+            "en": "State Holiday"
+          },
+          "active": [
+            {
+              "from": "2016-01-01"
+            }
+          ],
+          "note": "Known as Confederate Memorial Day prior to 2016"
+        },
+        "friday after 4th thursday in November #1": {
+          "id": "robert-e-lee-s-birthday",
+          "name": {
+            "en": "Robert E. Lee’s Birthday"
+          },
+          "active": [
+            {
+              "to": "2016-01-01"
+            }
+          ],
+          "note": "General Lee was born on 1807-01-19 but this holiday was traditionally observed the day after Thanksgiving."
+        },
+        "friday after 4th thursday in November #2": {
+          "id": "state-holiday",
+          "name": {
+            "en": "State Holiday"
+          },
+          "active": [
+            {
+              "from": "2016-01-01"
+            }
+          ],
+          "note": "Known as Robert E. Lee's Birtday prior to 2016"
+        },
+        "12-24": {
+          "id": "washington-s-birthday",
+          "name": {
+            "en": "Washington’s Birthday",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        },
+        "substitutes 12-24 if wednesday then next friday": {
+          "id": "washington-s-birthday",
+          "name": {
+            "en": "Washington’s Birthday"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "HI": {
+      "names": {
+        "en-us": "Hawaii"
+      },
+      "zones": [
+        "Pacific/Honolulu"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents’ Day"
+          }
+        },
+        "03-26 and if saturday then previous friday if sunday then next monday": {
+          "id": "prince-jonah-kuhio-kalanianaole-day",
+          "name": {
+            "en": "Prince Jonah Kuhio Kalanianaole Day"
+          },
+          "substitute": true
+        },
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        },
+        "06-11 and if saturday then previous friday if sunday then next monday": {
+          "id": "kamehameha-day",
+          "name": {
+            "en": "Kamehameha Day"
+          },
+          "substitute": true
+        },
+        "3rd friday in August": {
+          "id": "statehood-day",
+          "name": {
+            "en": "Statehood Day"
+          }
+        },
+        "2nd monday in October": false,
+        "tuesday after 1st monday in November in even years": {
+          "id": "general-election-day",
+          "name": {
+            "en": "General Election Day"
+          }
+        }
+      }
+    },
+    "ID": {
+      "names": {
+        "en-us": "Idaho"
+      },
+      "zones": [
+        "America/Boise",
+        "America/Los_Angeles"
+      ],
+      "days": {
+        "3rd monday in January": {
+          "id": "martin-luther-king-jr-idaho-human-rights-day",
+          "name": {
+            "en": "Martin Luther King, Jr./ Idaho Human Rights Day"
+          }
+        },
+        "3rd monday in February": {
+          "id": "president-s-day",
+          "name": {
+            "en": "President’s Day"
+          }
+        }
+      }
+    },
+    "IL": {
+      "names": {
+        "en-us": "Illinois"
+      },
+      "zones": [
+        "America/Chicago"
+      ],
+      "days": {
+        "02-12": {
+          "id": "lincoln-s-birthday",
+          "name": {
+            "en": "Lincoln’s Birthday"
+          }
+        },
+        "1st monday in March": {
+          "id": "casimir-pulaski-day",
+          "name": {
+            "en": "Casimir Pulaski Day"
+          }
+        },
+        "05-19": {
+          "id": "malcolm-x-day",
+          "name": {
+            "en": "Malcolm X Day"
+          }
+        },
+        "tuesday after 1st monday in November in even years": {
+          "id": "election-day",
+          "name": {
+            "en": "Election Day"
+          }
+        }
+      }
+    },
+    "IN": {
+      "names": {
+        "en-us": "Indiana"
+      },
+      "zones": [
+        "America/Indiana/Indianapolis",
+        "America/Indiana/Vincennes",
+        "America/Indiana/Winamac",
+        "America/Indiana/Marengo",
+        "America/Indiana/Petersburg",
+        "America/Indiana/Vevay",
+        "America/Indiana/Tell_City",
+        "America/Indiana/Knox"
+      ],
+      "days": {
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        },
+        "tuesday after 1st monday in May": {
+          "id": "primary-election-day",
+          "name": {
+            "en": "Primary Election Day"
+          }
+        },
+        "tuesday after 1st monday in November": {
+          "id": "election-day",
+          "name": {
+            "en": "Election Day"
+          }
+        },
+        "friday after 4th thursday in November": {
+          "id": "lincoln-s-birthday",
+          "name": {
+            "en": "Lincoln’s Birthday"
+          }
+        }
+      }
+    },
+    "IA": {
+      "names": {
+        "en-us": "Iowa"
+      },
+      "zones": [
+        "America/Chicago"
+      ],
+      "days": {
+        "02-12": {
+          "id": "lincoln-s-birthday",
+          "name": {
+            "en": "Lincoln’s Birthday"
+          }
+        },
+        "2nd monday in October": {
+          "id": "columbus-day",
+          "name": {
+            "en": "Columbus Day"
+          },
+          "active": [
+            {
+              "to": "2018-10-07"
+            }
+          ]
+        },
+        "2nd monday in October #1": {
+          "id": "indigenous-peoples-day",
+          "name": {
+            "en": "Indigenous Peoples’ Day"
+          },
+          "active": [
+            {
+              "from": "2018-10-08"
+            }
+          ]
+        }
+      }
+    },
+    "KS": {
+      "names": {
+        "en-us": "Kansas"
+      },
+      "zones": [
+        "America/Chicago",
+        "America/Denver"
+      ],
+      "days": {
+        "3rd monday in February": false
+      }
+    },
+    "KY": {
+      "names": {
+        "en-us": "Kentucky"
+      },
+      "zones": [
+        "America/Kentucky/Louisville",
+        "America/Kentucky/Monticello"
+      ],
+      "days": {
+        "3rd monday in February": false,
+        "easter -2 14:00": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        },
+        "12-24": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        },
+        "12-31": {
+          "id": "new-year-s-eve",
+          "name": {
+            "en": "New Year’s Eve",
+            "da": "Nytårsaften",
+            "de": "Silvester",
+            "es": "Fin del Año",
+            "fi": "Uudenvuodenaatto",
+            "fil": "Bisperas ng Bagong Taon",
+            "fo": "Nýggjársaftan",
+            "fr": "Saint-Sylvestre",
+            "hu": "Szilveszter",
+            "hy": "Նոր տարվա գիշեր",
+            "is": "Gamlársdagur",
+            "it": "Ultimo dell’anno",
+            "jp": "大晦日",
+            "lb": "Silvester",
+            "lv": "Vecgada vakars",
+            "nl": "Oudejaarsavond",
+            "no": "Nyttårsaften",
+            "pl": "Sylwester",
+            "pt": "Véspera de Ano Novo",
+            "sv": "nyårsafton",
+            "th": "วันสิ้นปี",
+            "vi": "Đêm giao thừa"
+          }
+        }
+      }
+    },
+    "LA": {
+      "names": {
+        "en-us": "Louisiana"
+      },
+      "zones": [
+        "America/Chicago"
+      ],
+      "days": {
+        "easter -47": {
+          "id": "mardi-gras",
+          "name": {
+            "en": "Mardi Gras",
+            "es": "Carnaval",
+            "de": "Faschingsdienstag",
+            "hr": "Pokladni utorak",
+            "hu": "húshagyó kedd",
+            "nl": "Vastenavond",
+            "pl": "Ostatki",
+            "pt": "Carnaval",
+            "vi": "Thứ ba mập béo"
+          }
+        },
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        },
+        "tuesday after 1st monday in November in even years": {
+          "id": "election-day",
+          "name": {
+            "en": "Election Day"
+          }
+        }
+      },
+      "regions": {
+        "NO": {
+          "names": {
+            "en-us": "New Orleans"
+          },
+          "days": {}
+        }
+      }
+    },
+    "ME": {
+      "names": {
+        "en-us": "Maine"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "washington-s-birthday-president-s-day",
+          "name": {
+            "en": "Washington’s Birthday/President’s Day"
+          }
+        },
+        "3rd monday in April": {
+          "id": "patriots-day",
+          "name": {
+            "en": "Patriots’ Day"
+          }
+        },
+        "2nd monday in October #1": {
+          "id": "indigenous-peoples-day",
+          "name": {
+            "en": "Indigenous Peoples’ Day"
+          },
+          "active": [
+            {
+              "from": "2019-04-26"
+            }
+          ]
+        }
+      }
+    },
+    "MD": {
+      "names": {
+        "en-us": "Maryland"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "president-s-day",
+          "name": {
+            "en": "President’s Day"
+          }
+        },
+        "friday before 1st monday before 06-01 since 2009 and prior to 2016": {
+          "id": "service-reduction-day",
+          "name": {
+            "en": "Service Reduction Day"
+          }
+        },
+        "friday after 4th thursday in November": {
+          "id": "native-american-heritage-day",
+          "name": {
+            "en": "Native American Heritage Day"
+          }
+        }
+      }
+    },
+    "MA": {
+      "names": {
+        "en-us": "Massachusetts"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "03-17": {
+          "id": "evacuation-day",
+          "name": {
+            "en": "Evacuation Day"
+          }
+        },
+        "3rd monday in April": {
+          "id": "patriots-day",
+          "name": {
+            "en": "Patriots’ Day"
+          }
+        },
+        "06-17": {
+          "id": "bunker-hill-day",
+          "name": {
+            "en": "Bunker Hill Day"
+          }
+        }
+      }
+    },
+    "MI": {
+      "names": {
+        "en-us": "Michigan"
+      },
+      "zones": [
+        "America/Detroit",
+        "America/Menominee"
+      ],
+      "days": {
+        "12-24": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        },
+        "12-31": {
+          "id": "new-year-s-eve",
+          "name": {
+            "en": "New Year’s Eve",
+            "da": "Nytårsaften",
+            "de": "Silvester",
+            "es": "Fin del Año",
+            "fi": "Uudenvuodenaatto",
+            "fil": "Bisperas ng Bagong Taon",
+            "fo": "Nýggjársaftan",
+            "fr": "Saint-Sylvestre",
+            "hu": "Szilveszter",
+            "hy": "Նոր տարվա գիշեր",
+            "is": "Gamlársdagur",
+            "it": "Ultimo dell’anno",
+            "jp": "大晦日",
+            "lb": "Silvester",
+            "lv": "Vecgada vakars",
+            "nl": "Oudejaarsavond",
+            "no": "Nyttårsaften",
+            "pl": "Sylwester",
+            "pt": "Véspera de Ano Novo",
+            "sv": "nyårsafton",
+            "th": "วันสิ้นปี",
+            "vi": "Đêm giao thừa"
+          }
+        }
+      }
+    },
+    "MN": {
+      "names": {
+        "en-us": "Minnesota"
+      },
+      "zones": [
+        "America/Chicago"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "washington-s-and-lincoln-s-birthday",
+          "name": {
+            "en": "Washington’s and Lincoln’s Birthday"
+          }
+        },
+        "2nd monday in October": {
+          "id": "columbus-day",
+          "name": {
+            "en": "Columbus Day"
+          },
+          "active": [
+            {
+              "to": "2017-01-01"
+            }
+          ]
+        },
+        "2nd monday in October #1": {
+          "id": "indigenous-peoples-day",
+          "name": {
+            "en": "Indigenous Peoples’ Day"
+          },
+          "active": [
+            {
+              "from": "2017-01-01"
+            }
+          ]
+        }
+      }
+    },
+    "MS": {
+      "names": {
+        "en-us": "Mississippi"
+      },
+      "zones": [
+        "America/Chicago"
+      ],
+      "days": {
+        "3rd monday in January": {
+          "id": "martin-luther-king-s-and-robert-e-lee-s-birthdays",
+          "name": {
+            "en": "Martin Luther King’s and Robert E. Lee’s Birthdays"
+          }
+        },
+        "monday before 05-01": {
+          "id": "confederate-memorial-day",
+          "name": {
+            "en": "Confederate Memorial Day"
+          }
+        }
+      }
+    },
+    "MO": {
+      "names": {
+        "en-us": "Missouri"
+      },
+      "zones": [
+        "America/Chicago"
+      ],
+      "days": {
+        "02-12": {
+          "id": "lincoln-s-birthday",
+          "name": {
+            "en": "Lincoln’s Birthday"
+          }
+        },
+        "05-08": {
+          "id": "truman-day",
+          "name": {
+            "en": "Truman Day"
+          }
+        }
+      }
+    },
+    "MT": {
+      "names": {
+        "en-us": "Montana"
+      },
+      "zones": [
+        "America/Denver"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "lincoln-s-and-washington-s-birthday",
+          "name": {
+            "en": "Lincoln’s and Washington’s Birthday"
+          }
+        },
+        "tuesday after 1st monday in November": {
+          "id": "election-day",
+          "name": {
+            "en": "Election Day"
+          }
+        },
+        "12-24": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        },
+        "12-31": {
+          "id": "new-year-s-eve",
+          "name": {
+            "en": "New Year’s Eve",
+            "da": "Nytårsaften",
+            "de": "Silvester",
+            "es": "Fin del Año",
+            "fi": "Uudenvuodenaatto",
+            "fil": "Bisperas ng Bagong Taon",
+            "fo": "Nýggjársaftan",
+            "fr": "Saint-Sylvestre",
+            "hu": "Szilveszter",
+            "hy": "Նոր տարվա գիշեր",
+            "is": "Gamlársdagur",
+            "it": "Ultimo dell’anno",
+            "jp": "大晦日",
+            "lb": "Silvester",
+            "lv": "Vecgada vakars",
+            "nl": "Oudejaarsavond",
+            "no": "Nyttårsaften",
+            "pl": "Sylwester",
+            "pt": "Véspera de Ano Novo",
+            "sv": "nyårsafton",
+            "th": "วันสิ้นปี",
+            "vi": "Đêm giao thừa"
+          }
+        }
+      }
+    },
+    "NE": {
+      "names": {
+        "en-us": "Nebraska"
+      },
+      "zones": [
+        "America/Chicago",
+        "America/Denver"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "president-s-day",
+          "name": {
+            "en": "President’s Day"
+          }
+        },
+        "friday before 05-01": {
+          "id": "arbor-day",
+          "name": {
+            "en": "Arbor Day"
+          }
+        }
+      }
+    },
+    "NV": {
+      "names": {
+        "en-us": "Nevada"
+      },
+      "zones": [
+        "America/Los_Angeles"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents Day"
+          }
+        },
+        "2nd monday in October": false,
+        "08-09": {
+          "id": "indigenous-peoples-day",
+          "name": {
+            "en": "Indigenous Peoples’ Day"
+          },
+          "type": "observance",
+          "active": [
+            {
+              "from": "2017-01-01"
+            }
+          ]
+        },
+        "friday before 11-01": {
+          "id": "nevada-day",
+          "name": {
+            "en": "Nevada Day"
+          }
+        },
+        "4th friday in November": {
+          "id": "family-day",
+          "name": {
+            "en": "Family Day"
+          }
+        }
+      }
+    },
+    "NH": {
+      "names": {
+        "en-us": "New Hampshire"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "3rd monday in January": {
+          "id": "martin-luther-king-jr-civil-rights-day",
+          "name": {
+            "en": "Martin Luther King, Jr./ Civil Rights Day"
+          }
+        },
+        "3rd monday in February": {
+          "id": "president-s-day",
+          "name": {
+            "en": "President’s Day"
+          }
+        },
+        "2nd monday in October": {
+          "type": "observance"
+        },
+        "tuesday after 1st monday in November in even years": {
+          "id": "election-day",
+          "name": {
+            "en": "Election Day"
+          }
+        },
+        "friday after 4th thursday in November": {
+          "id": "day-after-thanksgiving",
+          "name": {
+            "en": "Day after Thanksgiving"
+          }
+        }
+      }
+    },
+    "NJ": {
+      "names": {
+        "en-us": "New Jersey"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "02-12": {
+          "id": "lincoln-s-birthday",
+          "name": {
+            "en": "Lincoln’s Birthday"
+          }
+        },
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents Day"
+          }
+        },
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        },
+        "tuesday after 1st monday in November": {
+          "id": "election-day",
+          "name": {
+            "en": "Election Day"
+          }
+        }
+      }
+    },
+    "NM": {
+      "names": {
+        "en-us": "New Mexico"
+      },
+      "zones": [
+        "America/Denver"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents’ Day"
+          }
+        },
+        "2nd monday in October #1": {
+          "id": "indigenous-peoples-day",
+          "name": {
+            "en": "Indigenous Peoples’ Day"
+          },
+          "active": [
+            {
+              "from": "2019-04-01"
+            }
+          ]
+        },
+        "friday after 4th thursday in November": {
+          "id": "day-after-thanksgiving",
+          "name": {
+            "en": "Day after Thanksgiving"
+          }
+        }
+      }
+    },
+    "NY": {
+      "names": {
+        "en-us": "New York"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "02-12": {
+          "id": "lincoln-s-birthday",
+          "name": {
+            "en": "Lincoln’s Birthday"
+          }
+        },
+        "02-15": {
+          "id": "susan-b-anthony-day",
+          "name": {
+            "en": "Susan B. Anthony Day"
+          }
+        },
+        "tuesday after 1st monday in November": {
+          "id": "election-day",
+          "name": {
+            "en": "Election Day"
+          }
+        }
+      }
+    },
+    "NC": {
+      "names": {
+        "en-us": "North Carolina"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "3rd monday in February": false,
+        "2nd monday in October": false,
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        },
+        "friday after 4th thursday in November": {
+          "id": "day-after-thanksgiving",
+          "name": {
+            "en": "Day after Thanksgiving"
+          }
+        },
+        "12-24 and if friday then previous thursday if saturday,sunday then previous friday": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "ND": {
+      "names": {
+        "en-us": "North Dakota"
+      },
+      "zones": [
+        "America/North_Dakota/Center",
+        "America/North_Dakota/New_Salem",
+        "America/North_Dakota/Beulah"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents’ Day"
+          }
+        }
+      }
+    },
+    "OH": {
+      "names": {
+        "en-us": "Ohio"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "washington-lincoln-day",
+          "name": {
+            "en": "Washington-Lincoln Day"
+          }
+        }
+      }
+    },
+    "OK": {
+      "names": {
+        "en-us": "Oklahoma"
+      },
+      "zones": [
+        "America/Chicago"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents’ Day"
+          }
+        },
+        "friday after 4th thursday in November": {
+          "id": "day-after-thanksgiving",
+          "name": {
+            "en": "Day after Thanksgiving"
+          }
+        }
+      }
+    },
+    "OR": {
+      "names": {
+        "en-us": "Oregon"
+      },
+      "zones": [
+        "America/Los_Angeles"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents Day"
+          }
+        }
+      }
+    },
+    "PA": {
+      "names": {
+        "en-us": "Pennsylvania"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents’ Day"
+          }
+        },
+        "06-14": {
+          "id": "flag-day",
+          "name": {
+            "en": "Flag Day"
+          }
+        }
+      }
+    },
+    "RI": {
+      "names": {
+        "en-us": "Rhode Island"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "2nd monday in August": {
+          "id": "victory-day",
+          "name": {
+            "en": "Victory Day"
+          }
+        }
+      }
+    },
+    "SC": {
+      "names": {
+        "en-us": "South Carolina"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "05-10": {
+          "id": "confederate-memorial-day",
+          "name": {
+            "en": "Confederate Memorial Day"
+          }
+        },
+        "12-26": {
+          "id": "boxing-day",
+          "name": {
+            "en": "Boxing Day",
+            "bg": "2-ри ден на Коледа",
+            "cz": "2. svátek vánoční",
+            "da": "Anden Juledag",
+            "de": "2. Weihnachtstag",
+            "de-at": "Stefanitag",
+            "de-ch": "Stephanstag",
+            "el": "Δεύτερη μέρα των Χριστουγέννων",
+            "es": "San Esteban",
+            "et": "teine jõulupüha",
+            "fi": "tapaninpäivä",
+            "fo": "Fyrsti gerandisdagur eftir jóladag",
+            "fr": "Lendemain de Noël",
+            "hr": "Sveti Stjepan",
+            "hu": "karácsony másnapja",
+            "it": "Santo Stefano",
+            "is": "Annar í jólum",
+            "kl": "juullip aappaa",
+            "lb": "Stiefesdag",
+            "lt": "2. Kalėdų diena",
+            "lv": "Otrie Ziemassvētki",
+            "nl": "Tweede kerstdag",
+            "no": "Andre juledag",
+            "pap": "Di dos Dia Pasco di Nascimento",
+            "pl": "drugi dzień Bożego Narodzenia",
+            "ro": "A doua zi de Crăciun",
+            "sk": "Druhý sviatok vianočný",
+            "sv": "annandag jul",
+            "vi": "Ngày tặng quà"
+          }
+        }
+      }
+    },
+    "SD": {
+      "names": {
+        "en-us": "South Dakota"
+      },
+      "zones": [
+        "America/Chicago",
+        "America/Denver"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents’ Day"
+          }
+        },
+        "2nd monday in October": {
+          "id": "columbus-day",
+          "name": {
+            "en": "Columbus Day"
+          },
+          "active": [
+            {
+              "to": "2015-01-01"
+            }
+          ]
+        },
+        "2nd monday in October #1": {
+          "id": "native-american-day",
+          "name": {
+            "en": "Native American Day"
+          },
+          "active": [
+            {
+              "from": "2015-01-01"
+            }
+          ]
+        }
+      }
+    },
+    "TN": {
+      "names": {
+        "en-us": "Tennessee"
+      },
+      "zones": [
+        "America/Chicago",
+        "America/New_York"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "president-s-day",
+          "name": {
+            "en": "President’s Day"
+          }
+        },
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          }
+        },
+        "12-24": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        }
+      }
+    },
+    "TX": {
+      "names": {
+        "en-us": "Texas"
+      },
+      "zones": [
+        "America/Chicago",
+        "America/Denver"
+      ],
+      "days": {
+        "01-19": {
+          "id": "confederate-heroes-day",
+          "name": {
+            "en": "Confederate Heroes Day"
+          },
+          "type": "observance",
+          "note": "state agencies are partially staffed"
+        },
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents’ Day"
+          }
+        },
+        "03-02": {
+          "id": "texas-independence-day",
+          "name": {
+            "en": "Texas Independence Day"
+          },
+          "type": "observance",
+          "note": "state agencies are partially staffed"
+        },
+        "03-31": {
+          "id": "cesar-chavez-day",
+          "name": {
+            "en": "Cesar Chavez Day"
+          },
+          "type": "observance"
+        },
+        "easter -2": {
+          "id": "good-friday",
+          "name": {
+            "en": "Good Friday",
+            "am": "ስቅለት",
+            "bg": "Разпети петък",
+            "bs": "Dobar petak",
+            "cz": "Velký pátek",
+            "da": "Langfredag",
+            "de": "Karfreitag",
+            "es": "Viernes Santo",
+            "fi": "pitkäperjantai",
+            "fil": "Biyernes Santo",
+            "fo": "Langafríggjadagur",
+            "fr": "Vendredi saint",
+            "el": "Μεγάλη Παρασκευή",
+            "et": "suur reede",
+            "ge": "წითელი პარასკევი",
+            "hi": "गुड फ्राइडे",
+            "hr": "Veliki petak",
+            "hu": "nagypéntek",
+            "id": "Wafat Yesus Kristus",
+            "it": "Venerdì santo",
+            "is": "Föstudagurinn langi",
+            "kl": "tallimanngornersuaq",
+            "lb": "Karfreideg",
+            "lv": "Lielā Piektdiena",
+            "ms": "Jumat Agung",
+            "mt": "Il-Ġimgħa l-Kbira",
+            "nl": "Goede Vrijdag",
+            "no": "Langfredag",
+            "pap": "Diabierna Santo",
+            "pl": "Wielki Piątek",
+            "pt": "Sexta-Feira Santa",
+            "ro": "Vinerea Mare",
+            "sk": "Veľký piatok",
+            "sq": "E Premtja e Madhe",
+            "sr": "Католички Велики петак",
+            "sv": "långfredagen",
+            "sw": "Ijumaa Kuu",
+            "ta": "புனித வெள்ளி",
+            "vi": "Thứ sáu Tuần Thánh",
+            "zh": "耶穌受難節"
+          },
+          "type": "observance"
+        },
+        "04-21": {
+          "id": "san-jacinto-day",
+          "name": {
+            "en": "San Jacinto Day"
+          },
+          "type": "observance",
+          "note": "state agencies are partially staffed"
+        },
+        "06-19": {
+          "id": "emancipation-day-in-texas",
+          "name": {
+            "en": "Emancipation Day In Texas"
+          },
+          "type": "observance",
+          "note": "state agencies are partially staffed"
+        },
+        "08-27": {
+          "id": "lyndon-baines-johnson-day",
+          "name": {
+            "en": "Lyndon Baines Johnson Day"
+          },
+          "type": "observance",
+          "note": "state agencies are partially staffed"
+        },
+        "friday after 4th thursday in November": {
+          "id": "day-after-thanksgiving",
+          "name": {
+            "en": "Day after Thanksgiving"
+          }
+        },
+        "12-24": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        },
+        "12-26": {
+          "id": "day-after-christmas",
+          "name": {
+            "en": "Day after Christmas",
+            "bg": "2-ри ден на Коледа",
+            "cz": "2. svátek vánoční",
+            "da": "Anden Juledag",
+            "de": "2. Weihnachtstag",
+            "de-at": "Stefanitag",
+            "de-ch": "Stephanstag",
+            "el": "Δεύτερη μέρα των Χριστουγέννων",
+            "es": "San Esteban",
+            "et": "teine jõulupüha",
+            "fi": "tapaninpäivä",
+            "fo": "Fyrsti gerandisdagur eftir jóladag",
+            "fr": "Lendemain de Noël",
+            "hr": "Sveti Stjepan",
+            "hu": "karácsony másnapja",
+            "it": "Santo Stefano",
+            "is": "Annar í jólum",
+            "kl": "juullip aappaa",
+            "lb": "Stiefesdag",
+            "lt": "2. Kalėdų diena",
+            "lv": "Otrie Ziemassvētki",
+            "nl": "Tweede kerstdag",
+            "no": "Andre juledag",
+            "pap": "Di dos Dia Pasco di Nascimento",
+            "pl": "drugi dzień Bożego Narodzenia",
+            "ro": "A doua zi de Crăciun",
+            "sk": "Druhý sviatok vianočný",
+            "sv": "annandag jul",
+            "vi": "Ngày tặng quà"
+          }
+        }
+      }
+    },
+    "UT": {
+      "names": {
+        "en-us": "Utah"
+      },
+      "zones": [
+        "America/Denver"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "washington-and-lincoln-day",
+          "name": {
+            "en": "Washington and Lincoln Day"
+          }
+        },
+        "07-24": {
+          "id": "pioneer-day",
+          "name": {
+            "en": "Pioneer Day"
+          }
+        }
+      }
+    },
+    "VT": {
+      "names": {
+        "en-us": "Vermont"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents’ Day"
+          }
+        },
+        "1st tuesday in March": {
+          "id": "town-meeting-day",
+          "name": {
+            "en": "Town Meeting Day"
+          }
+        },
+        "3rd monday in August": {
+          "id": "bennington-battle-day",
+          "name": {
+            "en": "Bennington Battle Day"
+          }
+        },
+        "2nd monday in October": {
+          "id": "columbus-day",
+          "name": {
+            "en": "Columbus Day"
+          },
+          "active": [
+            {
+              "to": "2017-09-01"
+            }
+          ]
+        },
+        "2nd monday in October #1": {
+          "id": "indigenous-peoples-day",
+          "name": {
+            "en": "Indigenous Peoples’ Day"
+          },
+          "active": [
+            {
+              "from": "2017-09-01"
+            }
+          ]
+        }
+      }
+    },
+    "VA": {
+      "names": {
+        "en-us": "Virginia"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "george-washington-day",
+          "name": {
+            "en": "George Washington Day"
+          }
+        },
+        "friday before 3rd monday in January prior to 2021": {
+          "id": "lee-jackson-day",
+          "name": {
+            "en": "Lee–Jackson Day"
+          }
+        },
+        "tuesday after 1st monday in November in even years since 2020": {
+          "id": "election-day",
+          "name": {
+            "en-us": "Election Day"
+          }
+        }
+      }
+    },
+    "WA": {
+      "names": {
+        "en-us": "Washington"
+      },
+      "zones": [
+        "America/Los_Angeles"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "presidents-day",
+          "name": {
+            "en": "Presidents’ Day"
+          }
+        }
+      }
+    },
+    "WV": {
+      "names": {
+        "en-us": "West Virginia"
+      },
+      "zones": [
+        "America/New_York"
+      ],
+      "days": {
+        "02-15": {
+          "id": "susan-b-anthony-day",
+          "name": {
+            "en": "Susan B. Anthony Day"
+          }
+        },
+        "3rd monday in February": {
+          "id": "president-s-day",
+          "name": {
+            "en": "President’s Day"
+          }
+        },
+        "06-20": {
+          "id": "west-virginia-day",
+          "name": {
+            "en": "West Virginia Day"
+          }
+        },
+        "4th friday in November": {
+          "id": "lincoln-s-day",
+          "name": {
+            "en": "Lincoln’s Day"
+          }
+        }
+      }
+    },
+    "WI": {
+      "names": {
+        "en-us": "Wisconsin"
+      },
+      "zones": [
+        "America/Chicago"
+      ],
+      "days": {
+        "02-15": {
+          "id": "susan-b-anthony-day",
+          "name": {
+            "en": "Susan B. Anthony Day"
+          }
+        },
+        "2nd tuesday in September": {
+          "id": "primary-election-day",
+          "name": {
+            "en": "Primary Election Day"
+          }
+        },
+        "tuesday after 1st monday in November": {
+          "id": "election-day",
+          "name": {
+            "en": "Election Day"
+          }
+        }
+      }
+    },
+    "WY": {
+      "names": {
+        "en-us": "Wyoming"
+      },
+      "zones": [
+        "America/Denver"
+      ],
+      "days": {
+        "3rd monday in February": {
+          "id": "president-s-day",
+          "name": {
+            "en": "President’s Day"
+          }
+        }
+      }
+    }
+  }
+}

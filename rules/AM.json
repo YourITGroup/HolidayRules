@@ -1,0 +1,414 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "AM",
+  "names": {
+    "hy": "Հայաստան",
+    "en": "Armenia"
+  },
+  "langs": [
+    "hy"
+  ],
+  "zones": [
+    "Asia/Yerevan"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "12-31": {
+      "id": "new-year-s-eve",
+      "name": {
+        "en": "New Year’s Eve",
+        "da": "Nytårsaften",
+        "de": "Silvester",
+        "es": "Fin del Año",
+        "fi": "Uudenvuodenaatto",
+        "fil": "Bisperas ng Bagong Taon",
+        "fo": "Nýggjársaftan",
+        "fr": "Saint-Sylvestre",
+        "hu": "Szilveszter",
+        "hy": "Նոր տարվա գիշեր",
+        "is": "Gamlársdagur",
+        "it": "Ultimo dell’anno",
+        "jp": "大晦日",
+        "lb": "Silvester",
+        "lv": "Vecgada vakars",
+        "nl": "Oudejaarsavond",
+        "no": "Nyttårsaften",
+        "pl": "Sylwester",
+        "pt": "Véspera de Ano Novo",
+        "sv": "nyårsafton",
+        "th": "วันสิ้นปี",
+        "vi": "Đêm giao thừa"
+      }
+    },
+    "01-01 P2D": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "01-03 P3D": {
+      "id": "pre-christmas-holidays",
+      "name": {
+        "en": "Pre-Christmas holidays",
+        "hy": "Նախածննդյան տոներ"
+      }
+    },
+    "01-06": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      }
+    },
+    "01-28": {
+      "id": "army-day",
+      "name": {
+        "en": "Army Day",
+        "hy": "Բանակի օր"
+      }
+    },
+    "02-21": {
+      "id": "mother-language-day",
+      "name": {
+        "en": "Mother Language Day",
+        "hy": "Մայրենի լեզվի օր"
+      },
+      "type": "observance"
+    },
+    "easter -52": {
+      "id": "st-vartan-the-good-work-and-the-duty-days",
+      "name": {
+        "en": "St. Vartan the good work and the duty days",
+        "hy": "Սուրբ Վարդանանց տոն՝ բարի գործի եւ ազգային տուրքի օր"
+      },
+      "type": "observance"
+    },
+    "03-08": {
+      "id": "international-women-s-day",
+      "name": {
+        "en": "International Women’s Day",
+        "az": "Qadınlar günü",
+        "be": "Міжнародны жаночы дзень",
+        "bg": "Ден на жената",
+        "de": "Internationaler Frauentag",
+        "fr": "Journée internationale des femmes",
+        "ge": "ქალთა საერთაშორისო დღე",
+        "hu": "nemzetközi nőnap",
+        "hy": "Կանանց տոն",
+        "kk": "Халықаралық әйелдер күні",
+        "lb": "Internationale Fraendag",
+        "nl": "Internationale Vrouwendag",
+        "no": "Kvinnedagen",
+        "pl": "Dzień Kobiet",
+        "pt": "Dia Internacional da Mulher",
+        "ro": "Ziua Internationala a Femeii",
+        "ru": "Международный женский день",
+        "sl": "Mednarodni dan žena",
+        "uk": "Міжнародний жіночий день",
+        "vi": "Quốc tế Phụ nữ",
+        "zh": "国际妇女节",
+        "ti": "መዓልቲ ኣነስቲ",
+        "es": "Día de la Mujer"
+      }
+    },
+    "04-07": {
+      "id": "motherhood-and-beauty-day",
+      "name": {
+        "en": "Motherhood and Beauty Day",
+        "hy": "Մայրության, գեղեցկության եւ սիրո տոն"
+      },
+      "type": "observance"
+    },
+    "04-24": {
+      "id": "mother-s-day",
+      "name": {
+        "en": "Mother’s Day",
+        "cz": "Den matek",
+        "da": "Mors Dag",
+        "de": "Muttertag",
+        "el": "Γιορτή της μητέρας",
+        "es": "Día de la Madre",
+        "et": "emadepäev",
+        "fi": "Äitienpäivä",
+        "fr": "Fête des Mères",
+        "hr": "Majčin dan",
+        "hu": "anyák napja",
+        "hy": "Ցեղասպանության զոհերի հիշատակի օր",
+        "is": "Mæðradagurinn",
+        "it": "Festa della mamma",
+        "lt": "Motinos diena",
+        "lv": "Mātes diena",
+        "nl": "Moederdag",
+        "no": "Morsdag",
+        "pt": "Dia das Mães",
+        "pl": "Dzień Matki",
+        "ro": "Ziua Mamei",
+        "sq": "Dita e Nënës",
+        "sv": "Mors dag",
+        "vi": "Ngày của mẹ"
+      }
+    },
+    "05-01": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "05-08": {
+      "id": "yerkrapah-day",
+      "name": {
+        "en": "Yerkrapah Day",
+        "hy": "Երկրապահի օր"
+      },
+      "type": "observance"
+    },
+    "05-09": {
+      "id": "victory-and-peace-day",
+      "name": {
+        "en": "Victory and Peace Day",
+        "hy": "Հաղթանակի եւ Խաղաղության տոն"
+      }
+    },
+    "05-28": {
+      "id": "republic-day",
+      "name": {
+        "en": "Republic Day",
+        "hy": "Հանրապետության օր"
+      }
+    },
+    "06-01": {
+      "id": "the-day-of-protection-of-children-rights",
+      "name": {
+        "en": "The day of protection of children rights",
+        "hy": "Երեխաների իրավունքների պաշտպանության օր"
+      },
+      "type": "observance"
+    },
+    "07-05": {
+      "id": "constitution-day",
+      "name": {
+        "en": "Constitution Day",
+        "da": "Grundlovsdag",
+        "de": "Tag der Verfassung",
+        "ca": "Dia de la Constitució",
+        "es": "Día de la Constitución",
+        "fil": "Araw ng Saligang Batas",
+        "fo": "Grundlógardagur",
+        "hy": "Սահմանադրության օր",
+        "jp": "憲法記念日",
+        "ko": "제헌절",
+        "nl": "Dag van de Grondwet",
+        "no": "Grunnlovsdagen",
+        "pt": "Dia da Constituição",
+        "ro": "Ziua Constituției",
+        "sk": "Deň Ústavy",
+        "sq": "Dita e Kushtetutës",
+        "uk": "День Конституції",
+        "vi": "Ngày pháp luật"
+      }
+    },
+    "09-01": {
+      "id": "knowledge-literacy-and-education-day",
+      "name": {
+        "en": "Knowledge, Literacy and Education Day",
+        "hy": "Գիտելիքի, գրի եւ դպրության օր"
+      },
+      "type": "observance"
+    },
+    "09-21": {
+      "id": "independence-day",
+      "name": {
+        "en": "Independence Day",
+        "ar": "عيد الاستقلال",
+        "be": "Дзень Незалежнасці",
+        "bg": "Ден на независимостта",
+        "bs": "Dan nezavisnosti",
+        "de": "Unabhängigkeitstag",
+        "es": "Día de la Independencia",
+        "et": "iseseisvuspäev",
+        "fi": "itsenäisyyspäivä",
+        "fil": "Araw ng Kalayaan",
+        "fr": "Jour de l’Indépendance",
+        "hr": "Dan neovisnosti",
+        "hy": "Անկախության օր",
+        "id": "Hari Ulang Tahun Kemerdekaan Republik Indonesia",
+        "mk": "Ден на независноста",
+        "ms": "Hari Kebangsaan",
+        "mt": "Jum l-Indipendenza",
+        "nl": "Onafhankelijkheidsdag",
+        "pl": "Narodowe Święto Niepodległości",
+        "pt": "Dia da Independência",
+        "ro": "Ziua Independentei",
+        "sq": "Dita e Pavarësisë",
+        "sr": "Дан независности",
+        "sv": "självständighetsdagen",
+        "sw": "Siku ya uhuru",
+        "ti": "መዓልቲ ናጽነት",
+        "uk": "День Незалежності",
+        "vi": "Ngày Độc lập"
+      }
+    },
+    "2nd saturday in October": {
+      "id": "translator-s-day",
+      "name": {
+        "en": "Translator’s Day",
+        "hy": "Թարգմանչաց տոն"
+      },
+      "type": "observance"
+    },
+    "12-07": {
+      "id": "earthquake-remembrance-day",
+      "name": {
+        "en": "Earthquake Remembrance Day",
+        "hy": "Երկրաշարժի զոհերի հիշատակի օր"
+      },
+      "type": "observance"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "UZ",
+  "names": {
+    "uz": "Oʻzbekiston",
+    "ru": "Узбекистан",
+    "en": "Uzbekistan"
+  },
+  "langs": [
+    "uz",
+    "ru"
+  ],
+  "zones": [
+    "Asia/Samarkand",
+    "Asia/Tashkent"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01 and if saturday,sunday then next monday": {
+      "id": "new-year-s-day",
+      "name": {
+        "uz": "Yangi yil bayrami",
+        "ru": "Новый год",
+        "en": "New Year’s Day"
+      },
+      "substitute": true
+    },
+    "03-08 and if saturday,sunday then next monday": {
+      "id": "international-women-s-day",
+      "name": {
+        "uz": "Xalqaro xotin-qizlar kuni",
+        "ru": "Международный женский день",
+        "en": "International Women’s Day"
+      },
+      "substitute": true
+    },
+    "03-21 and if saturday,sunday then next monday": {
+      "id": "nowruz",
+      "name": {
+        "uz": "Navroʻz bayrami",
+        "ru": "Праздник Навруз",
+        "en": "Nowruz"
+      },
+      "substitute": true
+    },
+    "05-09 and if saturday,sunday then next monday": {
+      "id": "day-of-memory-and-honour",
+      "name": {
+        "uz": "Xotira va qadrlash kuni",
+        "ru": "День памяти и почестей",
+        "en": "Day of Memory and Honour"
+      },
+      "substitute": true
+    },
+    "09-01 and if saturday,sunday then next monday": {
+      "id": "independence-day",
+      "name": {
+        "uz": "Mustaqillik kuni",
+        "ru": "День независимости",
+        "en": "Independence Day"
+      },
+      "substitute": true
+    },
+    "10-01 and if saturday,sunday then next monday": {
+      "id": "teachers-and-mentors-day",
+      "name": {
+        "uz": "Oʻqituvchi va murabbiylar kuni",
+        "ru": "День учителя и наставника",
+        "en": "Teachers and Mentors Day"
+      },
+      "substitute": true
+    },
+    "12-08 and if saturday,sunday then next monday": {
+      "id": "constitution-day",
+      "name": {
+        "uz": "Konstitutsiya kuni",
+        "ru": "День Конституции",
+        "en": "Constitution Day"
+      },
+      "substitute": true
+    },
+    "1 Shawwal and if saturday,sunday then next monday": {
+      "id": "eid-al-fitr",
+      "name": {
+        "uz": "Roʻza hayiti",
+        "ru": "Руза хайит",
+        "en": "Eid al-Fitr"
+      },
+      "substitute": true
+    },
+    "10 Dhu al-Hijjah and if saturday,sunday then next monday": {
+      "id": "eid-al-adha",
+      "name": {
+        "uz": "Qurbon hayiti",
+        "ru": "Курбан хайит",
+        "en": "Eid al-Adha"
+      },
+      "substitute": true
+    }
+  }
+}

@@ -1,0 +1,122 @@
+name: Publish registry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'rules/**'
+      - 'schema/**'
+      - 'src/**'
+      - 'tools/HolidayRules.Publish/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+      - name: Install Node tools
+        run: npm ci
+        working-directory: tools
+      - name: Validate rule files against the schema
+        run: node tools/validate.mjs
+      - name: Generate the date-holidays golden files
+        run: node tools/conformance/generate.mjs --out artifacts/golden --from 2000 --to 2050
+      - name: Test, including conformance
+        run: dotnet test -c Release
+        env:
+          HOLIDAYRULES_GOLDEN: artifacts/golden
+      - name: Compute the registry version
+        id: version
+        env:
+          DATA_PRERELEASE: ${{ vars.DATA_PRERELEASE }}
+        run: |
+          VERSION=$(date -u +%Y.%-m.%-d).${{ github.run_number }}
+          if [ "$DATA_PRERELEASE" = "true" ]; then VERSION="$VERSION-preview"; fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+      - name: Build the site
+        run: dotnet run --project tools/HolidayRules.Publish -c Release -- --rules rules --out site --version "${{ steps.version.outputs.version }}"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - name: Pack the data package
+        run: dotnet pack src/HolidayRules.Data -c Release -p:PackageVersion="${{ steps.version.outputs.version }}" -o artifacts/nupkg
+      - uses: actions/upload-artifact@v7
+        with:
+          name: data-package
+          path: artifacts/nupkg/*.nupkg
+          if-no-files-found: error
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
+
+  nuget:
+    needs: [build, deploy]
+    # Skipped until the NUGET_USER variable (and the nuget.org trusted publishing policy) exists.
+    if: vars.NUGET_USER != ''
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/download-artifact@v8
+        with:
+          name: data-package
+          path: artifacts/nupkg
+      - name: Log in to nuget.org
+        id: login
+        uses: NuGet/login@v1
+        with:
+          user: ${{ vars.NUGET_USER }}
+      - name: Push the data package
+        run: dotnet nuget push "artifacts/nupkg/*.nupkg" --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json --skip-duplicate
+        env:
+          NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
+
+  tag:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tag the release
+        env:
+          TAG: data-v${{ needs.build.outputs.version }}
+        run: |
+          if git ls-remote --exit-code --tags origin "refs/tags/$TAG" >/dev/null; then
+            echo "$TAG already exists; nothing to do"
+          else
+            git tag "$TAG"
+            git push origin "refs/tags/$TAG"
+          fi

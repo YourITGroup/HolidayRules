@@ -1,0 +1,351 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "MA",
+  "names": {
+    "ar": "المملكة المغربية",
+    "fr": "Royaume du Maroc",
+    "en": "Kingdom of Morocco"
+  },
+  "langs": [
+    "ar",
+    "ber",
+    "fr"
+  ],
+  "zones": [
+    "Africa/Casablanca"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "رأس السنة الميلادية",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "01-11": {
+      "id": "proclamation-of-independence-day",
+      "name": {
+        "fr": "Manifeste de l'indépendance",
+        "ar": "ذكرى تقديم وثيقة الاستقلال",
+        "en": "Proclamation of Independence Day"
+      }
+    },
+    "01-14 since 2024": {
+      "id": "amazigh-new-year",
+      "name": {
+        "fr": "Nouvel An amazigh",
+        "ar": "رأس السنة الأمازيغية",
+        "en": "Amazigh New Year"
+      }
+    },
+    "05-01": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "عيد الشغل",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "07-30": {
+      "id": "throne-day",
+      "name": {
+        "fr": "Fête du trône",
+        "ar": "عيد العرش",
+        "en": "Throne Day"
+      }
+    },
+    "08-14": {
+      "id": "oued-ed-dahab-day",
+      "name": {
+        "fr": "Allégeance Oued Eddahab",
+        "ar": "ذكرى استرجاع إقليم وادي الذهب",
+        "en": "Oued Ed-Dahab Day"
+      }
+    },
+    "08-20": {
+      "id": "revolution-day",
+      "name": {
+        "fr": "Révolution du Roi et du Peuple",
+        "ar": "ذكرى ثورة الملك والشعب",
+        "en": "Revolution Day"
+      }
+    },
+    "08-21": {
+      "id": "youth-day",
+      "name": {
+        "fr": "Fête de la jeunesse",
+        "ar": "عيد الشباب",
+        "en": "Youth Day"
+      }
+    },
+    "10-31 since 2026": {
+      "id": "unity-day",
+      "name": {
+        "fr": "Fête de l'Unité",
+        "ar": "عيد الوحدة",
+        "en": "Unity Day"
+      }
+    },
+    "11-06": {
+      "id": "green-march-day",
+      "name": {
+        "fr": "Marche verte",
+        "ar": "ذكرى المسيرة الخضراء",
+        "en": "Green March Day"
+      }
+    },
+    "11-18": {
+      "id": "independence-day",
+      "name": {
+        "en": "Independence Day",
+        "ar": "عيد الاستقلال",
+        "be": "Дзень Незалежнасці",
+        "bg": "Ден на независимостта",
+        "bs": "Dan nezavisnosti",
+        "de": "Unabhängigkeitstag",
+        "es": "Día de la Independencia",
+        "et": "iseseisvuspäev",
+        "fi": "itsenäisyyspäivä",
+        "fil": "Araw ng Kalayaan",
+        "fr": "Fête de l'indépendance",
+        "hr": "Dan neovisnosti",
+        "hy": "Անկախության օր",
+        "id": "Hari Ulang Tahun Kemerdekaan Republik Indonesia",
+        "mk": "Ден на независноста",
+        "ms": "Hari Kebangsaan",
+        "mt": "Jum l-Indipendenza",
+        "nl": "Onafhankelijkheidsdag",
+        "pl": "Narodowe Święto Niepodległości",
+        "pt": "Dia da Independência",
+        "ro": "Ziua Independentei",
+        "sq": "Dita e Pavarësisë",
+        "sr": "Дан независности",
+        "sv": "självständighetsdagen",
+        "sw": "Siku ya uhuru",
+        "ti": "መዓልቲ ናጽነት",
+        "uk": "День Незалежності",
+        "vi": "Ngày Độc lập"
+      }
+    },
+    "1 Muharram": {
+      "id": "islamic-new-year",
+      "name": {
+        "en": "Islamic New Year",
+        "ar": "فاتح محرم",
+        "bs": "Nova hidžretska godina",
+        "fil": "Unang Araw ng Muharram",
+        "fr": "Jour de l'an hégire",
+        "hr": "Nova hidžretska godina",
+        "id": "Tahun Baru Islam",
+        "ms": "Awal Muharram",
+        "nl": "Islamitisch Nieuwjaar",
+        "sq": "Viti i Ri hixhri"
+      },
+      "disable": [
+        "2021-08-09",
+        "2025-06-26",
+        "2026-06-16"
+      ],
+      "enable": [
+        "2021-08-10",
+        "2025-06-27",
+        "2026-06-17"
+      ]
+    },
+    "12 Rabi al-awwal": {
+      "id": "birthday-of-muhammad-mawlid",
+      "name": {
+        "en": "Birthday of Muhammad (Mawlid)",
+        "am": "መውሊድ",
+        "ar": "عيد المولد النبوي",
+        "bn": "ঈদে মিলাদুন্নবী",
+        "bs": "Mevlud",
+        "fr": "Aïd Al-Mawlid Annabawi",
+        "id": "Maulid Nabi Muhammad",
+        "ms": "Hari Keputeraan Nabi Muhammad S.A.W.",
+        "nl": "Geboortedag Mohammed (Mawlid an-Nabi)",
+        "sq": "Mevludi"
+      },
+      "disable": [
+        "2021-10-18",
+        "2022-10-08",
+        "2023-09-27",
+        "2024-09-15",
+        "2025-09-04"
+      ],
+      "enable": [
+        "2021-10-19",
+        "2022-10-09",
+        "2023-09-28",
+        "2024-09-16",
+        "2025-09-05"
+      ]
+    },
+    "1 Shawwal": {
+      "id": "end-of-ramadan-eid-al-fitr",
+      "name": {
+        "en": "End of Ramadan (Eid al-Fitr)",
+        "am": "ዒድ አል ፈጥር",
+        "ar": "عيد الفطر",
+        "az": "Ramazan Bayramı",
+        "bn": "ঈদুল ফিতর",
+        "bs": "Ramazanski bajram",
+        "de": "Zuckerfest",
+        "es": "Fiesta del Eid Fitr",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻓﻄﺮ",
+        "fil": "Pagwawakas ng Ramadan",
+        "fr": "Aïd Al-Fitr",
+        "hr": "Ramazanski bajram",
+        "id": "Hari Raya Idul Fitri",
+        "nl": "Suikerfeest (Eid al-Fitr)",
+        "mk": "Рамазан Бајрам",
+        "ms": "Hari Raya Aidil Fitri",
+        "sq": "Fitër Bajrami",
+        "tr": "Ramazan Bayramı",
+        "sr": "Рамазански Бајрам",
+        "sw": "Idd-ul-Fitr"
+      },
+      "disable": [
+        "2023-04-21",
+        "2025-03-30"
+      ],
+      "enable": [
+        "2023-04-22",
+        "2025-03-31"
+      ]
+    },
+    "10 Dhu al-Hijjah": {
+      "id": "feast-of-the-sacrifice-eid-al-adha",
+      "name": {
+        "en": "Feast of the Sacrifice (Eid al-Adha)",
+        "am": "ዒድ አል አድሐ",
+        "ar": "عيد الأضحى",
+        "az": "Qurban Bayramı",
+        "bn": "ঈদুল আযহা",
+        "bs": "Kurbanski bajram",
+        "de": "Opferfest",
+        "es": "Fiesta del Sacrificio-Aid Al Adha",
+        "fa": "ﻋﯿﺪ ﺳﻌﯿﺪ ﻗﺮﺑﺎن",
+        "fil": "Eidul Adha",
+        "fr": "Aïd Al-Adha",
+        "hr": "Kurban-bajram",
+        "id": "Hari Raya Idul Adha",
+        "nl": "Offerfeest (Eid Al-Adha)",
+        "mk": "Курбан Бајрам",
+        "ms": "Hari Raya Haji",
+        "sq": "Kurban Bajrami",
+        "tr": "Kurban Bayramı",
+        "sr": "Курбански Бајрам",
+        "sw": "Idd-ul-Azha"
+      },
+      "disable": [
+        "2021-07-20",
+        "2022-07-09",
+        "2023-06-28",
+        "2024-06-16",
+        "2025-06-06"
+      ],
+      "enable": [
+        "2021-07-21",
+        "2022-07-10",
+        "2023-06-29",
+        "2024-06-17",
+        "2025-06-07"
+      ]
+    }
+  }
+}

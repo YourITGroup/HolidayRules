@@ -1,0 +1,1436 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "CN",
+  "names": {
+    "en": "China",
+    "zh": "中华人民共和国"
+  },
+  "langs": [
+    "zh",
+    "en"
+  ],
+  "zones": [
+    "Asia/Shanghai",
+    "Asia/Urumqi"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "03-08 12:00": {
+      "id": "international-women-s-day",
+      "name": {
+        "en": "International Women’s Day",
+        "az": "Qadınlar günü",
+        "be": "Міжнародны жаночы дзень",
+        "bg": "Ден на жената",
+        "de": "Internationaler Frauentag",
+        "fr": "Journée internationale des femmes",
+        "ge": "ქალთა საერთაშორისო დღე",
+        "hu": "nemzetközi nőnap",
+        "hy": "Կանանց տոն",
+        "kk": "Халықаралық әйелдер күні",
+        "lb": "Internationale Fraendag",
+        "nl": "Internationale Vrouwendag",
+        "no": "Kvinnedagen",
+        "pl": "Dzień Kobiet",
+        "pt": "Dia Internacional da Mulher",
+        "ro": "Ziua Internationala a Femeii",
+        "ru": "Международный женский день",
+        "sl": "Mednarodni dan žena",
+        "uk": "Міжнародний жіночий день",
+        "vi": "Quốc tế Phụ nữ",
+        "zh": "国际妇女节",
+        "ti": "መዓልቲ ኣነስቲ",
+        "es": "Día de la Mujer"
+      },
+      "note": "Women"
+    },
+    "05-01": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "05-02": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      },
+      "active": [
+        {
+          "from": "2025-01-01"
+        }
+      ]
+    },
+    "05-04 12:00": {
+      "id": "youth-day",
+      "name": {
+        "en": "Youth Day",
+        "zh": "青年节"
+      },
+      "note": "Youth from the age of 14 to 28"
+    },
+    "06-01": {
+      "id": "children-s-day",
+      "name": {
+        "en": "Children’s Day",
+        "zh": "儿童节"
+      },
+      "note": "Children below the age of 14"
+    },
+    "08-01 12:00": {
+      "id": "army-day",
+      "name": {
+        "en": "Army Day",
+        "zh": "建军节"
+      },
+      "note": "Military personnel in active service"
+    },
+    "10-01": {
+      "id": "national-day",
+      "name": {
+        "en": "National Day",
+        "zh": "国庆节"
+      }
+    },
+    "10-02": {
+      "id": "national-day",
+      "name": {
+        "en": "National Day",
+        "zh": "国庆节"
+      }
+    },
+    "10-03": {
+      "id": "national-day",
+      "name": {
+        "en": "National Day",
+        "zh": "国庆节"
+      }
+    },
+    "chinese 01-0-00": {
+      "id": "chinese-new-year-s-eve",
+      "name": {
+        "en": "Chinese New Year's Eve",
+        "zh": "除夕"
+      },
+      "active": [
+        {
+          "from": "2008-01-01",
+          "to": "2014-01-01"
+        },
+        {
+          "from": "2025-01-01"
+        }
+      ],
+      "note": "Part of the Spring Festival"
+    },
+    "chinese 01-0-00 #1": {
+      "id": "chinese-new-year-s-eve",
+      "name": {
+        "en": "Chinese New Year's Eve",
+        "zh": "除夕"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2014-01-01",
+          "to": "2025-01-01"
+        }
+      ],
+      "note": "Part of the Spring Festival; not a day off"
+    },
+    "chinese 01-0-01": {
+      "id": "spring-festival",
+      "name": {
+        "en": "Spring Festival",
+        "zh": "春节"
+      }
+    },
+    "chinese 01-0-02": {
+      "id": "spring-festival",
+      "name": {
+        "en": "Spring Festival",
+        "zh": "春节"
+      }
+    },
+    "chinese 01-0-03": {
+      "id": "spring-festival",
+      "name": {
+        "en": "Spring Festival",
+        "zh": "春节"
+      },
+      "active": [
+        {
+          "to": "2008-01-01"
+        },
+        {
+          "from": "2014-01-01"
+        }
+      ]
+    },
+    "chinese 5-01 solarterm": {
+      "id": "qingming-festival",
+      "name": {
+        "en": "Qingming Festival",
+        "zh": "清明节"
+      }
+    },
+    "chinese 05-0-05": {
+      "id": "dragon-boat-festival",
+      "name": {
+        "en": "Dragon Boat Festival",
+        "zh": "端午节"
+      }
+    },
+    "chinese 08-0-15": {
+      "id": "mid-autumn-festival",
+      "name": {
+        "en": "Mid-Autumn Festival",
+        "zh": "中秋节"
+      }
+    },
+    "01-10": {
+      "id": "chinese-people-s-police-day",
+      "name": {
+        "en": "Chinese People's Police Day",
+        "zh": "中国人民警察节"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2021-01-01"
+        }
+      ],
+      "note": "State Council approval 2020 (国函〔2020〕98号); not a day off"
+    },
+    "02-07": {
+      "id": "february-7th-memorial-day",
+      "name": {
+        "en": "February 7th Memorial Day",
+        "zh": "二七纪念日"
+      },
+      "type": "observance",
+      "note": "京汉铁路工人大罢工纪念日; 放假办法第五条; not a day off"
+    },
+    "03-12": {
+      "id": "national-tree-planting-day",
+      "name": {
+        "en": "National Tree Planting Day",
+        "zh": "植树节"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "1979-01-01"
+        }
+      ],
+      "note": "NPC Standing Committee resolution 1979; 放假办法第五条; not a day off"
+    },
+    "04-15": {
+      "id": "national-security-education-day",
+      "name": {
+        "en": "National Security Education Day",
+        "zh": "全民国家安全教育日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2016-01-01"
+        }
+      ],
+      "note": "National Security Law, Art. 14; not a day off"
+    },
+    "04-24": {
+      "id": "china-space-day",
+      "name": {
+        "en": "China Space Day",
+        "zh": "中国航天日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2016-01-01"
+        }
+      ],
+      "note": "State Council approval 2016 (国函〔2016〕50号); not a day off"
+    },
+    "05-10": {
+      "id": "china-brand-day",
+      "name": {
+        "en": "China Brand Day",
+        "zh": "中国品牌日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2017-01-01"
+        }
+      ],
+      "note": "State Council approval 2017 (国函〔2017〕51号); not a day off"
+    },
+    "05-12": {
+      "id": "nurses-day",
+      "name": {
+        "en": "Nurses' Day",
+        "zh": "护士节"
+      },
+      "type": "observance",
+      "note": "International Nurses Day; 放假办法第五条; not a day off"
+    },
+    "05-12 #1": {
+      "id": "national-disaster-prevention-and-reduction-day",
+      "name": {
+        "en": "National Disaster Prevention and Reduction Day",
+        "zh": "全国防灾减灾日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2009-01-01"
+        }
+      ],
+      "note": "State Council approval 2009; not a day off"
+    },
+    "05-19": {
+      "id": "china-tourism-day",
+      "name": {
+        "en": "China Tourism Day",
+        "zh": "中国旅游日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2011-01-01"
+        }
+      ],
+      "note": "State Council approval 2011; not a day off"
+    },
+    "05-30": {
+      "id": "may-30th-movement-memorial-day",
+      "name": {
+        "en": "May 30th Movement Memorial Day",
+        "zh": "五卅纪念日"
+      },
+      "type": "observance",
+      "note": "五卅运动纪念日; 放假办法第五条; not a day off"
+    },
+    "05-30 #1": {
+      "id": "national-science-and-technology-workers-day",
+      "name": {
+        "en": "National Science and Technology Workers' Day",
+        "zh": "全国科技工作者日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2017-01-01"
+        }
+      ],
+      "note": "State Council approval 2016 (国函〔2016〕194号); not a day off"
+    },
+    "06-25": {
+      "id": "national-land-day",
+      "name": {
+        "en": "National Land Day",
+        "zh": "全国土地日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "1991-01-01"
+        }
+      ],
+      "note": "State Council decision 1991; not a day off"
+    },
+    "07-01": {
+      "id": "anniversary-of-the-founding-of-the-communist-party-of-china",
+      "name": {
+        "en": "Anniversary of the Founding of the Communist Party of China",
+        "zh": "建党纪念日"
+      },
+      "type": "observance",
+      "note": "Established by the CPC Central Committee in 1941; not a statutory holiday"
+    },
+    "07-07": {
+      "id": "july-7th-incident-memorial-day",
+      "name": {
+        "en": "July 7th Incident Memorial Day",
+        "zh": "七七抗战纪念日"
+      },
+      "type": "observance",
+      "note": "全民族抗战爆发纪念日; 放假办法第五条; not a day off"
+    },
+    "07-11": {
+      "id": "china-maritime-day",
+      "name": {
+        "en": "China Maritime Day",
+        "zh": "中国航海日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2005-01-01"
+        }
+      ],
+      "note": "State Council approval 2005 (国函〔2005〕34号); not a day off"
+    },
+    "08-08": {
+      "id": "national-fitness-day",
+      "name": {
+        "en": "National Fitness Day",
+        "zh": "全民健身日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2009-01-01"
+        }
+      ],
+      "note": "State Council approval 2009; not a day off"
+    },
+    "08-15": {
+      "id": "national-ecology-day",
+      "name": {
+        "en": "National Ecology Day",
+        "zh": "全国生态日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2023-01-01"
+        }
+      ],
+      "note": "NPC Standing Committee decision 2023; not a day off"
+    },
+    "08-19": {
+      "id": "chinese-doctors-day",
+      "name": {
+        "en": "Chinese Doctors' Day",
+        "zh": "中国医师节"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2018-01-01"
+        }
+      ],
+      "note": "State Council approval 2017 (国函〔2017〕136号); not a day off"
+    },
+    "09-03": {
+      "id": "victory-day-of-the-chinese-people-s-war-of-resistance-against-japanese-aggression",
+      "name": {
+        "en": "Victory Day of the Chinese People's War of Resistance Against Japanese Aggression",
+        "zh": "中国人民抗日战争胜利纪念日"
+      },
+      "type": "observance",
+      "note": "NPC Standing Committee decision 2014; 放假办法第五条; not a day off"
+    },
+    "09-05": {
+      "id": "china-charity-day",
+      "name": {
+        "en": "China Charity Day",
+        "zh": "中华慈善日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2016-01-01"
+        }
+      ],
+      "note": "Charity Law, Art. 7; not a day off"
+    },
+    "09-10": {
+      "id": "teachers-day",
+      "name": {
+        "en": "Teachers' Day",
+        "zh": "教师节"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "1985-01-01"
+        }
+      ],
+      "note": "NPC Standing Committee decision 1985; 放假办法第五条; not a day off"
+    },
+    "09-18": {
+      "id": "september-18th-incident-memorial-day",
+      "name": {
+        "en": "September 18th Incident Memorial Day",
+        "zh": "九一八纪念日"
+      },
+      "type": "observance",
+      "note": "放假办法第五条; not a day off"
+    },
+    "09-30": {
+      "id": "martyrs-day",
+      "name": {
+        "en": "Martyrs' Day",
+        "zh": "烈士纪念日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2014-01-01"
+        }
+      ],
+      "note": "NPC Standing Committee decision 2014; not a day off"
+    },
+    "10-17": {
+      "id": "national-poverty-relief-day",
+      "name": {
+        "en": "National Poverty Relief Day",
+        "zh": "国家扶贫日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2014-01-01"
+        }
+      ],
+      "note": "State Council decision 2014; not a day off"
+    },
+    "11-08": {
+      "id": "journalists-day",
+      "name": {
+        "en": "Journalists' Day",
+        "zh": "记者节"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2000-01-01"
+        }
+      ],
+      "note": "State Council approval 2000; 放假办法第五条; not a day off"
+    },
+    "12-02": {
+      "id": "national-traffic-safety-day",
+      "name": {
+        "en": "National Traffic Safety Day",
+        "zh": "全国交通安全日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2012-01-01"
+        }
+      ],
+      "note": "State Council approval 2012 (国函〔2012〕195号); not a day off"
+    },
+    "12-04": {
+      "id": "national-constitution-day",
+      "name": {
+        "en": "National Constitution Day",
+        "zh": "国家宪法日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2014-01-01"
+        }
+      ],
+      "note": "NPC Standing Committee decision 2014; not a day off"
+    },
+    "12-13": {
+      "id": "national-memorial-day-for-nanjing-massacre-victims",
+      "name": {
+        "en": "National Memorial Day for Nanjing Massacre Victims",
+        "zh": "南京大屠杀死难者国家公祭日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2014-01-01"
+        }
+      ],
+      "note": "NPC Standing Committee decision 2014; not a day off"
+    },
+    "3rd Sunday in May": {
+      "id": "national-day-for-helping-the-disabled",
+      "name": {
+        "en": "National Day for Helping the Disabled",
+        "zh": "全国助残日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "1991-01-01"
+        }
+      ],
+      "note": "Law on the Protection of Persons with Disabilities, Art. 14; not a day off"
+    },
+    "3rd Saturday in September": {
+      "id": "national-defense-education-day",
+      "name": {
+        "en": "National Defense Education Day",
+        "zh": "全民国防教育日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2001-01-01"
+        }
+      ],
+      "note": "NPC Standing Committee decision 2001; not a day off"
+    },
+    "2nd Saturday in June": {
+      "id": "cultural-and-natural-heritage-day",
+      "name": {
+        "en": "Cultural and Natural Heritage Day",
+        "zh": "文化和自然遗产日"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2006-01-01"
+        }
+      ],
+      "note": "State Council 2006; renamed in 2017; not a day off"
+    },
+    "chinese 01-0-15": {
+      "id": "lantern-festival",
+      "name": {
+        "en": "Lantern Festival",
+        "zh": "元宵节"
+      },
+      "type": "observance",
+      "note": "National ICH list (2008, Ⅹ-71); not a day off"
+    },
+    "chinese 02-0-02": {
+      "id": "dragon-head-raising-festival",
+      "name": {
+        "en": "Dragon Head-raising Festival",
+        "zh": "龙抬头"
+      },
+      "type": "observance",
+      "note": "Folk festival; not yet on the national ICH list"
+    },
+    "chinese 03-0-03": {
+      "id": "shangsi-festival",
+      "name": {
+        "en": "Shangsi Festival",
+        "zh": "上巳节"
+      },
+      "type": "observance",
+      "note": "Folk festival; national ICH item is \"March 3\" of ethnic groups; Han Shangsi is not separately listed"
+    },
+    "chinese 07-0-07": {
+      "id": "qixi-festival",
+      "name": {
+        "en": "Qixi Festival",
+        "zh": "七夕节"
+      },
+      "type": "observance",
+      "note": "National ICH list (2006, Ⅹ-4); not a day off"
+    },
+    "chinese 07-0-15": {
+      "id": "zhongyuan-festival",
+      "name": {
+        "en": "Zhongyuan Festival",
+        "zh": "中元节"
+      },
+      "type": "observance",
+      "note": "National ICH list (2008, Ⅹ-122); not a day off"
+    },
+    "chinese 09-0-09": {
+      "id": "chongyang-festival",
+      "name": {
+        "en": "Chongyang Festival",
+        "zh": "重阳节"
+      },
+      "type": "observance",
+      "note": "National ICH list (2006, Ⅹ-6); also Senior Citizens' Day since 2013; not a day off"
+    },
+    "chinese 10-0-01": {
+      "id": "winter-clothing-festival",
+      "name": {
+        "en": "Winter Clothing Festival",
+        "zh": "寒衣节"
+      },
+      "type": "observance",
+      "note": "Folk festival; not yet on the national ICH list"
+    },
+    "chinese 10-0-15": {
+      "id": "xiayuan-festival",
+      "name": {
+        "en": "Xiayuan Festival",
+        "zh": "下元节"
+      },
+      "type": "observance",
+      "note": "Folk festival; not yet on the national ICH list"
+    },
+    "chinese 12-0-08": {
+      "id": "laba-festival",
+      "name": {
+        "en": "Laba Festival",
+        "zh": "腊八节"
+      },
+      "type": "observance",
+      "note": "National ICH \"Laba Festival customs\" (2021, Ⅹ-174); not a day off"
+    },
+    "chinese 12-0-23": {
+      "id": "little-new-year",
+      "name": {
+        "en": "Little New Year",
+        "zh": "小年"
+      },
+      "type": "observance",
+      "note": "North China on the 23rd, South China often on the 24th; not yet on the national ICH list"
+    },
+    "chinese 1-01 solarterm": {
+      "id": "start-of-spring",
+      "name": {
+        "en": "Start of Spring",
+        "zh": "立春"
+      },
+      "type": "observance"
+    },
+    "chinese 2-01 solarterm": {
+      "id": "rain-water",
+      "name": {
+        "en": "Rain Water",
+        "zh": "雨水"
+      },
+      "type": "observance"
+    },
+    "chinese 3-01 solarterm": {
+      "id": "awakening-of-insects",
+      "name": {
+        "en": "Awakening of Insects",
+        "zh": "惊蛰"
+      },
+      "type": "observance"
+    },
+    "chinese 4-01 solarterm": {
+      "id": "spring-equinox",
+      "name": {
+        "en": "Spring Equinox",
+        "zh": "春分"
+      },
+      "type": "observance"
+    },
+    "chinese 6-01 solarterm": {
+      "id": "grain-rain",
+      "name": {
+        "en": "Grain Rain",
+        "zh": "谷雨"
+      },
+      "type": "observance"
+    },
+    "chinese 7-01 solarterm": {
+      "id": "start-of-summer",
+      "name": {
+        "en": "Start of Summer",
+        "zh": "立夏"
+      },
+      "type": "observance"
+    },
+    "chinese 8-01 solarterm": {
+      "id": "grain-full",
+      "name": {
+        "en": "Grain Full",
+        "zh": "小满"
+      },
+      "type": "observance"
+    },
+    "chinese 9-01 solarterm": {
+      "id": "grain-in-ear",
+      "name": {
+        "en": "Grain in Ear",
+        "zh": "芒种"
+      },
+      "type": "observance"
+    },
+    "chinese 10-01 solarterm": {
+      "id": "summer-solstice",
+      "name": {
+        "en": "Summer Solstice",
+        "zh": "夏至"
+      },
+      "type": "observance"
+    },
+    "chinese 11-01 solarterm": {
+      "id": "minor-heat",
+      "name": {
+        "en": "Minor Heat",
+        "zh": "小暑"
+      },
+      "type": "observance"
+    },
+    "chinese 12-01 solarterm": {
+      "id": "major-heat",
+      "name": {
+        "en": "Major Heat",
+        "zh": "大暑"
+      },
+      "type": "observance"
+    },
+    "chinese 13-01 solarterm": {
+      "id": "start-of-autumn",
+      "name": {
+        "en": "Start of Autumn",
+        "zh": "立秋"
+      },
+      "type": "observance"
+    },
+    "chinese 14-01 solarterm": {
+      "id": "end-of-heat",
+      "name": {
+        "en": "End of Heat",
+        "zh": "处暑"
+      },
+      "type": "observance"
+    },
+    "chinese 15-01 solarterm": {
+      "id": "white-dew",
+      "name": {
+        "en": "White Dew",
+        "zh": "白露"
+      },
+      "type": "observance"
+    },
+    "chinese 16-01 solarterm": {
+      "id": "autumn-equinox",
+      "name": {
+        "en": "Autumn Equinox",
+        "zh": "秋分"
+      },
+      "type": "observance"
+    },
+    "chinese 16-01 solarterm #1": {
+      "id": "chinese-farmers-harvest-festival",
+      "name": {
+        "en": "Chinese Farmers' Harvest Festival",
+        "zh": "中国农民丰收节"
+      },
+      "type": "observance",
+      "active": [
+        {
+          "from": "2018-01-01"
+        }
+      ],
+      "note": "State Council approval 2018; not a day off"
+    },
+    "chinese 17-01 solarterm": {
+      "id": "cold-dew",
+      "name": {
+        "en": "Cold Dew",
+        "zh": "寒露"
+      },
+      "type": "observance"
+    },
+    "chinese 18-01 solarterm": {
+      "id": "frost-s-descent",
+      "name": {
+        "en": "Frost's Descent",
+        "zh": "霜降"
+      },
+      "type": "observance"
+    },
+    "chinese 19-01 solarterm": {
+      "id": "start-of-winter",
+      "name": {
+        "en": "Start of Winter",
+        "zh": "立冬"
+      },
+      "type": "observance"
+    },
+    "chinese 20-01 solarterm": {
+      "id": "minor-snow",
+      "name": {
+        "en": "Minor Snow",
+        "zh": "小雪"
+      },
+      "type": "observance"
+    },
+    "chinese 21-01 solarterm": {
+      "id": "major-snow",
+      "name": {
+        "en": "Major Snow",
+        "zh": "大雪"
+      },
+      "type": "observance"
+    },
+    "chinese 22-01 solarterm": {
+      "id": "winter-solstice",
+      "name": {
+        "en": "Winter Solstice",
+        "zh": "冬至"
+      },
+      "type": "observance",
+      "note": "Traditional festival in many regions"
+    },
+    "chinese 23-01 solarterm": {
+      "id": "minor-cold",
+      "name": {
+        "en": "Minor Cold",
+        "zh": "小寒"
+      },
+      "type": "observance"
+    },
+    "chinese 24-01 solarterm": {
+      "id": "major-cold",
+      "name": {
+        "en": "Major Cold",
+        "zh": "大寒"
+      },
+      "type": "observance"
+    },
+    "2021-01-02": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "2021-01-03": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "2021-02-14": {
+      "id": "spring-festival",
+      "name": {
+        "en": "Spring Festival",
+        "zh": "春节"
+      },
+      "note": "Work on Sun February 7 and Sat February 20."
+    },
+    "2021-02-15": {
+      "id": "spring-festival",
+      "name": {
+        "en": "Spring Festival",
+        "zh": "春节"
+      }
+    },
+    "2021-02-16": {
+      "id": "spring-festival",
+      "name": {
+        "en": "Spring Festival",
+        "zh": "春节"
+      }
+    },
+    "2021-02-17": {
+      "id": "spring-festival",
+      "name": {
+        "en": "Spring Festival",
+        "zh": "春节"
+      }
+    },
+    "2021-04-03": {
+      "id": "qingming-festival",
+      "name": {
+        "en": "Qingming Festival",
+        "zh": "清明节"
+      }
+    },
+    "2021-04-05": {
+      "id": "qingming-festival",
+      "name": {
+        "en": "Qingming Festival",
+        "zh": "清明节"
+      }
+    },
+    "2021-05-02": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      },
+      "note": "Work on Sun April 25 and Sat May 8."
+    },
+    "2021-05-03": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "2021-05-04": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "2021-05-05": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "2021-06-12": {
+      "id": "dragon-boat-festival",
+      "name": {
+        "en": "Dragon Boat Festival",
+        "zh": "端午节"
+      }
+    },
+    "2021-06-13": {
+      "id": "dragon-boat-festival",
+      "name": {
+        "en": "Dragon Boat Festival",
+        "zh": "端午节"
+      }
+    },
+    "2021-09-19": {
+      "id": "mid-autumn-festival",
+      "name": {
+        "en": "Mid-Autumn Festival",
+        "zh": "中秋节"
+      },
+      "note": "Work on Sat September 18."
+    },
+    "2021-09-20": {
+      "id": "mid-autumn-festival",
+      "name": {
+        "en": "Mid-Autumn Festival",
+        "zh": "中秋节"
+      }
+    },
+    "2021-10-04": {
+      "id": "national-day",
+      "name": {
+        "en": "National Day",
+        "zh": "国庆节"
+      },
+      "note": "Work on Sun September 26 and Sat October 9."
+    },
+    "2021-10-05": {
+      "id": "national-day",
+      "name": {
+        "en": "National Day",
+        "zh": "国庆节"
+      }
+    },
+    "2021-10-06": {
+      "id": "national-day",
+      "name": {
+        "en": "National Day",
+        "zh": "国庆节"
+      }
+    },
+    "2021-10-07": {
+      "id": "national-day",
+      "name": {
+        "en": "National Day",
+        "zh": "国庆节"
+      }
+    }
+  }
+}

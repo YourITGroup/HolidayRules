@@ -1,0 +1,10 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 2,
+  "code": "XB",
+  "names": { "en": "Example B" },
+  "langs": ["en"],
+  "days": {
+    "01-01": { "id": "new-years-day", "name": { "en": "New Year's Day" } }
+  }
+}

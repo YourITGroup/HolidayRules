@@ -1,0 +1,843 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "NZ",
+  "names": {
+    "en": "New Zealand",
+    "mi": "Aotearoa"
+  },
+  "langs": [
+    "en",
+    "mi"
+  ],
+  "zones": [
+    "Pacific/Auckland",
+    "Pacific/Chatham"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01 and if saturday then next monday if sunday then next tuesday": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      },
+      "substitute": true
+    },
+    "01-02 and if saturday then next monday if sunday then next tuesday": {
+      "id": "day-after-new-year-s-day",
+      "name": {
+        "en": "Day after New Year’s Day"
+      },
+      "substitute": true
+    },
+    "02-06 and if saturday,sunday then next monday": {
+      "id": "waitangi-day",
+      "name": {
+        "en": "Waitangi Day"
+      },
+      "substitute": true
+    },
+    "easter -2": {
+      "id": "good-friday",
+      "name": {
+        "en": "Good Friday",
+        "am": "ስቅለት",
+        "bg": "Разпети петък",
+        "bs": "Dobar petak",
+        "cz": "Velký pátek",
+        "da": "Langfredag",
+        "de": "Karfreitag",
+        "es": "Viernes Santo",
+        "fi": "pitkäperjantai",
+        "fil": "Biyernes Santo",
+        "fo": "Langafríggjadagur",
+        "fr": "Vendredi saint",
+        "el": "Μεγάλη Παρασκευή",
+        "et": "suur reede",
+        "ge": "წითელი პარასკევი",
+        "hi": "गुड फ्राइडे",
+        "hr": "Veliki petak",
+        "hu": "nagypéntek",
+        "id": "Wafat Yesus Kristus",
+        "it": "Venerdì santo",
+        "is": "Föstudagurinn langi",
+        "kl": "tallimanngornersuaq",
+        "lb": "Karfreideg",
+        "lv": "Lielā Piektdiena",
+        "ms": "Jumat Agung",
+        "mt": "Il-Ġimgħa l-Kbira",
+        "nl": "Goede Vrijdag",
+        "no": "Langfredag",
+        "pap": "Diabierna Santo",
+        "pl": "Wielki Piątek",
+        "pt": "Sexta-Feira Santa",
+        "ro": "Vinerea Mare",
+        "sk": "Veľký piatok",
+        "sq": "E Premtja e Madhe",
+        "sr": "Католички Велики петак",
+        "sv": "långfredagen",
+        "sw": "Ijumaa Kuu",
+        "ta": "புனித வெள்ளி",
+        "vi": "Thứ sáu Tuần Thánh",
+        "zh": "耶穌受難節"
+      }
+    },
+    "easter": {
+      "id": "easter-sunday",
+      "name": {
+        "en": "Easter Sunday",
+        "am": "ፋሲካ",
+        "bg": "Великден",
+        "bs": "Vaskrs",
+        "cz": "Velikonoční neděle",
+        "da": "Påskedag",
+        "de": "Ostersonntag",
+        "el": "Πάσχα",
+        "es": "Pascua",
+        "et": "lihavõtted",
+        "fi": "pääsiäispäivä",
+        "fil": "Pasko ng Pagkabuhay",
+        "fo": "Páskadagur",
+        "fr": "Pâques",
+        "ge": "აღდგომა",
+        "hr": "Uskrs",
+        "hu": "húsvétvasárnap",
+        "it": "Domenica di Pasqua",
+        "is": "Páskadagur",
+        "kl": "poorskip-ullua",
+        "lb": "Ouschtersonndeg",
+        "lt": "Velykos",
+        "lv": "Lieldienas",
+        "nl": "Pasen",
+        "no": "Første påskedag",
+        "pap": "Dia Pasco di Resureccion",
+        "pl": "pierwszy dzień Wielkiej Nocy",
+        "pt": "Páscoa",
+        "ro": "Paștele",
+        "sk": "Veľká noc",
+        "sl": "velikonočna nedelja",
+        "sq": "Pashkët Katolike",
+        "sr": "Католички Васкрс",
+        "sv": "påskdagen",
+        "sw": "Pasaka",
+        "vi": "Lễ Phục Sinh",
+        "zh": "复活节"
+      },
+      "type": "observance"
+    },
+    "easter 1": {
+      "id": "easter-monday",
+      "name": {
+        "en": "Easter Monday",
+        "bg": "Велики понеделник",
+        "bs": "Uskrsni ponedjeljak",
+        "cz": "Velikonoční pondělí",
+        "da": "Anden påskedag",
+        "de": "Ostermontag",
+        "el": "Δευτέρα του Πάσχα",
+        "es": "Lunes de Pascua",
+        "fi": "toinen pääsiäispäivä",
+        "fo": "Annar páskadagur",
+        "fr": "Lundi de Pâques",
+        "ge": "აღდგომის ორშაბათი",
+        "hr": "Uskršnji ponedjeljak",
+        "hu": "húsvéthétfő",
+        "it": "Lunedì dell’Angelo",
+        "is": "Annar í páskum",
+        "kl": "poorskip-aappaa",
+        "lb": "Ouschterméindeg",
+        "lt": "Velykų pirmadienis",
+        "lv": "Otrās Lieldienas",
+        "mg": "Alatsinain'ny Paska",
+        "mk": "вториот ден на Велигден",
+        "nl": "Tweede paasdag",
+        "no": "Andre påskedag",
+        "pap": "Di dos Dia Pasco di Resureccion",
+        "pl": "drugi dzień Wielkiej Nocy",
+        "ro": "A doua zi de Paști",
+        "sk": "Veľkonočný pondelok",
+        "sl": "velikonočni ponedeljek",
+        "sr": "Католички Васкрсни понедељак",
+        "sv": "annandag påsk",
+        "sw": "Jumatatu ya Pasaka",
+        "vi": "Thứ hai phục sinh",
+        "zh": "復活節星期一"
+      }
+    },
+    "04-25 and if saturday,sunday then next monday": {
+      "id": "anzac-day",
+      "name": {
+        "en": "ANZAC Day"
+      },
+      "substitute": true
+    },
+    "1st monday in June prior to 2023": {
+      "id": "queen-s-birthday",
+      "name": {
+        "en": "Queen’s Birthday"
+      }
+    },
+    "1st monday in June since 2023": {
+      "id": "king-s-birthday",
+      "name": {
+        "en": "King’s Birthday"
+      }
+    },
+    "4th monday in October": {
+      "id": "labour-day",
+      "name": {
+        "en": "Labour Day",
+        "en-us": "Labor Day",
+        "ar": "يوم العمال",
+        "be": "Дзень працы",
+        "bg": "Ден на труда",
+        "bs": "Radni dan",
+        "cz": "Svátek práce",
+        "da": "1. maj",
+        "de": "Tag der Arbeit",
+        "el": "Εργατική Πρωτομαγιά",
+        "es": "Día del Trabajador",
+        "et": "kevadpüha",
+        "fi": "vappu",
+        "fil": "Araw ng mga Manggagawa",
+        "fr": "Fête du travail",
+        "hr": "Praznik rada",
+        "hu": "a munka ünnepe",
+        "hy": "Աշխատանքի օր",
+        "id": "Hari Buruh Internasional",
+        "it": "Festa del lavoro",
+        "is": "Hátíðisdagur Verkamanna",
+        "lb": "Éischte Mee",
+        "lt": "Tarptautinė darbo diena",
+        "lv": "Darba svētki",
+        "nl": "Dag van de Arbeid",
+        "no": "Arbeidernes dag",
+        "mg": "Fetin'ny asa",
+        "mk": "Ден на трудот",
+        "ms": "Hari Pekerja",
+        "mt": "Jum il-Ħaddiem",
+        "pap": "Dia di Obrero",
+        "pl": "Święto Pracy",
+        "pt": "Dia do trabalhador",
+        "ro": "Ziua muncii",
+        "sk": "Sviatok práce",
+        "sl": "praznik dela",
+        "sq": "Dita Ndërkombëtare e Punonjësve",
+        "sr": "Празник рада",
+        "sv": "första maj",
+        "ti": "የላብ አደሮች ቀን",
+        "uk": "День міжнародної солідарності трудящих",
+        "vi": "Quốc tế Lao động",
+        "zh": "劳动节"
+      }
+    },
+    "12-25 and if saturday then next monday if sunday then next tuesday": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      },
+      "substitute": true
+    },
+    "12-26 and if saturday then next monday if sunday then next tuesday": {
+      "id": "boxing-day",
+      "name": {
+        "en": "Boxing Day",
+        "bg": "2-ри ден на Коледа",
+        "cz": "2. svátek vánoční",
+        "da": "Anden Juledag",
+        "de": "2. Weihnachtstag",
+        "de-at": "Stefanitag",
+        "de-ch": "Stephanstag",
+        "el": "Δεύτερη μέρα των Χριστουγέννων",
+        "es": "San Esteban",
+        "et": "teine jõulupüha",
+        "fi": "tapaninpäivä",
+        "fo": "Fyrsti gerandisdagur eftir jóladag",
+        "fr": "Lendemain de Noël",
+        "hr": "Sveti Stjepan",
+        "hu": "karácsony másnapja",
+        "it": "Santo Stefano",
+        "is": "Annar í jólum",
+        "kl": "juullip aappaa",
+        "lb": "Stiefesdag",
+        "lt": "2. Kalėdų diena",
+        "lv": "Otrie Ziemassvētki",
+        "nl": "Tweede kerstdag",
+        "no": "Andre juledag",
+        "pap": "Di dos Dia Pasco di Nascimento",
+        "pl": "drugi dzień Bożego Narodzenia",
+        "ro": "A doua zi de Crăciun",
+        "sk": "Druhý sviatok vianočný",
+        "sv": "annandag jul",
+        "vi": "Ngày tặng quà"
+      },
+      "substitute": true
+    },
+    "2022-06-24": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2023-07-14": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2024-06-28": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2025-06-20": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2026-07-10": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2027-06-25": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2028-07-14": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2029-07-06": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2030-06-21": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2031-07-11": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2032-07-02": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2033-06-24": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2034-07-07": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2035-06-29": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2036-07-18": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2037-07-10": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2038-06-25": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2039-07-15": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2040-07-06": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2041-07-19": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2042-07-11": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2043-07-03": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2044-06-24": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2045-07-07": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2046-06-29": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2047-07-19": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2048-07-03": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2049-06-25": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2050-07-15": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2051-06-30": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2052-06-21": {
+      "id": "matariki",
+      "name": {
+        "en": "Matariki"
+      }
+    },
+    "2022-09-26": {
+      "id": "national-day-of-mourning-for-queen-elizabeth-ii",
+      "name": {
+        "en": "National Day of Mourning for Queen Elizabeth II"
+      }
+    }
+  },
+  "states": {
+    "AUK": {
+      "names": {
+        "en": "Auckland Province",
+        "mi": "Tāmaki-makau-rau"
+      },
+      "days": {
+        "01-29 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "BOP": {
+      "names": {
+        "en": "Bay of Plenty",
+        "mi": "Te Moana-a-Toi"
+      },
+      "days": {
+        "01-29 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "CAN": {
+      "names": {
+        "en": "Canterbury",
+        "mi": "Waitaha"
+      },
+      "days": {
+        "friday after 2nd tuesday in November": {
+          "id": "christchurch-show-day",
+          "name": {
+            "en": "Christchurch Show Day"
+          },
+          "note": "May differ in parts of North Canterbury"
+        }
+      },
+      "regions": {
+        "TIMARU": {
+          "names": {
+            "en": "Timaru District"
+          },
+          "days": {
+            "friday after 2nd tuesday in November": false,
+            "4th monday in September": {
+              "id": "dominion-day",
+              "name": {
+                "en": "Dominion Day"
+              }
+            }
+          }
+        }
+      }
+    },
+    "CIT": {
+      "names": {
+        "en": "Chatham Islands",
+        "mi": "Wharekauri"
+      },
+      "days": {
+        "11-30 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "GIS": {
+      "names": {
+        "en": "Gisborne",
+        "mi": "Te Tai Rāwhiti"
+      },
+      "days": {
+        "01-29 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "HKB": {
+      "names": {
+        "en": "Hawke’s Bay",
+        "mi": "Te Matau-a-Māui"
+      },
+      "days": {
+        "friday before 4th monday in October": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "MBH": {
+      "names": {
+        "en": "Marlborough",
+        "mi": "Te Tauihu-o-te-waka"
+      },
+      "days": {
+        "5th monday in October": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "MWT": {
+      "names": {
+        "en": "Manawatu-Wanganui"
+      },
+      "days": {
+        "01-22 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "NSN": {
+      "names": {
+        "en": "Nelson",
+        "mi": "Whakatū"
+      },
+      "days": {
+        "02-01 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "NTL": {
+      "names": {
+        "en": "Northland",
+        "mi": "Te Tai Tokerau"
+      },
+      "days": {
+        "01-29 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "OTA": {
+      "names": {
+        "en": "Otago Province",
+        "mi": "Ōtākou"
+      },
+      "days": {
+        "03-23 if Tuesday,Wednesday,Thursday then previous Monday if Friday,Saturday,Sunday then next Monday if is public holiday then next Monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "STL": {
+      "names": {
+        "en": "Southland",
+        "mi": "Murihiku"
+      },
+      "days": {
+        "easter 2": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "TAS": {
+      "names": {
+        "en": "Tasman",
+        "mi": "Te Tai-o-Aorere"
+      },
+      "days": {
+        "02-01 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "TKI": {
+      "names": {
+        "en": "Taranaki"
+      },
+      "days": {
+        "2nd monday in March": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "WKO": {
+      "names": {
+        "en": "Waikato"
+      },
+      "days": {
+        "01-29 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "WGN": {
+      "names": {
+        "en": "Wellington Province",
+        "mi": "Te Whanga-nui-a-Tara"
+      },
+      "days": {
+        "01-22 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      }
+    },
+    "WTC": {
+      "names": {
+        "en": "Westland",
+        "mi": "Te Tai Poutini"
+      },
+      "days": {
+        "12-01 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+          "id": "provincial-anniversary-day",
+          "name": {
+            "en": "Provincial anniversary day"
+          }
+        }
+      },
+      "regions": {
+        "BULLER": {
+          "names": {
+            "en": "Buller district"
+          },
+          "days": {
+            "12-01 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": false,
+            "02-01 if tuesday,wednesday,thursday then previous monday if friday,saturday,sunday then next monday": {
+              "id": "provincial-anniversary-day",
+              "name": {
+                "en": "Provincial anniversary day"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

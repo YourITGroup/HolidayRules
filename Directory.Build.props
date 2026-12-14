@@ -13,5 +13,12 @@
     <PackageProjectUrl>https://github.com/YourITGroup/HolidayRules</PackageProjectUrl>
     <RepositoryUrl>https://github.com/YourITGroup/HolidayRules</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
+    <!-- The repository uses SHA-256 object ids, and the SDK's GitHub SourceLink provider
+         accepts only 40-character SHA-1 commit ids (it fails the build otherwise).
+         So SourceLink is off, and the PDB, with every source file in it, is embedded
+         in the assembly instead, so debuggers still step into the package's source. -->
+    <EnableSourceLink>false</EnableSourceLink>
+    <EmbedAllSources>true</EmbedAllSources>
+    <DebugType>embedded</DebugType>
   </PropertyGroup>
 </Project>

@@ -7,7 +7,10 @@ written and tested against (see tools/package.json).
 
 date-holidays-parser 4.0.1 (ISC)
   Copyright (c) 2015-present, commenthol
-  Source of the rule grammar, rule evaluation, substitutes and region inheritance.
+  Source of the rule grammar, rule evaluation, substitutes and region inheritance, the Easter, Julian,
+  Hijri, Hebrew, Jalaali and Chinese calendar plugins, and the Hijri and Hebrew tables
+  (Calendars/Data/hijri.json and hebrew.json, converted from internal/hijri-calendar.js and
+  internal/hebrew-calendar.js).
 
 caldate 3.0.0 (ISC)
   Copyright (c) 2016, commenthol
@@ -19,19 +22,30 @@ date-easter 1.1.0 (MIT)
 
 date-chinese 2.2.2 (MIT)
   Copyright (c) 2016-present commenthol
-  Source of the Chinese, Korean and Vietnamese calendar calculation.
+  Source of the Chinese, Korean and Vietnamese calendar calculation (Calendars/Chinese/LunisolarCalendar.cs:
+  CalendarChinese and its CalendarKorean and CalendarVietnamese subclasses).
 
 astronomia 4.3.1 (MIT)
   Copyright (c) 2013 Sonia Keys
   Copyright (c) 2016 Commenthol
-  Source of the astronomical algorithms behind the Chinese calendar.
+  Source of the astronomical algorithms behind the Chinese calendar and the Julian calendar conversion.
+  Ported (Calendars/Chinese/Astronomy/): base (horner, pmod, floorDiv, modf, J2000Century,
+  JDEToJulianYear, BesselianYear, CosSmallAngle), julian (CalendarGregorian: toYear, toJD, fromJD,
+  toJDE, fromJDE, toDate; CalendarToJD, JDToCalendar), deltat (deltaT) with interpolation (Len3,
+  len3ForInterpolateX), moonphase (meanLunarMonth, newMoon), solar (trueVSOP87, apparentVSOP87,
+  aberration), solstice (december2, longitude), planetposition (Planet.position for VSOP87B),
+  precess (eclipticPosition from J2000, EclipticPrecessor) and nutation (nutation, in longitude).
+  Calendars/Data/vsop87Bearth.json and deltat.json are converted from data/vsop87Bearth.js and
+  data/deltat.js.
 
 jalaali-js 2.0.1 (MIT)
   Copyright (c) 2020 Behrang Norouzinia
   Source of the Jalaali (Persian) calendar conversion.
 
 The rule data in rules/ is imported from date-holidays and is licensed separately; see
-LICENSE-DATA.md.
+LICENSE-DATA.md. That licence also covers the other files carrying date-holidays rule strings or data:
+tests/HolidayRules.Tests/Fixtures/parse.json, tests/HolidayRules.Tests/Fixtures/rules-2000-2050.json
+and conformance/exceptions.json.
 
 --------------------------------------------------------------------------------
 ISC licence (date-holidays-parser, caldate)

@@ -1,0 +1,29 @@
+[
+  {
+    "region": "BL",
+    "rule": "easter -47",
+    "reason": "type corrected at import; date-holidays drops the holiday"
+  },
+  {
+    "region": "FR/BL",
+    "rule": "easter -47",
+    "reason": "type corrected at import; date-holidays drops the holiday"
+  },
+  {
+    "region": "HR",
+    "rule": "10-08",
+    "reason": "type corrected at import; date-holidays drops the holiday"
+  },
+  {
+    "region": "JP",
+    "rule": "09-22 if 09-21 and 09-23 is public holiday",
+    "years": [
+      2009,
+      2015,
+      2026,
+      2037,
+      2043
+    ],
+    "reason": "depends on an equinox holiday, unsupported in 1.0"
+  }
+]

@@ -1,0 +1,45 @@
+name: Release engine
+
+on:
+  push:
+    tags: ['engine-v*']
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: tools/package-lock.json
+      - name: Install Node tools
+        run: npm ci
+        working-directory: tools
+      - name: Generate the date-holidays golden files
+        run: node tools/conformance/generate.mjs --out artifacts/golden --from 2000 --to 2050
+      - name: Test, including conformance
+        run: dotnet test -c Release
+        env:
+          HOLIDAYRULES_GOLDEN: artifacts/golden
+      - name: Pack the engine
+        run: dotnet pack src/HolidayRules -c Release -p:PackageVersion="${GITHUB_REF_NAME#engine-v}" -o artifacts/nupkg
+      - name: Log in to nuget.org
+        id: login
+        uses: NuGet/login@v1
+        with:
+          user: ${{ vars.NUGET_USER }}
+      - name: Push the engine package
+        run: dotnet nuget push "artifacts/nupkg/*.nupkg" --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json --skip-duplicate
+        env:
+          NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}

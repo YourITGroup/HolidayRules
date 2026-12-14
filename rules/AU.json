@@ -1,0 +1,1844 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "AU",
+  "names": {
+    "en": "Australia"
+  },
+  "langs": [
+    "en"
+  ],
+  "zones": [
+    "Australia/Sydney",
+    "Australia/Lord_Howe",
+    "Antarctica/Macquarie",
+    "Australia/Hobart",
+    "Australia/Currie",
+    "Australia/Melbourne",
+    "Australia/Broken_Hill",
+    "Australia/Brisbane",
+    "Australia/Lindeman",
+    "Australia/Adelaide",
+    "Australia/Darwin",
+    "Australia/Perth",
+    "Australia/Eucla"
+  ],
+  "dayoff": "sunday",
+  "days": {
+    "01-01 and if saturday,sunday then next monday": {
+      "id": "new-year-s-day",
+      "name": {
+        "en": "New Year’s Day",
+        "am": "እንቁጣጣሽ",
+        "ar": "عيد رأس السنة",
+        "az": "Yeni il",
+        "be": "Новы год",
+        "bg": "Нова Година",
+        "bs": "Novogodisnji dan",
+        "ca": "Any nou",
+        "cz": "Nový rok",
+        "da": "Nytårsdag",
+        "de": "Neujahr",
+        "el": "Πρωτοχρονιά",
+        "es": "Año Nuevo",
+        "et": "uusaasta",
+        "fi": "uudenvuodenpäivä",
+        "fil": "Araw ng Bagong Taon",
+        "fo": "Nýggjársdagur",
+        "fr": "Nouvel An",
+        "ge": "ახალი წელი",
+        "hr": "Nova godina",
+        "hu": "újév",
+        "hy": "Ամանոր",
+        "id": "Hari tahun baru",
+        "it": "Capodanno",
+        "is": "Nýársdagur",
+        "jp": "元日",
+        "kk": "Жаңа жыл",
+        "kl": "ukiortaaq",
+        "ko": "신정",
+        "lb": "Neijoerschdag",
+        "lt": "Naujieji metai",
+        "lv": "Jaunais Gads",
+        "mg": "Taom-baovao",
+        "mk": "Нова Година",
+        "ms": "Hari Tahun Baru",
+        "mt": "L-Ewwel tas-Sena",
+        "nl": "Nieuwjaar",
+        "no": "Første nyttårsdag",
+        "pap": "Aña Nobo",
+        "pl": "Nowy Rok",
+        "pt": "Ano Novo",
+        "ro": "Anul nou",
+        "ru": "Новый год",
+        "sl": "novo leto",
+        "sq": "Viti i Ri",
+        "sr": "Нова година",
+        "sv": "nyårsdagen",
+        "sw": "Mwaka mpya",
+        "th": "วันขึ้นปีใหม่",
+        "ti": "ሓዲሽ ዓመት",
+        "tr": "Yılbaşı",
+        "uk": "Новий Рік",
+        "vi": "Tết Dương lịch",
+        "zh": "元旦"
+      }
+    },
+    "01-26 if saturday,sunday then next monday": {
+      "id": "australia-day",
+      "name": {
+        "en": "Australia Day"
+      },
+      "substitute": true
+    },
+    "easter -2": {
+      "id": "good-friday",
+      "name": {
+        "en": "Good Friday",
+        "am": "ስቅለት",
+        "bg": "Разпети петък",
+        "bs": "Dobar petak",
+        "cz": "Velký pátek",
+        "da": "Langfredag",
+        "de": "Karfreitag",
+        "es": "Viernes Santo",
+        "fi": "pitkäperjantai",
+        "fil": "Biyernes Santo",
+        "fo": "Langafríggjadagur",
+        "fr": "Vendredi saint",
+        "el": "Μεγάλη Παρασκευή",
+        "et": "suur reede",
+        "ge": "წითელი პარასკევი",
+        "hi": "गुड फ्राइडे",
+        "hr": "Veliki petak",
+        "hu": "nagypéntek",
+        "id": "Wafat Yesus Kristus",
+        "it": "Venerdì santo",
+        "is": "Föstudagurinn langi",
+        "kl": "tallimanngornersuaq",
+        "lb": "Karfreideg",
+        "lv": "Lielā Piektdiena",
+        "ms": "Jumat Agung",
+        "mt": "Il-Ġimgħa l-Kbira",
+        "nl": "Goede Vrijdag",
+        "no": "Langfredag",
+        "pap": "Diabierna Santo",
+        "pl": "Wielki Piątek",
+        "pt": "Sexta-Feira Santa",
+        "ro": "Vinerea Mare",
+        "sk": "Veľký piatok",
+        "sq": "E Premtja e Madhe",
+        "sr": "Католички Велики петак",
+        "sv": "långfredagen",
+        "sw": "Ijumaa Kuu",
+        "ta": "புனித வெள்ளி",
+        "vi": "Thứ sáu Tuần Thánh",
+        "zh": "耶穌受難節"
+      }
+    },
+    "easter -1": {
+      "id": "easter-saturday",
+      "name": {
+        "en": "Easter Saturday",
+        "cz": "Bílá sobota",
+        "de": "Karsamstag",
+        "es": "Sabado Santo",
+        "fil": "Sabado de Gloria",
+        "fr": "Samedi saint",
+        "ge": "დიდი შაბათი",
+        "hu": "nagyszombat",
+        "it": "Sabato santo",
+        "lb": "Karsamschdeg",
+        "nl": "Dag voor Pasen",
+        "no": "Påskeaften",
+        "pl": "Wielka Sobota",
+        "sv": "påskafton",
+        "vi": "Thứ bảy Tuần Thánh",
+        "zh": "耶穌受難節翌日"
+      }
+    },
+    "easter": {
+      "id": "easter-sunday",
+      "name": {
+        "en": "Easter Sunday",
+        "am": "ፋሲካ",
+        "bg": "Великден",
+        "bs": "Vaskrs",
+        "cz": "Velikonoční neděle",
+        "da": "Påskedag",
+        "de": "Ostersonntag",
+        "el": "Πάσχα",
+        "es": "Pascua",
+        "et": "lihavõtted",
+        "fi": "pääsiäispäivä",
+        "fil": "Pasko ng Pagkabuhay",
+        "fo": "Páskadagur",
+        "fr": "Pâques",
+        "ge": "აღდგომა",
+        "hr": "Uskrs",
+        "hu": "húsvétvasárnap",
+        "it": "Domenica di Pasqua",
+        "is": "Páskadagur",
+        "kl": "poorskip-ullua",
+        "lb": "Ouschtersonndeg",
+        "lt": "Velykos",
+        "lv": "Lieldienas",
+        "nl": "Pasen",
+        "no": "Første påskedag",
+        "pap": "Dia Pasco di Resureccion",
+        "pl": "pierwszy dzień Wielkiej Nocy",
+        "pt": "Páscoa",
+        "ro": "Paștele",
+        "sk": "Veľká noc",
+        "sl": "velikonočna nedelja",
+        "sq": "Pashkët Katolike",
+        "sr": "Католички Васкрс",
+        "sv": "påskdagen",
+        "sw": "Pasaka",
+        "vi": "Lễ Phục Sinh",
+        "zh": "复活节"
+      }
+    },
+    "easter 1": {
+      "id": "easter-monday",
+      "name": {
+        "en": "Easter Monday",
+        "bg": "Велики понеделник",
+        "bs": "Uskrsni ponedjeljak",
+        "cz": "Velikonoční pondělí",
+        "da": "Anden påskedag",
+        "de": "Ostermontag",
+        "el": "Δευτέρα του Πάσχα",
+        "es": "Lunes de Pascua",
+        "fi": "toinen pääsiäispäivä",
+        "fo": "Annar páskadagur",
+        "fr": "Lundi de Pâques",
+        "ge": "აღდგომის ორშაბათი",
+        "hr": "Uskršnji ponedjeljak",
+        "hu": "húsvéthétfő",
+        "it": "Lunedì dell’Angelo",
+        "is": "Annar í páskum",
+        "kl": "poorskip-aappaa",
+        "lb": "Ouschterméindeg",
+        "lt": "Velykų pirmadienis",
+        "lv": "Otrās Lieldienas",
+        "mg": "Alatsinain'ny Paska",
+        "mk": "вториот ден на Велигден",
+        "nl": "Tweede paasdag",
+        "no": "Andre påskedag",
+        "pap": "Di dos Dia Pasco di Resureccion",
+        "pl": "drugi dzień Wielkiej Nocy",
+        "ro": "A doua zi de Paști",
+        "sk": "Veľkonočný pondelok",
+        "sl": "velikonočni ponedeljek",
+        "sr": "Католички Васкрсни понедељак",
+        "sv": "annandag påsk",
+        "sw": "Jumatatu ya Pasaka",
+        "vi": "Thứ hai phục sinh",
+        "zh": "復活節星期一"
+      }
+    },
+    "04-25": {
+      "id": "anzac-day",
+      "name": {
+        "en": "Anzac Day"
+      }
+    },
+    "2nd sunday in May": {
+      "id": "mother-s-day",
+      "name": {
+        "en": "Mother’s Day",
+        "cz": "Den matek",
+        "da": "Mors Dag",
+        "de": "Muttertag",
+        "el": "Γιορτή της μητέρας",
+        "es": "Día de la Madre",
+        "et": "emadepäev",
+        "fi": "Äitienpäivä",
+        "fr": "Fête des Mères",
+        "hr": "Majčin dan",
+        "hu": "anyák napja",
+        "hy": "Ցեղասպանության զոհերի հիշատակի օր",
+        "is": "Mæðradagurinn",
+        "it": "Festa della mamma",
+        "lt": "Motinos diena",
+        "lv": "Mātes diena",
+        "nl": "Moederdag",
+        "no": "Morsdag",
+        "pt": "Dia das Mães",
+        "pl": "Dzień Matki",
+        "ro": "Ziua Mamei",
+        "sq": "Dita e Nënës",
+        "sv": "Mors dag",
+        "vi": "Ngày của mẹ"
+      },
+      "type": "observance"
+    },
+    "1st sunday in September": {
+      "id": "father-s-day",
+      "name": {
+        "en": "Father’s Day",
+        "et": "isadepäev",
+        "fi": "Isänpäivä",
+        "fr": "Fête des Pères",
+        "lt": "Tėvo diena",
+        "nl": "Vaderdag",
+        "pl": "Dzień Ojca",
+        "pt": "Dia dos Pais",
+        "no": "Farsdag",
+        "sv": "Fars dag",
+        "vi": "Ngày của cha",
+        "es": "Día del Padre"
+      },
+      "type": "observance"
+    },
+    "12-25 and if saturday then next monday if sunday then next tuesday": {
+      "id": "christmas-day",
+      "name": {
+        "en": "Christmas Day",
+        "am": "ልደተ-ለእግዚእነ/ ገና",
+        "ar": "عيد الميلاد المجيد",
+        "bg": "Коледа",
+        "bn": "বড়দিন",
+        "bs": "Božić",
+        "de-at": "Christtag",
+        "ca": "Nadal",
+        "cz": "1. svátek vánoční",
+        "da": "Juledag",
+        "de": "Weihnachten",
+        "de-ch": "Weihnachtstag",
+        "el": "Χριστούγεννα",
+        "es": "Navidad",
+        "et": "esimene jõulupüha",
+        "fi": "joulupäivä",
+        "fil": "Araw ng Pasko",
+        "fo": "Fyrsti jóladagur",
+        "fr": "Noël",
+        "hr": "Božić",
+        "hu": "karácsony",
+        "hy": "Սուրբ Ծնունդ",
+        "id": "Hari Raya Natal",
+        "it": "Natale di Gesù",
+        "is": "Jóladagur",
+        "jp": "クリスマス",
+        "kl": "juullerujussuaq",
+        "ko": "기독탄신일",
+        "lb": "Chrëschtdag",
+        "lt": "Šv. Kalėdos",
+        "lv": "Ziemassvētki",
+        "mg": "Krismasy",
+        "mk": "Католички Божиќ",
+        "ms": "Hari Krismas",
+        "mt": "Il-Milied",
+        "nl": "Kerstmis",
+        "no": "Første juledag",
+        "pap": "Dia Pasco di Nascimento",
+        "pl": "pierwszy dzień Bożego Narodzenia",
+        "pt": "Natal",
+        "ro": "Crăciunul",
+        "ru": "Рождество Христово",
+        "sk": "Prvý sviatok vianočný",
+        "sl": "božič",
+        "sq": "Krishtlindja",
+        "sr": "Католички Божић",
+        "sv": "juldagen",
+        "sw": "Krismasi",
+        "ti": "ልደት",
+        "uk": "Різдво Христове",
+        "vi": "Lễ Giáng Sinh",
+        "zh": "聖誕節"
+      },
+      "substitute": true
+    },
+    "12-26 and if saturday then next monday if sunday then next tuesday": {
+      "id": "boxing-day",
+      "name": {
+        "en": "Boxing Day",
+        "bg": "2-ри ден на Коледа",
+        "cz": "2. svátek vánoční",
+        "da": "Anden Juledag",
+        "de": "2. Weihnachtstag",
+        "de-at": "Stefanitag",
+        "de-ch": "Stephanstag",
+        "el": "Δεύτερη μέρα των Χριστουγέννων",
+        "es": "San Esteban",
+        "et": "teine jõulupüha",
+        "fi": "tapaninpäivä",
+        "fo": "Fyrsti gerandisdagur eftir jóladag",
+        "fr": "Lendemain de Noël",
+        "hr": "Sveti Stjepan",
+        "hu": "karácsony másnapja",
+        "it": "Santo Stefano",
+        "is": "Annar í jólum",
+        "kl": "juullip aappaa",
+        "lb": "Stiefesdag",
+        "lt": "2. Kalėdų diena",
+        "lv": "Otrie Ziemassvētki",
+        "nl": "Tweede kerstdag",
+        "no": "Andre juledag",
+        "pap": "Di dos Dia Pasco di Nascimento",
+        "pl": "drugi dzień Bożego Narodzenia",
+        "ro": "A doua zi de Crăciun",
+        "sk": "Druhý sviatok vianočný",
+        "sv": "annandag jul",
+        "vi": "Ngày tặng quà"
+      },
+      "substitute": true
+    },
+    "2022-09-22": {
+      "id": "national-day-of-mourning-for-queen-elizabeth-ii",
+      "name": {
+        "en": "National Day of Mourning for Queen Elizabeth II"
+      }
+    }
+  },
+  "states": {
+    "ACT": {
+      "names": {
+        "en": "Australian Capital Territory"
+      },
+      "zones": [
+        "Australia/Sydney"
+      ],
+      "days": {
+        "2nd monday in March": {
+          "id": "canberra-day",
+          "name": {
+            "en": "Canberra Day"
+          }
+        },
+        "04-25": false,
+        "04-25 and if saturday,sunday then next monday": {
+          "id": "anzac-day",
+          "name": {
+            "en": "Anzac Day"
+          },
+          "substitute": true
+        },
+        "2020-04-27": {
+          "id": "declared-public-holiday",
+          "name": {
+            "en": "Declared public holiday"
+          },
+          "type": "public"
+        },
+        "monday after 05-27": {
+          "id": "reconciliation-day",
+          "name": {
+            "en": "Reconciliation Day"
+          }
+        },
+        "2nd monday in June": {
+          "id": "queen-s-birthday",
+          "name": {
+            "en": "Queen’s Birthday"
+          },
+          "active": [
+            {
+              "to": "2022-09-08"
+            }
+          ]
+        },
+        "2nd monday in June #1": {
+          "id": "king-s-birthday",
+          "name": {
+            "en": "King’s Birthday"
+          },
+          "active": [
+            {
+              "from": "2022-09-09"
+            }
+          ]
+        },
+        "1st monday in October": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day"
+          }
+        }
+      }
+    },
+    "NSW": {
+      "names": {
+        "en": "New South Wales"
+      },
+      "zones": [
+        "Australia/Sydney"
+      ],
+      "days": {
+        "04-25 and if saturday then next monday": {
+          "id": "anzac-day",
+          "name": {
+            "en": "Anzac Day"
+          },
+          "substitute": true,
+          "active": [
+            {
+              "to": "2026-04-25"
+            }
+          ]
+        },
+        "04-25 and if saturday,sunday then next monday": {
+          "id": "anzac-day",
+          "name": {
+            "en": "Anzac Day"
+          },
+          "substitute": true,
+          "active": [
+            {
+              "from": "2026-04-25"
+            }
+          ]
+        },
+        "2nd monday in June": {
+          "id": "queen-s-birthday",
+          "name": {
+            "en": "Queen’s Birthday"
+          },
+          "active": [
+            {
+              "to": "2022-09-08"
+            }
+          ]
+        },
+        "2nd monday in June #1": {
+          "id": "king-s-birthday",
+          "name": {
+            "en": "King’s Birthday"
+          },
+          "active": [
+            {
+              "from": "2022-09-09"
+            }
+          ]
+        },
+        "1st monday in August": {
+          "id": "bank-holiday",
+          "name": {
+            "en": "Bank Holiday"
+          },
+          "type": "bank"
+        },
+        "1st monday in October": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day"
+          }
+        }
+      }
+    },
+    "NT": {
+      "names": {
+        "en": "Northern Territory"
+      },
+      "zones": [
+        "Australia/Darwin"
+      ],
+      "days": {
+        "easter": {
+          "id": "easter-sunday",
+          "name": {
+            "en": "Easter Sunday",
+            "am": "ፋሲካ",
+            "bg": "Великден",
+            "bs": "Vaskrs",
+            "cz": "Velikonoční neděle",
+            "da": "Påskedag",
+            "de": "Ostersonntag",
+            "el": "Πάσχα",
+            "es": "Pascua",
+            "et": "lihavõtted",
+            "fi": "pääsiäispäivä",
+            "fil": "Pasko ng Pagkabuhay",
+            "fo": "Páskadagur",
+            "fr": "Pâques",
+            "ge": "აღდგომა",
+            "hr": "Uskrs",
+            "hu": "húsvétvasárnap",
+            "it": "Domenica di Pasqua",
+            "is": "Páskadagur",
+            "kl": "poorskip-ullua",
+            "lb": "Ouschtersonndeg",
+            "lt": "Velykos",
+            "lv": "Lieldienas",
+            "nl": "Pasen",
+            "no": "Første påskedag",
+            "pap": "Dia Pasco di Resureccion",
+            "pl": "pierwszy dzień Wielkiej Nocy",
+            "pt": "Páscoa",
+            "ro": "Paștele",
+            "sk": "Veľká noc",
+            "sl": "velikonočna nedelja",
+            "sq": "Pashkët Katolike",
+            "sr": "Католички Васкрс",
+            "sv": "påskdagen",
+            "sw": "Pasaka",
+            "vi": "Lễ Phục Sinh",
+            "zh": "复活节"
+          },
+          "active": [
+            {
+              "from": "2023-04-09"
+            }
+          ]
+        },
+        "04-25": false,
+        "04-25 if sunday then next monday": {
+          "id": "anzac-day",
+          "name": {
+            "en": "Anzac Day"
+          },
+          "substitute": true
+        },
+        "1st monday in May": {
+          "id": "may-day",
+          "name": {
+            "en": "May Day"
+          }
+        },
+        "2nd monday in June": {
+          "id": "queen-s-birthday",
+          "name": {
+            "en": "Queen’s Birthday"
+          },
+          "active": [
+            {
+              "to": "2022-09-08"
+            }
+          ]
+        },
+        "2nd monday in June #1": {
+          "id": "king-s-birthday",
+          "name": {
+            "en": "King’s Birthday"
+          },
+          "active": [
+            {
+              "from": "2022-09-09"
+            }
+          ]
+        },
+        "1st monday in August": {
+          "id": "picnic-day",
+          "name": {
+            "en": "Picnic Day"
+          }
+        },
+        "1st monday in October": false,
+        "12-24 19:00": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        },
+        "12-25 and if saturday then next monday if sunday then next tuesday": false,
+        "12-25 if saturday then next monday if sunday then next tuesday": {
+          "id": "christmas-day",
+          "name": {
+            "en": "Christmas Day",
+            "am": "ልደተ-ለእግዚእነ/ ገና",
+            "ar": "عيد الميلاد المجيد",
+            "bg": "Коледа",
+            "bn": "বড়দিন",
+            "bs": "Božić",
+            "de-at": "Christtag",
+            "ca": "Nadal",
+            "cz": "1. svátek vánoční",
+            "da": "Juledag",
+            "de": "Weihnachten",
+            "de-ch": "Weihnachtstag",
+            "el": "Χριστούγεννα",
+            "es": "Navidad",
+            "et": "esimene jõulupüha",
+            "fi": "joulupäivä",
+            "fil": "Araw ng Pasko",
+            "fo": "Fyrsti jóladagur",
+            "fr": "Noël",
+            "hr": "Božić",
+            "hu": "karácsony",
+            "hy": "Սուրբ Ծնունդ",
+            "id": "Hari Raya Natal",
+            "it": "Natale di Gesù",
+            "is": "Jóladagur",
+            "jp": "クリスマス",
+            "kl": "juullerujussuaq",
+            "ko": "기독탄신일",
+            "lb": "Chrëschtdag",
+            "lt": "Šv. Kalėdos",
+            "lv": "Ziemassvētki",
+            "mg": "Krismasy",
+            "mk": "Католички Божиќ",
+            "ms": "Hari Krismas",
+            "mt": "Il-Milied",
+            "nl": "Kerstmis",
+            "no": "Første juledag",
+            "pap": "Dia Pasco di Nascimento",
+            "pl": "pierwszy dzień Bożego Narodzenia",
+            "pt": "Natal",
+            "ro": "Crăciunul",
+            "ru": "Рождество Христово",
+            "sk": "Prvý sviatok vianočný",
+            "sl": "božič",
+            "sq": "Krishtlindja",
+            "sr": "Католички Божић",
+            "sv": "juldagen",
+            "sw": "Krismasi",
+            "ti": "ልደት",
+            "uk": "Різдво Христове",
+            "vi": "Lễ Giáng Sinh",
+            "zh": "聖誕節"
+          },
+          "substitute": true
+        },
+        "12-26 and if saturday then next monday if sunday then next tuesday": {
+          "id": "boxing-day",
+          "name": {
+            "en": "Boxing Day",
+            "bg": "2-ри ден на Коледа",
+            "cz": "2. svátek vánoční",
+            "da": "Anden Juledag",
+            "de": "2. Weihnachtstag",
+            "de-at": "Stefanitag",
+            "de-ch": "Stephanstag",
+            "el": "Δεύτερη μέρα των Χριστουγέννων",
+            "es": "San Esteban",
+            "et": "teine jõulupüha",
+            "fi": "tapaninpäivä",
+            "fo": "Fyrsti gerandisdagur eftir jóladag",
+            "fr": "Lendemain de Noël",
+            "hr": "Sveti Stjepan",
+            "hu": "karácsony másnapja",
+            "it": "Santo Stefano",
+            "is": "Annar í jólum",
+            "kl": "juullip aappaa",
+            "lb": "Stiefesdag",
+            "lt": "2. Kalėdų diena",
+            "lv": "Otrie Ziemassvētki",
+            "nl": "Tweede kerstdag",
+            "no": "Andre juledag",
+            "pap": "Di dos Dia Pasco di Nascimento",
+            "pl": "drugi dzień Bożego Narodzenia",
+            "ro": "A doua zi de Crăciun",
+            "sk": "Druhý sviatok vianočný",
+            "sv": "annandag jul",
+            "vi": "Ngày tặng quà"
+          },
+          "substitute": true,
+          "active": [
+            {
+              "from": "2023-12-26"
+            }
+          ]
+        },
+        "12-26 if saturday then next monday if sunday then next tuesday": {
+          "id": "boxing-day",
+          "name": {
+            "en": "Boxing Day",
+            "bg": "2-ри ден на Коледа",
+            "cz": "2. svátek vánoční",
+            "da": "Anden Juledag",
+            "de": "2. Weihnachtstag",
+            "de-at": "Stefanitag",
+            "de-ch": "Stephanstag",
+            "el": "Δεύτερη μέρα των Χριστουγέννων",
+            "es": "San Esteban",
+            "et": "teine jõulupüha",
+            "fi": "tapaninpäivä",
+            "fo": "Fyrsti gerandisdagur eftir jóladag",
+            "fr": "Lendemain de Noël",
+            "hr": "Sveti Stjepan",
+            "hu": "karácsony másnapja",
+            "it": "Santo Stefano",
+            "is": "Annar í jólum",
+            "kl": "juullip aappaa",
+            "lb": "Stiefesdag",
+            "lt": "2. Kalėdų diena",
+            "lv": "Otrie Ziemassvētki",
+            "nl": "Tweede kerstdag",
+            "no": "Andre juledag",
+            "pap": "Di dos Dia Pasco di Nascimento",
+            "pl": "drugi dzień Bożego Narodzenia",
+            "ro": "A doua zi de Crăciun",
+            "sk": "Druhý sviatok vianočný",
+            "sv": "annandag jul",
+            "vi": "Ngày tặng quà"
+          },
+          "active": [
+            {
+              "to": "2023-12-26"
+            }
+          ]
+        },
+        "12-31 19:00": {
+          "id": "new-year-s-eve",
+          "name": {
+            "en": "New Year’s Eve",
+            "da": "Nytårsaften",
+            "de": "Silvester",
+            "es": "Fin del Año",
+            "fi": "Uudenvuodenaatto",
+            "fil": "Bisperas ng Bagong Taon",
+            "fo": "Nýggjársaftan",
+            "fr": "Saint-Sylvestre",
+            "hu": "Szilveszter",
+            "hy": "Նոր տարվա գիշեր",
+            "is": "Gamlársdagur",
+            "it": "Ultimo dell’anno",
+            "jp": "大晦日",
+            "lb": "Silvester",
+            "lv": "Vecgada vakars",
+            "nl": "Oudejaarsavond",
+            "no": "Nyttårsaften",
+            "pl": "Sylwester",
+            "pt": "Véspera de Ano Novo",
+            "sv": "nyårsafton",
+            "th": "วันสิ้นปี",
+            "vi": "Đêm giao thừa"
+          }
+        }
+      }
+    },
+    "QLD": {
+      "names": {
+        "en": "Queensland"
+      },
+      "zones": [
+        "Australia/Brisbane",
+        "Australia/Lindeman"
+      ],
+      "days": {
+        "04-25": false,
+        "04-25 if sunday then next monday": {
+          "id": "anzac-day",
+          "name": {
+            "en": "Anzac Day"
+          },
+          "substitute": true
+        },
+        "1st monday in May": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day"
+          }
+        },
+        "2nd monday in June": false,
+        "1st monday in October": {
+          "id": "queen-s-birthday",
+          "name": {
+            "en": "Queen’s Birthday"
+          },
+          "active": [
+            {
+              "to": "2022-09-08"
+            }
+          ]
+        },
+        "1st monday in October #1": {
+          "id": "king-s-birthday",
+          "name": {
+            "en": "King's Birthday"
+          },
+          "active": [
+            {
+              "from": "2022-09-09"
+            }
+          ]
+        },
+        "12-24 18:00": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        }
+      }
+    },
+    "SA": {
+      "names": {
+        "en": "South Australia"
+      },
+      "zones": [
+        "Australia/Adelaide"
+      ],
+      "days": {
+        "easter": {
+          "id": "easter-sunday",
+          "name": {
+            "en": "Easter Sunday",
+            "am": "ፋሲካ",
+            "bg": "Великден",
+            "bs": "Vaskrs",
+            "cz": "Velikonoční neděle",
+            "da": "Påskedag",
+            "de": "Ostersonntag",
+            "el": "Πάσχα",
+            "es": "Pascua",
+            "et": "lihavõtted",
+            "fi": "pääsiäispäivä",
+            "fil": "Pasko ng Pagkabuhay",
+            "fo": "Páskadagur",
+            "fr": "Pâques",
+            "ge": "აღდგომა",
+            "hr": "Uskrs",
+            "hu": "húsvétvasárnap",
+            "it": "Domenica di Pasqua",
+            "is": "Páskadagur",
+            "kl": "poorskip-ullua",
+            "lb": "Ouschtersonndeg",
+            "lt": "Velykos",
+            "lv": "Lieldienas",
+            "nl": "Pasen",
+            "no": "Første påskedag",
+            "pap": "Dia Pasco di Resureccion",
+            "pl": "pierwszy dzień Wielkiej Nocy",
+            "pt": "Páscoa",
+            "ro": "Paștele",
+            "sk": "Veľká noc",
+            "sl": "velikonočna nedelja",
+            "sq": "Pashkët Katolike",
+            "sr": "Католички Васкрс",
+            "sv": "påskdagen",
+            "sw": "Pasaka",
+            "vi": "Lễ Phục Sinh",
+            "zh": "复活节"
+          },
+          "active": [
+            {
+              "from": "2024-03-31"
+            }
+          ]
+        },
+        "2nd monday in March": {
+          "id": "adelaide-cup-day",
+          "name": {
+            "en": "Adelaide Cup Day"
+          }
+        },
+        "2nd monday in June": {
+          "id": "queen-s-birthday",
+          "name": {
+            "en": "Queen’s Birthday"
+          },
+          "active": [
+            {
+              "to": "2022-09-08"
+            }
+          ]
+        },
+        "2nd monday in June #1": {
+          "id": "king-s-birthday",
+          "name": {
+            "en": "King’s Birthday"
+          },
+          "active": [
+            {
+              "from": "2022-09-09"
+            }
+          ]
+        },
+        "1st monday in October": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day"
+          }
+        },
+        "12-24 19:00": {
+          "id": "christmas-eve",
+          "name": {
+            "en": "Christmas Eve",
+            "bg": "Бъдни вечер",
+            "bs": "Badnji dan",
+            "cz": "Štědrý den",
+            "da": "Juleaftensdag",
+            "de": "Heiliger Abend",
+            "es": "Nochebuena",
+            "et": "jõululaupäev",
+            "fo": "Jólaaftan",
+            "fi": "jouluaatto",
+            "fil": "Bisperas ng Pasko",
+            "fr": "Veille de Noël",
+            "hr": "Badnji dan",
+            "hu": "szenteste",
+            "is": "Aðfangadagur",
+            "kl": "juulliaraq",
+            "lb": "Hellegowend",
+            "lt": "Šv. Kūčios",
+            "lv": "Ziemassvētku vakars",
+            "ms": "Hari Sebelum Krismas",
+            "nl": "Kerstavond",
+            "no": "Julaften",
+            "pl": "Wigilia Bożego Narodzenia",
+            "pt": "Noite de Natal",
+            "sk": "Štedrý deň",
+            "sq": "Nata e Krishtlindjes",
+            "sr": "Бадњи дан",
+            "sv": "julafton",
+            "vi": "Đêm Giáng Sinh"
+          }
+        },
+        "12-25 and if saturday then next monday if sunday then next tuesday": false,
+        "12-25 if saturday then next monday if sunday then next tuesday": {
+          "id": "christmas-day",
+          "name": {
+            "en": "Christmas Day",
+            "am": "ልደተ-ለእግዚእነ/ ገና",
+            "ar": "عيد الميلاد المجيد",
+            "bg": "Коледа",
+            "bn": "বড়দিন",
+            "bs": "Božić",
+            "de-at": "Christtag",
+            "ca": "Nadal",
+            "cz": "1. svátek vánoční",
+            "da": "Juledag",
+            "de": "Weihnachten",
+            "de-ch": "Weihnachtstag",
+            "el": "Χριστούγεννα",
+            "es": "Navidad",
+            "et": "esimene jõulupüha",
+            "fi": "joulupäivä",
+            "fil": "Araw ng Pasko",
+            "fo": "Fyrsti jóladagur",
+            "fr": "Noël",
+            "hr": "Božić",
+            "hu": "karácsony",
+            "hy": "Սուրբ Ծնունդ",
+            "id": "Hari Raya Natal",
+            "it": "Natale di Gesù",
+            "is": "Jóladagur",
+            "jp": "クリスマス",
+            "kl": "juullerujussuaq",
+            "ko": "기독탄신일",
+            "lb": "Chrëschtdag",
+            "lt": "Šv. Kalėdos",
+            "lv": "Ziemassvētki",
+            "mg": "Krismasy",
+            "mk": "Католички Божиќ",
+            "ms": "Hari Krismas",
+            "mt": "Il-Milied",
+            "nl": "Kerstmis",
+            "no": "Første juledag",
+            "pap": "Dia Pasco di Nascimento",
+            "pl": "pierwszy dzień Bożego Narodzenia",
+            "pt": "Natal",
+            "ro": "Crăciunul",
+            "ru": "Рождество Христово",
+            "sk": "Prvý sviatok vianočný",
+            "sl": "božič",
+            "sq": "Krishtlindja",
+            "sr": "Католички Божић",
+            "sv": "juldagen",
+            "sw": "Krismasi",
+            "ti": "ልደት",
+            "uk": "Різдво Христове",
+            "vi": "Lễ Giáng Sinh",
+            "zh": "聖誕節"
+          },
+          "substitute": true
+        },
+        "12-26 and if saturday then next monday if sunday then next tuesday": {
+          "id": "proclamation-day",
+          "name": {
+            "en": "Proclamation Day",
+            "bg": "2-ри ден на Коледа",
+            "cz": "2. svátek vánoční",
+            "da": "Anden Juledag",
+            "de": "2. Weihnachtstag",
+            "de-at": "Stefanitag",
+            "de-ch": "Stephanstag",
+            "el": "Δεύτερη μέρα των Χριστουγέννων",
+            "es": "San Esteban",
+            "et": "teine jõulupüha",
+            "fi": "tapaninpäivä",
+            "fo": "Fyrsti gerandisdagur eftir jóladag",
+            "fr": "Lendemain de Noël",
+            "hr": "Sveti Stjepan",
+            "hu": "karácsony másnapja",
+            "it": "Santo Stefano",
+            "is": "Annar í jólum",
+            "kl": "juullip aappaa",
+            "lb": "Stiefesdag",
+            "lt": "2. Kalėdų diena",
+            "lv": "Otrie Ziemassvētki",
+            "nl": "Tweede kerstdag",
+            "no": "Andre juledag",
+            "pap": "Di dos Dia Pasco di Nascimento",
+            "pl": "drugi dzień Bożego Narodzenia",
+            "ro": "A doua zi de Crăciun",
+            "sk": "Druhý sviatok vianočný",
+            "sv": "annandag jul",
+            "vi": "Ngày tặng quà"
+          },
+          "substitute": true,
+          "active": [
+            {
+              "from": "2024-12-26"
+            }
+          ]
+        },
+        "12-26 if saturday then next monday if sunday then next tuesday": {
+          "id": "proclamation-day",
+          "name": {
+            "en": "Proclamation Day"
+          },
+          "active": [
+            {
+              "to": "2024-12-26"
+            }
+          ]
+        },
+        "12-31 19:00": {
+          "id": "new-year-s-eve",
+          "name": {
+            "en": "New Year’s Eve",
+            "da": "Nytårsaften",
+            "de": "Silvester",
+            "es": "Fin del Año",
+            "fi": "Uudenvuodenaatto",
+            "fil": "Bisperas ng Bagong Taon",
+            "fo": "Nýggjársaftan",
+            "fr": "Saint-Sylvestre",
+            "hu": "Szilveszter",
+            "hy": "Նոր տարվա գիշեր",
+            "is": "Gamlársdagur",
+            "it": "Ultimo dell’anno",
+            "jp": "大晦日",
+            "lb": "Silvester",
+            "lv": "Vecgada vakars",
+            "nl": "Oudejaarsavond",
+            "no": "Nyttårsaften",
+            "pl": "Sylwester",
+            "pt": "Véspera de Ano Novo",
+            "sv": "nyårsafton",
+            "th": "วันสิ้นปี",
+            "vi": "Đêm giao thừa"
+          }
+        }
+      }
+    },
+    "TAS": {
+      "names": {
+        "en": "Tasmania"
+      },
+      "zones": [
+        "Australia/Hobart"
+      ],
+      "days": {
+        "01-01 and if saturday,sunday then next monday": false,
+        "01-01 if saturday,sunday then next monday": {
+          "id": "new-year-s-day",
+          "name": {
+            "en": "New Year’s Day",
+            "am": "እንቁጣጣሽ",
+            "ar": "عيد رأس السنة",
+            "az": "Yeni il",
+            "be": "Новы год",
+            "bg": "Нова Година",
+            "bs": "Novogodisnji dan",
+            "ca": "Any nou",
+            "cz": "Nový rok",
+            "da": "Nytårsdag",
+            "de": "Neujahr",
+            "el": "Πρωτοχρονιά",
+            "es": "Año Nuevo",
+            "et": "uusaasta",
+            "fi": "uudenvuodenpäivä",
+            "fil": "Araw ng Bagong Taon",
+            "fo": "Nýggjársdagur",
+            "fr": "Nouvel An",
+            "ge": "ახალი წელი",
+            "hr": "Nova godina",
+            "hu": "újév",
+            "hy": "Ամանոր",
+            "id": "Hari tahun baru",
+            "it": "Capodanno",
+            "is": "Nýársdagur",
+            "jp": "元日",
+            "kk": "Жаңа жыл",
+            "kl": "ukiortaaq",
+            "ko": "신정",
+            "lb": "Neijoerschdag",
+            "lt": "Naujieji metai",
+            "lv": "Jaunais Gads",
+            "mg": "Taom-baovao",
+            "mk": "Нова Година",
+            "ms": "Hari Tahun Baru",
+            "mt": "L-Ewwel tas-Sena",
+            "nl": "Nieuwjaar",
+            "no": "Første nyttårsdag",
+            "pap": "Aña Nobo",
+            "pl": "Nowy Rok",
+            "pt": "Ano Novo",
+            "ro": "Anul nou",
+            "ru": "Новый год",
+            "sl": "novo leto",
+            "sq": "Viti i Ri",
+            "sr": "Нова година",
+            "sv": "nyårsdagen",
+            "sw": "Mwaka mpya",
+            "th": "วันขึ้นปีใหม่",
+            "ti": "ሓዲሽ ዓመት",
+            "tr": "Yılbaşı",
+            "uk": "Новий Рік",
+            "vi": "Tết Dương lịch",
+            "zh": "元旦"
+          },
+          "substitute": true
+        },
+        "2nd monday in March": {
+          "id": "eight-hours-day",
+          "name": {
+            "en": "Eight Hours Day"
+          }
+        },
+        "easter -1": false,
+        "easter": {
+          "id": "easter-sunday",
+          "name": {
+            "en": "Easter Sunday",
+            "am": "ፋሲካ",
+            "bg": "Великден",
+            "bs": "Vaskrs",
+            "cz": "Velikonoční neděle",
+            "da": "Påskedag",
+            "de": "Ostersonntag",
+            "el": "Πάσχα",
+            "es": "Pascua",
+            "et": "lihavõtted",
+            "fi": "pääsiäispäivä",
+            "fil": "Pasko ng Pagkabuhay",
+            "fo": "Páskadagur",
+            "fr": "Pâques",
+            "ge": "აღდგომა",
+            "hr": "Uskrs",
+            "hu": "húsvétvasárnap",
+            "it": "Domenica di Pasqua",
+            "is": "Páskadagur",
+            "kl": "poorskip-ullua",
+            "lb": "Ouschtersonndeg",
+            "lt": "Velykos",
+            "lv": "Lieldienas",
+            "nl": "Pasen",
+            "no": "Første påskedag",
+            "pap": "Dia Pasco di Resureccion",
+            "pl": "pierwszy dzień Wielkiej Nocy",
+            "pt": "Páscoa",
+            "ro": "Paștele",
+            "sk": "Veľká noc",
+            "sl": "velikonočna nedelja",
+            "sq": "Pashkët Katolike",
+            "sr": "Католички Васкрс",
+            "sv": "påskdagen",
+            "sw": "Pasaka",
+            "vi": "Lễ Phục Sinh",
+            "zh": "复活节"
+          },
+          "active": [
+            {
+              "from": "2026-10-09"
+            }
+          ]
+        },
+        "easter +2": {
+          "id": "easter-tuesday",
+          "name": {
+            "en": "Easter Tuesday"
+          },
+          "type": "optional",
+          "note": "Public Service employees or contract dependent"
+        },
+        "2nd monday in June": {
+          "id": "queen-s-birthday",
+          "name": {
+            "en": "Queen’s Birthday"
+          },
+          "active": [
+            {
+              "to": "2022-09-08"
+            }
+          ]
+        },
+        "2nd monday in June #1": {
+          "id": "king-s-birthday",
+          "name": {
+            "en": "King’s Birthday"
+          },
+          "active": [
+            {
+              "from": "2022-09-09"
+            }
+          ]
+        },
+        "1st monday in October": false,
+        "12-26 and if saturday then next monday if sunday then next tuesday": false,
+        "12-26 if saturday then next monday if sunday then next tuesday": {
+          "id": "boxing-day",
+          "name": {
+            "en": "Boxing Day",
+            "bg": "2-ри ден на Коледа",
+            "cz": "2. svátek vánoční",
+            "da": "Anden Juledag",
+            "de": "2. Weihnachtstag",
+            "de-at": "Stefanitag",
+            "de-ch": "Stephanstag",
+            "el": "Δεύτερη μέρα των Χριστουγέννων",
+            "es": "San Esteban",
+            "et": "teine jõulupüha",
+            "fi": "tapaninpäivä",
+            "fo": "Fyrsti gerandisdagur eftir jóladag",
+            "fr": "Lendemain de Noël",
+            "hr": "Sveti Stjepan",
+            "hu": "karácsony másnapja",
+            "it": "Santo Stefano",
+            "is": "Annar í jólum",
+            "kl": "juullip aappaa",
+            "lb": "Stiefesdag",
+            "lt": "2. Kalėdų diena",
+            "lv": "Otrie Ziemassvētki",
+            "nl": "Tweede kerstdag",
+            "no": "Andre juledag",
+            "pap": "Di dos Dia Pasco di Nascimento",
+            "pl": "drugi dzień Bożego Narodzenia",
+            "ro": "A doua zi de Crăciun",
+            "sk": "Druhý sviatok vianočný",
+            "sv": "annandag jul",
+            "vi": "Ngày tặng quà"
+          },
+          "substitute": true
+        }
+      }
+    },
+    "VIC": {
+      "names": {
+        "en": "Victoria"
+      },
+      "zones": [
+        "Australia/Melbourne"
+      ],
+      "days": {
+        "2nd monday in March": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day"
+          }
+        },
+        "2nd monday in June": {
+          "id": "queen-s-birthday",
+          "name": {
+            "en": "Queen’s Birthday"
+          },
+          "active": [
+            {
+              "to": "2022-09-08"
+            }
+          ]
+        },
+        "2nd monday in June #1": {
+          "id": "king-s-birthday",
+          "name": {
+            "en": "King’s Birthday"
+          },
+          "active": [
+            {
+              "from": "2022-09-09"
+            }
+          ]
+        },
+        "1st monday in October": false,
+        "1st friday before October": {
+          "id": "afl-grand-final-friday",
+          "name": {
+            "en": "AFL Grand Final Friday"
+          },
+          "active": [
+            {
+              "from": "2015-01-01"
+            }
+          ],
+          "disable": [
+            "2015-09-25",
+            "2020-09-25",
+            "2022-09-30"
+          ],
+          "enable": [
+            "2015-10-02",
+            "2020-10-23",
+            "2022-09-23"
+          ],
+          "note": "Date might differ as dependent on AFL schedule"
+        },
+        "1st tuesday in November": {
+          "id": "melbourne-cup",
+          "name": {
+            "en": "Melbourne Cup"
+          }
+        },
+        "2026-04-03 P17D": {
+          "id": "term-1-holidays",
+          "name": {
+            "en": "Term 1 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2026-01-01"
+            }
+          ]
+        },
+        "2026-06-27 P16D": {
+          "id": "term-2-holidays",
+          "name": {
+            "en": "Term 2 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2026-01-01"
+            }
+          ]
+        },
+        "2026-09-19 P16D": {
+          "id": "term-3-holidays",
+          "name": {
+            "en": "Term 3 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2026-01-01"
+            }
+          ]
+        },
+        "2026-12-19 P12D": {
+          "id": "term-4-holidays",
+          "name": {
+            "en": "Term 4 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2026-01-01"
+            }
+          ]
+        },
+        "2027-01-01 P27D": {
+          "id": "term-4-holidays",
+          "name": {
+            "en": "Term 4 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2026-01-01"
+            }
+          ]
+        },
+        "2027-03-26 P17D": {
+          "id": "term-1-holidays",
+          "name": {
+            "en": "Term 1 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2027-01-01"
+            }
+          ]
+        },
+        "2027-06-26 P16D": {
+          "id": "term-2-holidays",
+          "name": {
+            "en": "Term 2 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2027-01-01"
+            }
+          ]
+        },
+        "2027-09-18 P16D": {
+          "id": "term-3-holidays",
+          "name": {
+            "en": "Term 3 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2027-01-01"
+            }
+          ]
+        },
+        "2027-12-18 P13D": {
+          "id": "term-4-holidays",
+          "name": {
+            "en": "Term 4 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2027-01-01"
+            }
+          ]
+        },
+        "2028-01-01 P27D": {
+          "id": "term-4-holidays",
+          "name": {
+            "en": "Term 4 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2027-01-01"
+            }
+          ]
+        },
+        "2028-04-01 P17D": {
+          "id": "term-1-holidays",
+          "name": {
+            "en": "Term 1 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2028-01-01"
+            }
+          ]
+        },
+        "2028-07-01 P16D": {
+          "id": "term-2-holidays",
+          "name": {
+            "en": "Term 2 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2028-01-01"
+            }
+          ]
+        },
+        "2028-09-23 P16D": {
+          "id": "term-3-holidays",
+          "name": {
+            "en": "Term 3 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2028-01-01"
+            }
+          ]
+        },
+        "2028-12-22 P9D": {
+          "id": "term-4-holidays",
+          "name": {
+            "en": "Term 4 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2028-01-01"
+            }
+          ]
+        },
+        "2029-01-01 P29D": {
+          "id": "term-4-holidays",
+          "name": {
+            "en": "Term 4 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2028-01-01"
+            }
+          ]
+        },
+        "2029-03-30 P17D": {
+          "id": "term-1-holidays",
+          "name": {
+            "en": "Term 1 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2029-01-01"
+            }
+          ]
+        },
+        "2029-06-30 P16D": {
+          "id": "term-2-holidays",
+          "name": {
+            "en": "Term 2 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2029-01-01"
+            }
+          ]
+        },
+        "2029-09-22 P16D": {
+          "id": "term-3-holidays",
+          "name": {
+            "en": "Term 3 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2029-01-01"
+            }
+          ]
+        },
+        "2029-12-22 P9D": {
+          "id": "term-4-holidays",
+          "name": {
+            "en": "Term 4 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2029-01-01"
+            }
+          ]
+        },
+        "2030-01-01 P29D": {
+          "id": "term-4-holidays",
+          "name": {
+            "en": "Term 4 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2029-01-01"
+            }
+          ]
+        },
+        "2030-04-06 P17D": {
+          "id": "term-1-holidays",
+          "name": {
+            "en": "Term 1 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2030-01-01"
+            }
+          ]
+        },
+        "2030-06-29 P16D": {
+          "id": "term-2-holidays",
+          "name": {
+            "en": "Term 2 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2030-01-01"
+            }
+          ]
+        },
+        "2030-09-21 P16D": {
+          "id": "term-3-holidays",
+          "name": {
+            "en": "Term 3 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2030-01-01"
+            }
+          ]
+        },
+        "2030-12-21 P10D": {
+          "id": "term-4-holidays",
+          "name": {
+            "en": "Term 4 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2030-01-01"
+            }
+          ]
+        },
+        "2031-01-01 P27D": {
+          "id": "term-4-holidays",
+          "name": {
+            "en": "Term 4 holidays"
+          },
+          "type": "school",
+          "active": [
+            {
+              "from": "2030-01-01"
+            }
+          ]
+        }
+      }
+    },
+    "WA": {
+      "names": {
+        "en": "Western Australia"
+      },
+      "zones": [
+        "Australia/Perth",
+        "Australia/Eucla"
+      ],
+      "days": {
+        "1st monday in March": {
+          "id": "labour-day",
+          "name": {
+            "en": "Labour Day"
+          }
+        },
+        "easter -1": false,
+        "easter": {
+          "id": "easter-sunday",
+          "name": {
+            "en": "Easter Sunday",
+            "am": "ፋሲካ",
+            "bg": "Великден",
+            "bs": "Vaskrs",
+            "cz": "Velikonoční neděle",
+            "da": "Påskedag",
+            "de": "Ostersonntag",
+            "el": "Πάσχα",
+            "es": "Pascua",
+            "et": "lihavõtted",
+            "fi": "pääsiäispäivä",
+            "fil": "Pasko ng Pagkabuhay",
+            "fo": "Páskadagur",
+            "fr": "Pâques",
+            "ge": "აღდგომა",
+            "hr": "Uskrs",
+            "hu": "húsvétvasárnap",
+            "it": "Domenica di Pasqua",
+            "is": "Páskadagur",
+            "kl": "poorskip-ullua",
+            "lb": "Ouschtersonndeg",
+            "lt": "Velykos",
+            "lv": "Lieldienas",
+            "nl": "Pasen",
+            "no": "Første påskedag",
+            "pap": "Dia Pasco di Resureccion",
+            "pl": "pierwszy dzień Wielkiej Nocy",
+            "pt": "Páscoa",
+            "ro": "Paștele",
+            "sk": "Veľká noc",
+            "sl": "velikonočna nedelja",
+            "sq": "Pashkët Katolike",
+            "sr": "Католички Васкрс",
+            "sv": "påskdagen",
+            "sw": "Pasaka",
+            "vi": "Lễ Phục Sinh",
+            "zh": "复活节"
+          },
+          "active": [
+            {
+              "from": "2022-04-17"
+            }
+          ]
+        },
+        "04-25": false,
+        "04-25 and if saturday,sunday then next monday": {
+          "id": "anzac-day",
+          "name": {
+            "en": "Anzac Day"
+          },
+          "substitute": true
+        },
+        "1st monday in June": {
+          "id": "western-australia-day",
+          "name": {
+            "en": "Western Australia Day"
+          }
+        },
+        "2nd monday in June": false,
+        "monday before October": {
+          "id": "queen-s-birthday",
+          "name": {
+            "en": "Queen’s Birthday"
+          },
+          "active": [
+            {
+              "to": "2022-09-08"
+            }
+          ],
+          "note": "Might be on a different day; is proclaimed by Governor"
+        },
+        "monday before October #1": {
+          "id": "king-s-birthday",
+          "name": {
+            "en": "King’s Birthday"
+          },
+          "active": [
+            {
+              "from": "2022-09-09"
+            }
+          ],
+          "disable": [
+            "2024-09-30"
+          ],
+          "enable": [
+            "2024-09-23"
+          ],
+          "note": "Might be on a different day; is proclaimed by Governor"
+        },
+        "1st monday in October": false
+      }
+    }
+  }
+}

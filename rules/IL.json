@@ -1,0 +1,305 @@
+{
+  "$schema": "https://youritgroup.github.io/HolidayRules/schema/rule-file.schema.json",
+  "schemaVersion": 1,
+  "code": "IL",
+  "names": {
+    "he": "מְדִינַת יִשְׂרָאֵל",
+    "en": "Israel"
+  },
+  "langs": [
+    "he"
+  ],
+  "zones": [
+    "Asia/Jerusalem"
+  ],
+  "dayoff": "Saturday",
+  "days": {
+    "1 Tishrei": {
+      "id": "rosh-hashanah-yom-teruah",
+      "name": {
+        "he": "ראש השנה",
+        "en": "Rosh Hashanah (Yom Teruah)"
+      }
+    },
+    "2 Tishrei": {
+      "id": "rosh-hashanah-day-2",
+      "name": {
+        "he": "ראש השנה יום 2",
+        "en": "Rosh Hashanah (Day 2)"
+      }
+    },
+    "3 Tishrei if Saturday then next Sunday": {
+      "id": "fast-of-gedaliah-tzom-gedalya",
+      "name": {
+        "he": "צום גדליה",
+        "en": "Fast of Gedaliah (Tzom Gedalya)"
+      },
+      "type": "observance"
+    },
+    "10 Tishrei": {
+      "id": "day-of-atonement-yom-kippur",
+      "name": {
+        "he": "יום כיפור",
+        "en": "Day of Atonement (Yom Kippur)"
+      }
+    },
+    "15 Tishrei": {
+      "id": "feast-of-tabernacles-sukkot",
+      "name": {
+        "he": "סוכות",
+        "en": "Feast of Tabernacles (Sukkot)"
+      }
+    },
+    "16 Tishrei P6D": {
+      "id": "the-week-of-sukkot",
+      "name": {
+        "he": "חול המועד סוכות",
+        "en": "The week of Sukkot"
+      },
+      "type": "school",
+      "note": "Collective paid leave in many businesses and government offices"
+    },
+    "22 Tishrei": {
+      "id": "simchat-torah-shmini-atzeret",
+      "name": {
+        "he": "שמחת תורה/שמיני עצרת",
+        "en": "Simchat Torah/ Shmini Atzeret"
+      }
+    },
+    "12 Cheshvan if Friday,Saturday then previous Thursday since 1997": {
+      "id": "rabin-day",
+      "name": {
+        "he": "יום רבין",
+        "en": "Rabin Day"
+      },
+      "type": "observance",
+      "note": "National remembrance day, business as usual"
+    },
+    "29 Cheshvan": {
+      "id": "sigd",
+      "name": {
+        "he": "סיגד",
+        "en": "Sigd"
+      },
+      "type": "observance",
+      "note": "Festival of the Ethiopian Jews, optional paid leave, business as usual"
+    },
+    "6 Kislev if Saturday then next Sunday": {
+      "id": "ben-gurion-day",
+      "name": {
+        "en": "Ben-Gurion Day",
+        "he": "יום בן-גוריון"
+      },
+      "type": "observance",
+      "note": "Day marked by the Knesset"
+    },
+    "25 Kislev P8D": {
+      "id": "hanukkah",
+      "name": {
+        "en": "Hanukkah",
+        "he": "חנוכה"
+      },
+      "type": "school"
+    },
+    "10 Tevet": {
+      "id": "tenth-of-tevet",
+      "name": {
+        "en": "Tenth of Tevet",
+        "he": "צום עשרה בטבת"
+      },
+      "type": "observance"
+    },
+    "15 Shvat": {
+      "id": "tu-bishvat-arbor-day",
+      "name": {
+        "en": "Tu Bishvat (Arbor Day)",
+        "he": "ט\"ו בשבט"
+      },
+      "type": "observance"
+    },
+    "13 AdarII if Saturday then previous Thursday": {
+      "id": "fast-of-esther",
+      "name": {
+        "en": "Fast of Esther",
+        "he": "תענית אסתר"
+      },
+      "type": "school"
+    },
+    "14 AdarII P2D": {
+      "id": "purim",
+      "name": {
+        "en": "Purim",
+        "he": "פורים"
+      },
+      "type": "school",
+      "note": "optional paid leave"
+    },
+    "10 Nisan": {
+      "id": "aliyah-day",
+      "name": {
+        "en": "Aliyah Day",
+        "he": "יום העלייה"
+      },
+      "type": "observance",
+      "note": "Official holiday, business as usual"
+    },
+    "15 Nisan": {
+      "id": "passover-pesach",
+      "name": {
+        "en": "Passover (Pesach)",
+        "he": "פסח"
+      }
+    },
+    "16 Nisan P5D": {
+      "id": "passover-intermediate-days",
+      "name": {
+        "en": "Passover (intermediate days)",
+        "he": "חול המועד פסח"
+      },
+      "type": "school",
+      "note": "School holiday, collective paid leave in many businesses and government offices"
+    },
+    "21 Nisan": {
+      "id": "mimouna-seventh-day-of-passover",
+      "name": {
+        "en": "Mimouna, Seventh day of Passover",
+        "he": "מימונה, שביעי של פסח"
+      }
+    },
+    "27 Nisan if Friday then previous Thursday if Sunday then next Monday": {
+      "id": "holocaust-remembrance-day-yom-hashoah",
+      "name": {
+        "en": "Holocaust Remembrance Day (Yom HaShoah)",
+        "he": "יום הזיכרון לשואה ולגבורה"
+      },
+      "type": "observance",
+      "note": "National remembrance day, business as usual except places of public entertainment"
+    },
+    "05-09": {
+      "id": "victory-in-europe-day",
+      "name": {
+        "en": "Victory in Europe Day",
+        "he": "יום הניצחון על גרמניה הנאצית"
+      },
+      "type": "observance"
+    },
+    "4 Iyyar if Thursday,Friday then previous Wednesday if Sunday then next Monday": {
+      "id": "fallen-soldiers-and-victims-of-terrorism-remembrance-day-yom-hazikaron",
+      "name": {
+        "en": "Fallen Soldiers and Victims of Terrorism Remembrance Day (Yom HaZikaron)",
+        "he": "יום הזיכרון לחללי מערכות ישראל ונפגעי פעולות האיבה"
+      },
+      "type": "observance",
+      "note": "National remembrance day, business as usual except places of public entertainment"
+    },
+    "5 Iyyar if Friday,Saturday then previous Thursday if Monday then next Tuesday": {
+      "id": "independence-day-yom-haatzmaut",
+      "name": {
+        "en": "Independence Day (Yom HaAtzmaut)",
+        "he": "יום העצמאות"
+      }
+    },
+    "10 Iyyar if Saturday then next Sunday since 2004": {
+      "id": "herzl-day",
+      "name": {
+        "en": "Herzl Day",
+        "he": "יום הרצל"
+      },
+      "type": "observance",
+      "note": "Day marked by the Knesset"
+    },
+    "18 Iyyar": {
+      "id": "lag-baomer",
+      "name": {
+        "en": "Lag BaOmer",
+        "he": "ל\"ג בעומר"
+      },
+      "type": "school"
+    },
+    "28 Iyyar": {
+      "id": "jerusalem-day-yom-yerushalayim",
+      "name": {
+        "en": "Jerusalem Day (Yom Yerushalayim)",
+        "he": "יום ירושלים"
+      },
+      "type": "observance",
+      "note": "Optional paid leave"
+    },
+    "6 Sivan": {
+      "id": "shavuot-feast-of-weeks",
+      "name": {
+        "en": "Shavuot (Feast of Weeks)",
+        "he": "שבועות"
+      }
+    },
+    "17 Tamuz if Saturday then next Sunday": {
+      "id": "seventeenth-of-tamuz-fast",
+      "name": {
+        "en": "Seventeenth of Tamuz, fast",
+        "he": "שבעה עשר בתמוז"
+      },
+      "type": "observance"
+    },
+    "29 Tamuz if Saturday then next Sunday": {
+      "id": "jabotinsky-day",
+      "name": {
+        "en": "Jabotinsky Day",
+        "he": "יום ז'בוטינסקי"
+      },
+      "type": "observance",
+      "note": "Day marked by the Knesset"
+    },
+    "9 Av if Saturday then next Sunday": {
+      "id": "tisha-b-av-fast",
+      "name": {
+        "en": "Tisha BʾAv, fast",
+        "he": "תשעה באב"
+      },
+      "type": "observance",
+      "note": "Optional paid leave, business as usual except places of public entertainment"
+    },
+    "15 Av": {
+      "id": "tu-b-av-fifteenth-of-av",
+      "name": {
+        "en": "Tu BʾAv (Fifteenth of Av)",
+        "he": "ט\"ו באב"
+      },
+      "type": "observance"
+    },
+    "2015-03-17": {
+      "id": "election-day",
+      "name": {
+        "en": "Election Day",
+        "he": "יום הבחירות"
+      }
+    },
+    "2019-04-09": {
+      "id": "election-day",
+      "name": {
+        "en": "Election Day",
+        "he": "יום הבחירות"
+      }
+    },
+    "2019-09-17": {
+      "id": "election-day",
+      "name": {
+        "en": "Election Day",
+        "he": "יום הבחירות"
+      }
+    },
+    "2020-03-02": {
+      "id": "election-day",
+      "name": {
+        "en": "Election Day",
+        "he": "יום הבחירות"
+      }
+    },
+    "2021-03-23": {
+      "id": "election-day",
+      "name": {
+        "en": "Election Day",
+        "he": "יום הבחירות"
+      }
+    }
+  }
+}
