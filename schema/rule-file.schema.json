@@ -9,6 +9,7 @@
   "properties": {
     "$schema": { "type": "string" },
     "schemaVersion": { "const": 1 },
+    "version": { "description": "The registry version; stamped by the publisher and the data package, absent in the repository.", "type": "string" },
     "code": { "$ref": "#/$defs/code" },
     "names": { "$ref": "#/$defs/names" },
     "langs": { "$ref": "#/$defs/langs" },

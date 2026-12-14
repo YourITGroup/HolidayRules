@@ -14,6 +14,8 @@
 
   <ItemGroup>
     <ProjectReference Include="../../src/HolidayRules/HolidayRules.csproj" />
+    <ProjectReference Include="../../src/HolidayRules.Data/HolidayRules.Data.csproj" />
+    <ProjectReference Include="../../tools/HolidayRules.Publish/HolidayRules.Publish.csproj" />
   </ItemGroup>
 
   <ItemGroup>
