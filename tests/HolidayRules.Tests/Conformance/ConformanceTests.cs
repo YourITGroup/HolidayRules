@@ -61,14 +61,15 @@ public sealed partial class ConformanceTests(ITestOutputHelper output)
             return data;
         }
 
-        foreach (var path in Directory.GetFiles(dir, "*.json", SearchOption.AllDirectories)
-                     .Select(f => Path.GetRelativePath(dir, f)[..^".json".Length].Replace(Path.DirectorySeparatorChar, '/'))
-                     .Order(StringComparer.Ordinal))
-        {
-            data.Add(path);
-        }
+        foreach (var path in GoldenPaths(dir)) data.Add(path);
         return data;
     }
+
+    /// <summary>The region path of every golden file in <paramref name="dir"/>, in ordinal order.</summary>
+    private static IEnumerable<string> GoldenPaths(string dir) =>
+        Directory.GetFiles(dir, "*.json", SearchOption.AllDirectories)
+            .Select(f => Path.GetRelativePath(dir, f)[..^".json".Length].Replace(Path.DirectorySeparatorChar, '/'))
+            .Order(StringComparer.Ordinal);
 
     [SkippableTheory, MemberData(nameof(RegionPaths))]
     public void Matches_date_holidays(string regionPath)
@@ -118,6 +119,33 @@ public sealed partial class ConformanceTests(ITestOutputHelper output)
             if (used == 0) problems.Add($"{where} accepts no difference; remove it");
         }
         Assert.True(problems.Count == 0, string.Join("\n", problems));
+    }
+
+    /// <summary>
+    /// The golden directory has a file for every region the catalogue has, and no other: a missing file would leave
+    /// its region untested, since <see cref="Matches_date_holidays"/> runs one row per golden file.
+    /// </summary>
+    [SkippableFact]
+    public void Every_region_has_a_golden_file()
+    {
+        var dir = RequireGolden();
+        var golden = GoldenPaths(dir).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        var catalogue = new List<string>();
+        void Walk(string? parent)
+        {
+            foreach (var region in Catalog.Value.Regions(parent, ["en"]))
+            {
+                catalogue.Add(region.Path);
+                if (region.HasChildren) Walk(region.Path);
+            }
+        }
+        Walk(null);
+
+        var noGolden = catalogue.Where(p => !golden.Contains(p)).ToList();
+        var notInCatalogue = golden.Except(catalogue, StringComparer.OrdinalIgnoreCase).Order(StringComparer.Ordinal).ToList();
+        Assert.True(noGolden.Count == 0 && notInCatalogue.Count == 0,
+            $"Regions in the catalogue with no golden file in {dir}: {string.Join(", ", noGolden)}\n" +
+            $"Golden files for regions the catalogue lacks: {string.Join(", ", notInCatalogue)}");
     }
 
     private static Comparison Compare(string dir, string regionPath)

@@ -15,7 +15,7 @@
 //   start = the date part of date-holidays' `date` field, the local calendar date (for an eve holiday, the main day).
 //   end   = the local calendar date of the `end` instant minus one millisecond.
 // Each region is evaluated in its own default time zone (the first of its `zones`), as date-holidays does when no
-// zone is given. The catalogue is zone-free, but `date` is a local date, so that is the date to compare.
+// zone is given (UTC for a region with no zones; none in 4.0.1). The catalogue is zone-free, but `date` is a local date, so that is the date to compare.
 //
 // Holidays are asked for in English. date-holidays drops a holiday that starts at the same instant as another with
 // the same name in the asked language, so its set of holidays depends on the language; the engine drops by id (the
@@ -49,20 +49,22 @@ function regionPaths(country) {
   return paths
 }
 
-/** Local YYYY-MM-DD of an instant in `zone` (or in the process's zone when date-holidays has none). */
+/** Local YYYY-MM-DD of an instant in `zone`. */
 function localDate(instant, zone) {
-  if (!zone) {
-    const pad = (n, w = 2) => String(n).padStart(w, '0')
-    return `${pad(instant.getFullYear(), 4)}-${pad(instant.getMonth() + 1)}-${pad(instant.getDate())}`
-  }
   const { year, month, day } = momentTimezoneAdapter.fromTimezone(instant, zone)
   return `${String(year).padStart(4, '0')}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`
 }
 
 function golden([country, state, region], from, to) {
   // Separate codes, not 'AU.VIC': Data.splitName would split a code that contains '-'.
-  const hd = new Holidays({ country, state, region })
-  const zone = hd.getTimezones()[0]
+  let hd = new Holidays({ country, state, region })
+  let zone = hd.getTimezones()[0]
+  if (!zone) {
+    // Without a zone date-holidays computes in the process's zone, which would make the golden files depend on the
+    // machine. Every region of date-holidays 4.0.1 has one; a region without one is evaluated in UTC.
+    zone = 'UTC'
+    hd = new Holidays({ country, state, region }, { timezone: zone })
+  }
   const first = `${from}-01-01`
   const last = `${to}-12-31`
   const seen = new Set()
