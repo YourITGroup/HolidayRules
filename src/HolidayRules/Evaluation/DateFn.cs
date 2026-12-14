@@ -48,7 +48,11 @@ internal sealed class DateFn
                 if (rule is DateFnNode fn)
                 {
                     CalEvent calEvent;
-                    if (fn is CalendarNode)
+                    if (fn is EveryWeeksNode or WeekdayInEveryMonthNode)
+                    {
+                        calEvent = ExtensionEvent(fn, year);
+                    }
+                    else if (fn is CalendarNode)
                     {
                         calEvent = CalendarEvent(fn, year);
                     }
@@ -79,6 +83,60 @@ internal sealed class DateFn
         {
             _calculating.Remove(year);
         }
+    }
+
+    /// <summary>
+    /// The editor extensions' dates for <paramref name="year"/> and its neighbours (as a calendar does; a later
+    /// shift can move a date into the year). <c>PostRule</c> then keeps the ones that fall in <paramref name="year"/>,
+    /// so no date is reported by two years.
+    /// </summary>
+    private static CalEvent ExtensionEvent(DateFnNode node, int year)
+    {
+        var ev = new CalEvent();
+        switch (node)
+        {
+            case EveryWeeksNode n:
+            {
+                var first = new DateOnly(Math.Max(1, year - 1), 1, 1).DayNumber;
+                var last = new DateOnly(Math.Min(9999, year + 1), 12, 31).DayNumber;
+                var since = n.Since.DayNumber;
+                var step = 7 * n.Weeks;
+                var day = since >= first ? since : since + (first - since + step - 1) / step * step;
+                for (; day <= last; day += step)
+                {
+                    var d = DateOnly.FromDayNumber(day);
+                    ev.Dates.Add(new CalDate(d.Year, d.Month, d.Day));
+                }
+                break;
+            }
+            case WeekdayInEveryMonthNode n:
+                for (var y = Math.Max(1, year - 1); y <= Math.Min(9999, year + 1); y++)
+                {
+                    for (var month = 1; month <= 12; month++)
+                    {
+                        var day = NthWeekday(y, month, n.Count, n.Weekday);
+                        if (day is { } found) ev.Dates.Add(new CalDate(y, month, found));
+                    }
+                }
+                break;
+        }
+
+        return ev;
+    }
+
+    /// <summary>The day of month of the nth (or, for -1, last) <paramref name="weekday"/>, or null when the month has none.</summary>
+    private static int? NthWeekday(int year, int month, int count, DayOfWeek weekday)
+    {
+        var length = DateTime.DaysInMonth(year, month);
+        if (count < 0)
+        {
+            var lastDow = (int)new DateOnly(year, month, length).DayOfWeek;
+            return length - (lastDow - (int)weekday + 7) % 7;
+        }
+
+        var firstDow = (int)new DateOnly(year, month, 1).DayOfWeek;
+        var day = 1 + ((int)weekday - firstDow + 7) % 7 + (count - 1) * 7;
+        return day <= length ? day : null;
     }
 
     private static CalEvent CalendarEvent(DateFnNode node, int year)

@@ -39,6 +39,18 @@ internal sealed record TibetanNode(string Fn, int Cycle, int Year, int Month, bo
 /// <summary>Bengali revised calendar. Parsed, not evaluated.</summary>
 internal sealed record BengaliRevisedNode(int Year, int Month, int Day) : CalendarNode("bengali-revised");
 
+/// <summary>
+/// Editor extension (not date-holidays): <c>every N weeks since YYYY-MM-DD</c>. A date source like the calendars:
+/// every <c>since + k * 7 * N</c> days, k at least 0. Its <c>fn</c> is <c>everyWeeks</c>.
+/// </summary>
+internal sealed record EveryWeeksNode(int Weeks, DateOnly Since) : DateFnNode("everyWeeks");
+
+/// <summary>
+/// Editor extension (not date-holidays): <c>&lt;nth|last&gt; &lt;weekday&gt; in every month</c>. <paramref name="Count"/>
+/// is -1 for <c>last</c>. A month without such a day gives no date. Its <c>fn</c> is <c>weekdayEveryMonth</c>.
+/// </summary>
+internal sealed record WeekdayInEveryMonthNode(int Count, DayOfWeek Weekday) : DateFnNode("weekdayEveryMonth");
+
 /// <summary><c>substitutes</c>, <c>and</c>, <c>if equal</c>, <c>then</c>, <c>if</c>.</summary>
 internal sealed record ModifierNode(string Modifier) : RuleNode;
 

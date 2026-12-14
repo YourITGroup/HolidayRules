@@ -11,6 +11,8 @@ internal static class RuleParser
 {
     private static readonly string[] DefaultFns =
     [
+        // The editor extensions come first: "1st monday in every month" would otherwise start as a dateDir.
+        "_everyWeeks", "_weekdayEveryMonth",
         "_date", "_dateMonth", "_ruleDateIfThen", "_ruleWeekday", "_ruleYear", "_ruleDateDir",
         "_ruleIfHoliday", "_ruleBridge", "_ruleTime", "_ruleDuration", "_ruleModifier", "_ruleSameDay",
         "_ruleActiveFrom", "_ruleActiveTo"
@@ -87,6 +89,11 @@ internal static class RuleParser
         Rx("^since (0*[0-9]{1,4})(?:-0*([0-9]{1,2})(?:-0*([0-9]{1,2})|)|)(?: and|)");
     private static readonly Regex RuleActiveToRx =
         Rx("^prior to (0*[0-9]{1,4})(?:-0*([0-9]{1,2})(?:-0*([0-9]{1,2})|)|)");
+    // Editor extensions (not in Parser.js).
+    private static readonly Regex EveryWeeksRx =
+        Rx("^every ([0-9]+) weeks? since 0*([0-9]{1,4})-0?([0-9]{1,2})-0?([0-9]{1,2})");
+    private static readonly Regex WeekdayEveryMonthRx = Rx(
+        "^(?:(last)|([0-9]+)(?:st|nd|rd|th)?) ([Ss]unday|[Mm]onday|[Tt]uesday|[Ww]ednesday|[Tt]hursday|[Ff]riday|[Ss]aturday) in every month");
     private static readonly Regex SpaceRx = Rx("^\\s+");
 
     private static readonly Dictionary<string, int> Months =
@@ -195,6 +202,8 @@ internal static class RuleParser
 
         private bool Run(string fn) => fn switch
         {
+            "_everyWeeks" => EveryWeeks(),
+            "_weekdayEveryMonth" => WeekdayEveryMonth(),
             "_date" => DateRule(),
             "_dateMonth" => DateMonth(),
             "_ruleDateIfThen" => RuleDateIfThen(),
@@ -220,6 +229,51 @@ internal static class RuleParser
             if (!m.Success) return false;
             Shorten(m.Value);
             return true;
+        }
+
+        private bool EveryWeeks()
+        {
+            var m = EveryWeeksRx.Match(Str);
+            if (!m.Success) return false;
+            Shorten(m.Value);
+            var weeks = ToNumber(m.Groups[1]) ?? 0;
+            if (weeks < 1)
+            {
+                Fail("'every N weeks' needs N of at least 1");
+                return true;
+            }
+            var year = ToNumber(m.Groups[2]) ?? 0;
+            var month = ToNumber(m.Groups[3]) ?? 0;
+            var day = ToNumber(m.Groups[4]) ?? 0;
+            if (year < 1 || month < 1 || month > 12 || day < 1 || day > DateTime.DaysInMonth(year, month))
+            {
+                Fail("'every N weeks since' needs a real date");
+                return true;
+            }
+            Tokens.Add(new EveryWeeksNode(weeks, new DateOnly(year, month, day)));
+            return true;
+        }
+
+        private bool WeekdayEveryMonth()
+        {
+            var m = WeekdayEveryMonthRx.Match(Str);
+            if (!m.Success) return false;
+            Shorten(m.Value);
+            var count = m.Groups[1].Success ? -1 : ToNumber(m.Groups[2]) ?? 0;
+            if (count == 0)
+            {
+                Fail("the weekday number must be at least 1");
+                return true;
+            }
+            var weekday = Enum.Parse<DayOfWeek>(m.Groups[3].Value, ignoreCase: true);
+            Tokens.Add(new WeekdayInEveryMonthNode(count, weekday));
+            return true;
+        }
+
+        private void Fail(string message)
+        {
+            Error++;
+            ErrorMessage = message;
         }
 
         private bool DateRule()

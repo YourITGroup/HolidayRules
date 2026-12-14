@@ -19,8 +19,8 @@ public class RuleParserTests
     }
 
     [Theory]
-    [InlineData("every 2 weeks since 2027-01-07", Skip = "Task 6")]
-    [InlineData("last sunday in every month", Skip = "Task 6")]
+    [InlineData("every 2 weeks since 2027-01-07")]
+    [InlineData("last sunday in every month")]
     public void Parses_the_editor_extensions(string rule) => Assert.Null(RuleParser.Parse(rule).Error);
 
     [Fact]

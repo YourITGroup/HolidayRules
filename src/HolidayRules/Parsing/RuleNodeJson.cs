@@ -112,6 +112,19 @@ internal static class RuleNodeJson
                     c.WriteBoolean("leapDay", n.LeapDay);
                 });
                 break;
+            // Editor extensions, no date-holidays equivalent: fn names the date source, as a calendar token does.
+            // everyWeeks: {"fn":"everyWeeks","weeks":N,"since":"YYYY-MM-DD"}
+            // weekdayEveryMonth: {"fn":"weekdayEveryMonth","count":N (-1 is last),"weekday":"sunday"}
+            case EveryWeeksNode n:
+                w.WriteString("rule", "everyWeeks");
+                w.WriteNumber("weeks", n.Weeks);
+                w.WriteString("since", n.Since.ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture));
+                break;
+            case WeekdayInEveryMonthNode n:
+                w.WriteString("rule", "weekdayEveryMonth");
+                w.WriteNumber("count", n.Count);
+                w.WriteString("weekday", n.Weekday.ToString().ToLowerInvariant());
+                break;
             case ModifierNode n:
                 w.WriteString("modifier", n.Modifier);
                 break;
