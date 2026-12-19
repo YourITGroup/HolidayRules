@@ -1,5 +1,10 @@
 # HolidayRules
 
+[![CI](https://github.com/YourITGroup/HolidayRules/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/YourITGroup/HolidayRules/actions/workflows/ci.yml)
+[![Publish registry](https://github.com/YourITGroup/HolidayRules/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/YourITGroup/HolidayRules/actions/workflows/publish.yml)
+[![HolidayRules on NuGet](https://img.shields.io/nuget/vpre/HolidayRules?label=HolidayRules)](https://www.nuget.org/packages/HolidayRules)
+[![HolidayRules.Data on NuGet](https://img.shields.io/nuget/vpre/HolidayRules.Data?label=HolidayRules.Data)](https://www.nuget.org/packages/HolidayRules.Data)
+
 A C# port of the [date-holidays](https://github.com/commenthol/date-holidays) rule engine, plus the
 country rule files imported from it.
 
