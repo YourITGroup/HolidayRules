@@ -43,17 +43,7 @@ A holiday with such a rule is reported as `UnsupportedRule` in `HolidayCatalog.P
 rest of the file loads. Tibetan is planned for 1.x. Outside the Hijri and Hebrew tables a year has no
 occurrence.
 
-## Maintainer setup (one-off)
-
-Nothing is published until these are done.
-
-1. **Pages:** Settings > Pages > Source: **GitHub Actions**.
-2. **Repository variables** (Settings > Secrets and variables > Actions > Variables):
-   - `DATA_PRERELEASE` = `true` while the registry is in preview (versions get `-preview`);
-   - `NUGET_USER` = the nuget.org account that owns the packages. While it is empty the NuGet steps are
-     skipped, so Pages can go live first.
-3. **nuget.org trusted publishing policy** for the repository `YourITGroup/HolidayRules`, one policy per
-   workflow: `publish.yml` (data package) and `release-engine.yml` (engine package).
+## Releasing
 
 Releasing the data package is automatic (the publish workflow tags `data-v<version>`). Release the engine by
 pushing a tag such as `engine-v1.0.0-preview.1`; the package version is the tag without `engine-v`.
